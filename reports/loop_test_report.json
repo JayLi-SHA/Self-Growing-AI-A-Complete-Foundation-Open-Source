@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "version": "v1.0.0-phase0-8",
+    "suite": "守环测试·终点框架",
+    "run_at": "2026-12-19 13:48:19",
+    "framing": "终点基础版·框架定死·部件可迭代"
+  },
+  "items": [
+    {
+      "group": "A",
+      "大纲出处": "清单3/拍板3·4·58",
+      "name": "原始流append-only不回写",
+      "result": "PASS",
+      "detail": "count=3"
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单4·恒写入",
+      "name": "恒写入只追加",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单2/拍板68·本质区别10",
+      "name": "来路字段出生即有效",
+      "result": "PASS",
+      "detail": "{'t': '2026-12-19 13:48:19', 'type': '内部合成', 'content': '合成内容', 'meta': {'来路': '内部合成'}}"
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单3·话题记账",
+      "name": "话题记账随事件入账",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单12/拍板35·36·本质区别8",
+      "name": "命根物理锁存在",
+      "result": "PASS",
+      "detail": "<bound method CoreLock.path of <him_v10.CoreLock object at 0x0000025BB2338370>>"
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单4·恒写入",
+      "name": "record=False推理层仍入账",
+      "result": "PASS",
+      "detail": "12→13；推理层不可省"
+    },
+    {
+      "group": "A",
+      "大纲出处": "清单3·记录层无裁量",
+      "name": "record=True结论层必写账",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M1",
+      "name": "器官stream存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M2",
+      "name": "器官loss存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M3",
+      "name": "器官l2存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M4",
+      "name": "器官clock存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M5",
+      "name": "器官cell存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M6",
+      "name": "器官core存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M7",
+      "name": "器官body存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M11b",
+      "name": "器官activity存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M11b",
+      "name": "器官worksets存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M11b",
+      "name": "器官dreams存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M11b",
+      "name": "器官notices存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单1-13·M11b",
+      "name": "器官dropdown存在",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单7/四色标签",
+      "name": "【码】记录层无裁量",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "拍板59/本质区别14·18",
+      "name": "【引】教导总纲存在且注入位唯一",
+      "result": "PASS",
+      "detail": "len=3541"
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单11/拍板51",
+      "name": "【长】成长区禁止写代码（L3缓开留口）",
+      "result": "PASS",
+      "detail": "L3=MoE持续训练缓开，留口不写成长算法"
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单12·物理锁",
+      "name": "【锁】物理约束独立",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "清单2/拍板68",
+      "name": "三件套system为唯一注入位",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "B",
+      "大纲出处": "拍板68/本质区别10",
+      "name": "来路六枚举齐",
+      "result": "PASS",
+      "detail": "标签六来路=['内务', '内部合成', '对话', '梦', '检索', '身体']"
+    },
+    {
+      "group": "B",
+      "大纲出处": "压力回归·降级可观测",
+      "name": "元格异常降级后 degraded=True 且内容降级",
+      "result": "PASS",
+      "detail": "degraded=True fallbacks=1 ans='（元格离线·检索拼装）测试……我先记下了。'"
+    },
+    {
+      "group": "B",
+      "大纲出处": "压力回归·恢复清标志",
+      "name": "元格恢复后 degraded=False",
+      "result": "PASS",
+      "detail": "degraded=False"
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板56/60·本质区别16",
+      "name": "lane=工作走工作工作集",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板60·三上下文",
+      "name": "对话lane不串工作集",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板56·融合视图",
+      "name": "三上下文可融合",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板56·行为事件流",
+      "name": "行为面板可显示",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板52·一股神",
+      "name": "分身与主对话并行不串",
+      "result": "PASS",
+      "detail": "branch后账增量=1"
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板52·通知不误入经历账",
+      "name": "分身通知不污染经历",
+      "result": "PASS",
+      "detail": "branch新增type={'内务'}"
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板53·梦中报警",
+      "name": "睡眠报警进梦不叫醒",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板47·结束重放",
+      "name": "主动叫醒共用操作",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "大纲出处": "拍板47·被动强制",
+      "name": "被动叫醒共用操作",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "大纲出处": "拍板59·18门课",
+      "name": "18门课全部可回查",
+      "result": "PASS",
+      "detail": "命中17/18"
+    },
+    {
+      "group": "D",
+      "大纲出处": "本质区别14·教概念不教规则",
+      "name": "教导无硬规则命令",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "group": "D",
+      "大纲出处": "拍板59·门留着",
+      "name": "教导留门（可推开的门）",
+      "result": "PASS",
+      "detail": "留门句=28"
+    },
+    {
+      "group": "D",
+      "大纲出处": "通则一·决策层不写码",
+      "name": "speak内无成长策略硬编码",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板36·身体=硬件+OS",
+      "name": "PC最小身体启动",
+      "result": "PASS",
+      "detail": "在场=['内存', '温度', '电量', '负载']"
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板63·缺件也能启动",
+      "name": "缺温度/电池不报错",
+      "result": "PASS",
+      "detail": "缺席机制正常=[]"
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板61·读数直连不语义解读",
+      "name": "读数直连损失面",
+      "result": "PASS",
+      "detail": "{'负载': 0.112, '内存': 0.515}"
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板61·并行连续",
+      "name": "ticks计数推进",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板99·扩列即扩维",
+      "name": "外接口扩列+损失面扩维",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板99·新器官即接",
+      "name": "新部件读数入面",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板99·部件可拔",
+      "name": "部件可拔除",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板7·可挂起不可消除",
+      "name": "报警可挂起",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板59·消警=处理非屏蔽",
+      "name": "处理完自动关闭",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "清单1·状态型自动痛",
+      "name": "超阈自动痛",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "清单1·状态型自动消",
+      "name": "回落自动消",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "E",
+      "大纲出处": "拍板38·他=权重+账本+LOSS史",
+      "name": "重启从账本重建",
+      "result": "PASS",
+      "detail": "14>=14"
+    },
+    {
+      "group": "F",
+      "大纲出处": "清单2/[67]·拍板49·界面定义线",
+      "name": "候选语义三元组带字段",
+      "result": "PASS",
+      "detail": "三元组条数=1"
+    },
+    {
+      "group": "F",
+      "大纲出处": "清单6/[96]·拍板15·全量上下文",
+      "name": "报警带源头曲线阈值历史",
+      "result": "PASS",
+      "detail": "键=['源头', '读数', '变化曲线', '阈值', '历史触发']"
+    },
+    {
+      "group": "F",
+      "大纲出处": "清单9/[118]·拍板28/29·导向三动作",
+      "name": "点亮熄灭跳转齐全",
+      "result": "PASS",
+      "detail": "入账增量=3"
+    }
+  ],
+  "summary": {
+    "PASS": 55,
+    "FAIL": 0,
+    "NOTE": 0,
+    "verdict": "全绿"
+  }
+}

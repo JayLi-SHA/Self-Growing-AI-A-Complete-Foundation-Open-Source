@@ -1,0 +1,242 @@
+/* §10.1 内联产物增强：版本提示、就地 diff、全屏、更多菜单、类型缩略卡。
+   只作用于内联产物卡，不改 chat.css / polish.css 等共享样式。 */
+
+.inline-artifact__version {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--wb-text-tertiary, #8a8f98);
+}
+
+.inline-artifact__version-jump {
+  border: 0;
+  background: transparent;
+  padding: 0 2px;
+  font-size: 12px;
+  color: var(--wb-text-link, #3d7bfd);
+  cursor: pointer;
+}
+.inline-artifact__version-jump:hover { text-decoration: underline; }
+
+/* 更多菜单 */
+.inline-artifact__more-wrap { position: relative; display: inline-flex; }
+.inline-artifact__menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  min-width: 168px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--wb-bg-elevated, #fff);
+  border: 1px solid var(--wb-border, #e6e6e6);
+  border-radius: var(--wb-radius-md, 10px);
+  box-shadow: 0 10px 26px rgb(0 0 0 / 0.14);
+}
+.inline-artifact__menu button {
+  text-align: left;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--wb-text-primary, #1f2329);
+  font-size: 13px;
+  cursor: pointer;
+}
+.inline-artifact__menu button:hover:not(:disabled) { background: var(--wb-bg-hover, rgb(0 0 0 / 0.05)); }
+.inline-artifact__menu button:disabled { color: var(--wb-text-tertiary, #8a8f98); cursor: default; }
+.inline-artifact__menu-note { padding: 2px 10px; font-size: 12px; color: var(--wb-text-tertiary, #8a8f98); }
+
+/* 类型缩略卡（pptx/pdf/docx/xlsx） */
+.inline-artifact__thumb {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 16px;
+  border-radius: 12px;
+  background: var(--wb-bg-secondary, #f7f7f7);
+  border: 1px solid var(--wb-border-subtle, rgba(0, 0, 0, 0.08));
+}
+.inline-artifact__thumb-glyph {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: #6b7280;
+}
+.inline-artifact__thumb[data-kind="pdf"] .inline-artifact__thumb-glyph { background: #d9534f; }
+.inline-artifact__thumb[data-kind="docx"] .inline-artifact__thumb-glyph { background: #2f6fed; }
+.inline-artifact__thumb[data-kind="pptx"] .inline-artifact__thumb-glyph { background: #d97706; }
+.inline-artifact__thumb[data-kind="sheet"] .inline-artifact__thumb-glyph { background: #2f9d63; }
+.inline-artifact__thumb-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.inline-artifact__thumb-label { font-size: 13px; font-weight: 600; color: var(--wb-text-primary, #1f2329); }
+.inline-artifact__thumb-name { font-size: 12px; color: var(--wb-text-tertiary, #8a8f98); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* 修改文件就地 diff */
+.inline-artifact__diff { border-top: 1px solid var(--wb-border-subtle, rgba(0, 0, 0, 0.08)); }
+.inline-artifact__diff-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+  font-size: 12px;
+  color: var(--wb-text-secondary, #5a6068);
+}
+.inline-artifact__diff-toggle {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: var(--wb-text-link, #3d7bfd);
+  font-size: 12px;
+  cursor: pointer;
+}
+.inline-artifact__diff-body { max-height: 320px; overflow: auto; }
+.inline-artifact__diff-hint { padding: 8px 4px; font-size: 12px; color: var(--wb-text-tertiary, #8a8f98); }
+
+/* 全屏预览：复用 .ob-modal 外壳，只调整尺寸。 */
+.inline-artifact__fs-overlay { z-index: 60; }
+.inline-artifact__fs {
+  width: min(1100px, 92vw);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+}
+.inline-artifact__fs-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--wb-border, #e6e6e6);
+}
+.inline-artifact__fs-title { flex: 1; min-width: 0; font-size: 14px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.inline-artifact__fs-body { flex: 1; min-height: 0; overflow: auto; padding: 12px 16px; }
+.inline-artifact__fs-body .inline-artifact__frame { height: 76vh; }
+.inline-artifact__fs-body .inline-artifact__image { max-height: 76vh; object-fit: contain; }
+
+@media (prefers-reduced-motion: reduce) {
+  .inline-artifact__version-jump,
+  .inline-artifact__diff-toggle {
+    transition: none;
+  }
+}
+
+/* D-6 内联 deck 卡：首页缩略 + 页数 / 质检 / 缺口 + 导出 */
+.inline-deck {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch;
+  padding: 0.875rem;
+  border-radius: var(--wb-radius-md, 0.75rem);
+  background: var(--wb-bg-secondary);
+  border: var(--wb-hairline, 1px) solid var(--wb-border-subtle);
+}
+.inline-deck__thumb {
+  flex: none;
+  width: 12.5rem;
+  padding: 0;
+  border: var(--wb-hairline, 1px) solid var(--wb-border-subtle);
+  border-radius: 0.5rem;
+  background: var(--wb-bg-elevated);
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 0.0625rem 0.25rem rgb(0 0 0 / 0.08);
+}
+.inline-deck__thumb:hover { border-color: var(--wb-brand-primary); }
+.inline-deck__thumb:focus-visible { outline: 0.125rem solid var(--wb-brand-primary); outline-offset: 0.125rem; }
+.inline-deck__slide {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.75rem 0.875rem 0.75rem 1.25rem;
+  text-align: left;
+}
+.inline-deck__bar { position: absolute; left: 0; top: 0; bottom: 0; width: 0.375rem; background: var(--wb-brand-primary); }
+.inline-deck__title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--wb-text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.inline-deck__subtitle { font-size: 0.6875rem; color: var(--wb-text-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.inline-deck__asof { margin-top: 0.25rem; font-size: 0.625rem; color: var(--wb-text-tertiary); }
+.inline-deck__info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.inline-deck__name { font-size: 0.875rem; font-weight: 600; color: var(--wb-text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.inline-deck__stats { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.inline-deck__stat {
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--wb-text-secondary);
+  background: var(--wb-bg-hover, rgb(0 0 0 / 0.05));
+}
+.inline-deck__stat--pass { color: var(--wb-success); }
+.inline-deck__stat--warn { color: var(--wb-warning); background: var(--wb-warning-soft); }
+.inline-deck__actions { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-top: auto; }
+.inline-deck__export {
+  padding: 0.3125rem 0.75rem;
+  border: var(--wb-hairline, 1px) solid var(--wb-border);
+  border-radius: 0.5rem;
+  background: var(--wb-bg-elevated);
+  color: var(--wb-text-primary);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.inline-deck__export:hover:not(:disabled) { border-color: var(--wb-brand-primary); color: var(--wb-brand-primary); }
+.inline-deck__export:disabled { color: var(--wb-text-tertiary); cursor: default; }
+.inline-deck__status {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.75rem;
+  color: var(--wb-text-link);
+  cursor: pointer;
+  text-align: left;
+}
+.inline-deck__status--error { color: var(--wb-warning); cursor: default; }
+@media (max-width: 40rem) {
+  .inline-deck { flex-direction: column; }
+  .inline-deck__thumb { width: 100%; }
+}
+
+/* P2-7 学习资料卡：报告类型、内容块覆盖、候选逐条接受 / 拒绝 */
+.inline-learning { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.75rem; border: var(--wb-hairline) solid var(--ob-card-border); border-radius: var(--wb-radius-md); background: var(--wb-bg-primary); font-size: 0.75rem; }
+.inline-learning--empty { color: var(--wb-text-tertiary); }
+.inline-learning__head { display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+.inline-learning__title { font-size: 0.8125rem; font-weight: 600; color: var(--wb-text-strong); }
+.inline-learning__type { padding: 0 0.375rem; border-radius: var(--wb-radius-pill); background: var(--wb-bg-tertiary); color: var(--wb-text-medium); }
+.inline-learning__stats { display: flex; flex-wrap: wrap; gap: 0.375rem; color: var(--wb-text-tertiary); }
+.inline-learning__blocks { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.inline-learning__block { padding: 0 0.3125rem; border: var(--wb-hairline) solid var(--ob-card-border); border-radius: var(--wb-radius-pill); color: var(--wb-text-medium); font-variant-numeric: tabular-nums; }
+.inline-learning__proposals { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.375rem; }
+.inline-learning__proposal { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.5rem; border: var(--wb-hairline) solid var(--ob-card-border); border-radius: var(--wb-radius-md); }
+.inline-learning__proposal--accepted { border-color: var(--wb-success); }
+.inline-learning__proposal--rejected { opacity: 0.6; }
+.inline-learning__proposal-head { display: flex; align-items: baseline; gap: 0.375rem; flex-wrap: wrap; }
+.inline-learning__kind { padding: 0 0.3125rem; border-radius: var(--wb-radius-pill); background: var(--wb-bg-tertiary); color: var(--wb-text-medium); }
+.inline-learning__summary { color: var(--wb-text-strong); font-weight: 600; }
+.inline-learning__check, .inline-learning__evidence, .inline-learning__note { color: var(--wb-text-tertiary); line-height: 1.5; }
+.inline-learning__note { margin: 0; }
+.inline-learning__actions { display: flex; gap: 0.375rem; }
+.inline-learning__btn { border: var(--wb-hairline) solid var(--ob-card-border); border-radius: var(--wb-radius-pill); padding: 0.125rem 0.625rem; background: var(--wb-bg-primary); color: inherit; font: inherit; cursor: pointer; }
+.inline-learning__btn:hover { background: var(--ob-hover); }
+.inline-learning__btn:focus-visible { outline: 0.125rem solid var(--wb-border-focus); outline-offset: 0.0625rem; }
+.inline-learning__btn[aria-pressed="true"] { background: var(--wb-bg-tertiary); color: var(--wb-text-strong); font-weight: 600; }

@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "PASS": 18,
+    "FAIL": 0,
+    "TOTAL": 18,
+    "model": "gemma4:e4b",
+    "at": "2026-12-19T02:39:57.253216"
+  },
+  "items": [
+    {
+      "name": "health 健康端点",
+      "group": "A",
+      "src": "桥接/health",
+      "result": "PASS",
+      "detail": {
+        "ok": true,
+        "body": "him_v10",
+        "dir": "C:/Users/Administrator/Desktop/AI/.him_livedata"
+      }
+    },
+    {
+      "name": "OpenAI 模型发现",
+      "group": "A",
+      "src": "OpenBuddy provider 发现模型",
+      "result": "PASS",
+      "detail": [
+        "him"
+      ]
+    },
+    {
+      "name": "对话应答非空(真模型)",
+      "group": "B",
+      "src": "拍板38 端点指自有后台",
+      "result": "PASS",
+      "detail": "14.1s 答=1+1等于2。\n\n（这是一个基础且明确的计算结论，如同一个已完结的、不需要后续推"
+    },
+    {
+      "name": "真模型未降级 stub=False",
+      "group": "B",
+      "src": "元格观测",
+      "result": "PASS",
+      "detail": "cell=CellOllama mode=local"
+    },
+    {
+      "name": "话题由壳传入被解析",
+      "group": "B",
+      "src": "拍板50 话题归壳",
+      "result": "PASS",
+      "detail": "topic=真机实测"
+    },
+    {
+      "name": "说辞层未注入(人格清空)",
+      "group": "B",
+      "src": "拍板38 说辞清空",
+      "result": "PASS",
+      "detail": "答中无壳人格=True"
+    },
+    {
+      "name": "手通道完整(5类能力)",
+      "group": "B",
+      "src": "拍板37 工具门并联",
+      "result": "PASS",
+      "detail": "hands=5"
+    },
+    {
+      "name": "能力目录带用法元数据",
+      "group": "C",
+      "src": "拍板58 手说明书逐字保真",
+      "result": "PASS",
+      "detail": "count=5 元数据齐=True"
+    },
+    {
+      "name": "行为流可下拉显示",
+      "group": "C",
+      "src": "清单7 行为事件流",
+      "result": "PASS",
+      "detail": "lanes=['内省', '对话', '工作'] events=7 含动作标签=True"
+    },
+    {
+      "name": "被动GUI强制叫醒",
+      "group": "D",
+      "src": "拍板 身体强制操作",
+      "result": "PASS",
+      "detail": {
+        "ok": true,
+        "wake": {
+          "t": "2026-12-19 02:39:47",
+          "source": "被动系统",
+          "note": "GUI叫醒按钮",
+          "was_sleeping": false
+        }
+      }
+    },
+    {
+      "name": "内省通道(lane=内省)",
+      "group": "D",
+      "src": "三上下文 worksets",
+      "result": "PASS",
+      "detail": {
+        "ok": true,
+        "lane": "内省"
+      }
+    },
+    {
+      "name": "分身通道(lane=工作)",
+      "group": "D",
+      "src": "拍板52 一股神",
+      "result": "PASS",
+      "detail": {
+        "ok": true,
+        "lane": "工作"
+      }
+    },
+    {
+      "name": "PC最小身体在场维度",
+      "group": "E",
+      "src": "拍板63 缺件也能启动",
+      "result": "PASS",
+      "detail": "在场=['内存', '温度', '电量', '负载'] 缺席=['温度', '电量']"
+    },
+    {
+      "name": "采集一拍直连损失面",
+      "group": "E",
+      "src": "拍板61 读数直连不解读",
+      "result": "PASS",
+      "detail": {
+        "负载": 0.0,
+        "内存": 0.615
+      }
+    },
+    {
+      "name": "生命监测系统接入(扩列)",
+      "group": "E",
+      "src": "拍板99 新器官接入即扩列",
+      "result": "PASS",
+      "detail": [
+        "内存",
+        "温度",
+        "生命监测模拟",
+        "电量",
+        "负载"
+      ]
+    },
+    {
+      "name": "部件拔除(不预装)",
+      "group": "E",
+      "src": "拍板99 可拔",
+      "result": "PASS",
+      "detail": [
+        "内存",
+        "温度",
+        "电量",
+        "负载"
+      ]
+    },
+    {
+      "name": "本体体检可读",
+      "group": "F",
+      "src": "清单 体检",
+      "result": "PASS",
+      "detail": "键=['LOSS', '身体', '未处理', '账', '最大出度', '悬空边']"
+    },
+    {
+      "name": "全通道待办清单可读",
+      "group": "F",
+      "src": "清单 待办",
+      "result": "PASS",
+      "detail": "signals数=4"
+    }
+  ]
+}

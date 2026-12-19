@@ -221,3 +221,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== 他·Him 本体运行时数据（append-only 账本＝唯一真相源，不入仓库）=====
+.him_livedata/
+**/原始流.jsonl
+**/权限开关.json
+**/状态快照.json
+core_loss.py
+*.sqlite
+*.db
+
+# ===== 密钥 / 环境变量（KEY 永不落盘，只经环境变量注入）=====
+.env
+*.env
+**/*key*.txt
+**/*secret*
+
+# ===== 桥接/测试的临时备份与缓存 =====
+*.himbaksrc
+*.himbaksrc2
+
+# ===== 安装包与构建产物（走 Releases 附件，不入仓库；单文件 >100MiB 会被 GitHub 拒绝）=====
+*.exe
+*.msi
+release/
+dist/
+dist-electron/
+build/
+.vite/
+node_modules/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini

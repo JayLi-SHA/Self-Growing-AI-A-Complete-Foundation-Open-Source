@@ -1,0 +1,281 @@
+{
+  "summary": {
+    "pass": 45,
+    "local": 0,
+    "total": 45,
+    "verdict": "45/45 无漏测"
+  },
+  "items": [
+    {
+      "no": 1,
+      "clause": "清单1 生命监测恒运行/开机序列",
+      "module": "M1",
+      "verdict": "PASS"
+    },
+    {
+      "no": 2,
+      "clause": "清单1 事件恒带时间戳(开机记录唯一)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 3,
+      "clause": "清单2 反射三件套+候选语义+来路",
+      "module": "M2",
+      "verdict": "PASS"
+    },
+    {
+      "no": 4,
+      "clause": "清单2 场景覆盖(拍板57)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 5,
+      "clause": "清单2 双层输出协议",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 6,
+      "clause": "清单2 求助分级LOSS插队",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 7,
+      "clause": "清单2 梦境回写=纯显示镜像(拍板56)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 8,
+      "clause": "清单2 署名与来路闭环",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 9,
+      "clause": "清单3 原始流append-only唯一真相源",
+      "module": "M3",
+      "verdict": "PASS"
+    },
+    {
+      "no": 10,
+      "clause": "清单3 不可回写(无覆写API)",
+      "module": "M3",
+      "verdict": "PASS"
+    },
+    {
+      "no": 11,
+      "clause": "清单3 实时入账写穿(拍板58)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 12,
+      "clause": "清单4 恒写入无裁量",
+      "module": "M3",
+      "verdict": "PASS"
+    },
+    {
+      "no": 13,
+      "clause": "清单5 中枢分区+工作集",
+      "module": "M4",
+      "verdict": "PASS"
+    },
+    {
+      "no": 14,
+      "clause": "清单6 可挂起不可消除",
+      "module": "M5",
+      "verdict": "PASS"
+    },
+    {
+      "no": 15,
+      "clause": "清单6 休眠期报警入梦不强制唤醒(拍板53)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 16,
+      "clause": "清单7 材料可留指令无效",
+      "module": "M6/M7",
+      "verdict": "PASS"
+    },
+    {
+      "no": 17,
+      "clause": "清单7 元格三选一热降级",
+      "module": "M7",
+      "verdict": "PASS"
+    },
+    {
+      "no": 18,
+      "clause": "清单9 未命中不报错只记下限成本",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 19,
+      "clause": "清单9 检索无启动动作",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 20,
+      "clause": "清单9 导向点亮熄灭跳转",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 21,
+      "clause": "清单9 禁第二语义库",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 22,
+      "clause": "清单10 卸载无代码判据+分歧率读数",
+      "module": "M7",
+      "verdict": "PASS"
+    },
+    {
+      "no": 23,
+      "clause": "清单11 层间唯一管道=沉淀",
+      "module": "M9",
+      "verdict": "PASS"
+    },
+    {
+      "no": 24,
+      "clause": "清单11 倒排召回评分不下锁",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 25,
+      "clause": "清单12 三态权限+签名链",
+      "module": "锁",
+      "verdict": "PASS"
+    },
+    {
+      "no": 26,
+      "clause": "清单12 物理守卫+篡改还原",
+      "module": "锁",
+      "verdict": "PASS"
+    },
+    {
+      "no": 27,
+      "clause": "清单13 选片噪声+种子日志",
+      "module": "M10",
+      "verdict": "PASS"
+    },
+    {
+      "no": 28,
+      "clause": "清单13 梦账挂原话题累加(拍板54)",
+      "module": "M10",
+      "verdict": "PASS"
+    },
+    {
+      "no": 29,
+      "clause": "清单13 醒后对比入账",
+      "module": "M10",
+      "verdict": "PASS"
+    },
+    {
+      "no": 30,
+      "clause": "通则一 强制力止于语言(可跑断言)",
+      "module": "M13",
+      "verdict": "PASS"
+    },
+    {
+      "no": 31,
+      "clause": "通则二 代价自产自给LOSS",
+      "module": "M1",
+      "verdict": "PASS"
+    },
+    {
+      "no": 32,
+      "clause": "通则三 分神无数量常量",
+      "module": "M12",
+      "verdict": "PASS"
+    },
+    {
+      "no": 33,
+      "clause": "推论 保存被动检索主动",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 34,
+      "clause": "推论四 账本守恒(对话集冻结)",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 35,
+      "clause": "拍板43/44 无临时记忆库话题跳转",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 36,
+      "clause": "拍板46 同账同价",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 37,
+      "clause": "拍板50 话题=记账单位",
+      "module": "M8",
+      "verdict": "PASS"
+    },
+    {
+      "no": 38,
+      "clause": "拍板52 分神内务通道同账本",
+      "module": "M12",
+      "verdict": "PASS"
+    },
+    {
+      "no": 39,
+      "clause": "拍板55 门留着无自动卸载",
+      "module": "M7",
+      "verdict": "PASS"
+    },
+    {
+      "no": 40,
+      "clause": "拍板59 教导注入位唯一一次",
+      "module": "M13",
+      "verdict": "PASS"
+    },
+    {
+      "no": 41,
+      "clause": "J3 叙述与梦稿三重对账",
+      "module": "M10/M11",
+      "verdict": "PASS"
+    },
+    {
+      "no": 42,
+      "clause": "M11 GUI壳v0.1=CLI下拉族体检表",
+      "module": "M11",
+      "verdict": "PASS"
+    },
+    {
+      "no": 43,
+      "clause": "M14 成长区禁写码(无定价规则函数)",
+      "module": "M14",
+      "verdict": "PASS"
+    },
+    {
+      "no": 44,
+      "clause": "阶段6 开蒙冷启动注入一次",
+      "module": "—",
+      "verdict": "PASS"
+    },
+    {
+      "no": 45,
+      "clause": "阶段8 观察期checkup通道",
+      "module": "—",
+      "verdict": "PASS"
+    }
+  ],
+  "note": "逐条对照全息交付包 v1.0 法典；每条均有对应实现与测点。"
+}

@@ -1,0 +1,64 @@
+{
+  "layer": "机制层确定性验证（教会动作真实发生·与肌肉无关）",
+  "summary": {
+    "pass": 9,
+    "total": 9,
+    "verdict": "机制完备"
+  },
+  "items": [
+    {
+      "id": "M1a",
+      "desc": "TEACHING 在唯一注入位且全文一致",
+      "verdict": "PASS",
+      "detail": "system数=1 教导system数=1"
+    },
+    {
+      "id": "M1b",
+      "desc": "教导全文哈希可核",
+      "verdict": "PASS",
+      "detail": "hash=bf2f81b408521ccb"
+    },
+    {
+      "id": "M2a",
+      "desc": "hands 全字段纯搬运进供货带来路标签",
+      "verdict": "PASS",
+      "detail": "缺=[]"
+    },
+    {
+      "id": "M2b",
+      "desc": "hands 不进 system 说辞层（注入位仍唯一）",
+      "verdict": "PASS",
+      "detail": "system含工具名=False"
+    },
+    {
+      "id": "M2c",
+      "desc": "speak 返回 hands 计数正确",
+      "verdict": "PASS",
+      "detail": "hands=1"
+    },
+    {
+      "id": "M3",
+      "desc": "源码无针对问题内容的行为决策分支（非IF-FOR）",
+      "verdict": "PASS",
+      "detail": "命中=[]"
+    },
+    {
+      "id": "M4a",
+      "desc": "首次启动记一次开蒙注入",
+      "verdict": "PASS",
+      "detail": "首次=1"
+    },
+    {
+      "id": "M4b",
+      "desc": "重启不再注入（教导一次不再改）",
+      "verdict": "PASS",
+      "detail": "重启后=1"
+    },
+    {
+      "id": "M5",
+      "desc": "重启从账本 1:1 重建（教学事件不丢）",
+      "verdict": "PASS",
+      "detail": "rebuilt=4"
+    }
+  ]
+}

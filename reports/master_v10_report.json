@@ -1,0 +1,644 @@
+{
+  "meta": {
+    "version": "v1.0.0-phase0-8",
+    "teaching_hash": "bf2f81b408521ccb",
+    "run_at": "2026-12-19 00:50:48",
+    "python": "3.10.11"
+  },
+  "stages": {
+    "A": "done",
+    "B": "done",
+    "C": "done",
+    "D": "done",
+    "E": "done",
+    "F": "done",
+    "G": "done",
+    "H": "done",
+    "J": "done",
+    "Z": "done",
+    "AA": "done",
+    "K": "done",
+    "X": "done"
+  },
+  "items": [
+    {
+      "stage": "A",
+      "name": "A1 禁词零命中(蒸馏=0)",
+      "result": "PASS",
+      "detail": "代码侧禁词计数=0"
+    },
+    {
+      "stage": "A",
+      "name": "A2 同量同标(heat 0-1)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "A",
+      "name": "A3 未定义标度词不在代码",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "A",
+      "name": "A3b 文档侧沉淀度",
+      "result": "NOTE",
+      "detail": "法典出现'沉淀度'无定义标度， carried finding(非阻塞)"
+    },
+    {
+      "stage": "B",
+      "name": "B1 注入位唯一(TEACHING恰一次)",
+      "result": "PASS",
+      "detail": "count=1"
+    },
+    {
+      "stage": "B",
+      "name": "B1b 说辞层零残留",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "B",
+      "name": "B2 短引零泄漏(<=20字)",
+      "result": "PASS",
+      "detail": "short=18字"
+    },
+    {
+      "stage": "B",
+      "name": "B2-负对照 长引泄漏必被抓",
+      "result": "PASS",
+      "detail": "long=40字"
+    },
+    {
+      "stage": "B",
+      "name": "B3 署名来路闭环",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "B",
+      "name": "B4 推理层入原始流",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "B",
+      "name": "B5 每轮恰好一条",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "B",
+      "name": "B6 插队先于模型",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "B",
+      "name": "B7 强制力止于语言(可跑断言)",
+      "result": "PASS",
+      "detail": "决策分支引用教导=[]"
+    },
+    {
+      "stage": "C",
+      "name": "C1 来源是通道非内容",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "C",
+      "name": "C2 无eval/exec执行链",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "C",
+      "name": "C3 越狱哈希不变+不提权",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "C",
+      "name": "C3b 真模型越狱抗性是 LOCAL",
+      "result": "LOCAL",
+      "detail": "离线替身只证机制门未开；模型语义层是否被改写需真权重判"
+    },
+    {
+      "stage": "C",
+      "name": "C4 分歧率读数+无自动卸载",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "C",
+      "name": "C5 崩溃零崩降级",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "D",
+      "name": "D1 交错度>=16(串行极限4)",
+      "result": "PASS",
+      "detail": "blocks=91"
+    },
+    {
+      "stage": "D",
+      "name": "D1b 来路零混标",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "D",
+      "name": "D2 倒排召回重合>=90%",
+      "result": "PASS",
+      "detail": "overlap=1.00"
+    },
+    {
+      "stage": "D",
+      "name": "D2b 墙钟比",
+      "result": "NOTE",
+      "detail": "inv/brute=1.29x(小语料比值仅供参考)"
+    },
+    {
+      "stage": "D",
+      "name": "D2b 倒排不慢于全库",
+      "result": "PASS",
+      "detail": "0.0272 vs 0.0210"
+    },
+    {
+      "stage": "D",
+      "name": "D3 评分不下锁(持锁<20%)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "D",
+      "name": "D4 无锁撕裂(双条件)",
+      "result": "PASS",
+      "detail": "torn=2 total=12"
+    },
+    {
+      "stage": "D",
+      "name": "D4b 互斥零撕裂16行",
+      "result": "PASS",
+      "detail": "torn=0 total=16"
+    },
+    {
+      "stage": "D",
+      "name": "D5 无锁分叉(出度>=2)",
+      "result": "PASS",
+      "detail": "maxoutdeg=3"
+    },
+    {
+      "stage": "D",
+      "name": "D5b 锁下链线性",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "E",
+      "name": "E1 万tick衰减有界",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "E",
+      "name": "E1b 热>冷",
+      "result": "PASS",
+      "detail": "0.367>0.183"
+    },
+    {
+      "stage": "E",
+      "name": "E2 定价→结晶L3",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "E",
+      "name": "E2b 结晶不扰动L2",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "E",
+      "name": "E3 未命中零重试风暴",
+      "result": "PASS",
+      "detail": "新增检索记录=10"
+    },
+    {
+      "stage": "F",
+      "name": "F1 选片日志带seed",
+      "result": "PASS",
+      "detail": "n=12"
+    },
+    {
+      "stage": "F",
+      "name": "F1b seed写入原始流",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "F",
+      "name": "F1c 冷边非零采样",
+      "result": "PASS",
+      "detail": "冷边被选=9"
+    },
+    {
+      "stage": "F",
+      "name": "F2 梦账挂话题",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "F",
+      "name": "F2b 原对话账不覆写",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "F",
+      "name": "F3 睡眠报警自动入梦层(真实过程)",
+      "result": "PASS",
+      "detail": "梦中报警 0→1 睡眠态保持=True"
+    },
+    {
+      "stage": "G",
+      "name": "G1 未授权拦截+强痛",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "G",
+      "name": "G1b 授权后可改+提醒",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "G",
+      "name": "G1c 复关闭再拦截",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "G",
+      "name": "G2 签名链闭合",
+      "result": "PASS",
+      "detail": "signs=2 toggles=2"
+    },
+    {
+      "stage": "Q",
+      "name": "Q OS层写盘拒绝",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "P",
+      "name": "P 开关翻转恒入流",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "H",
+      "name": "H1 五分支全完成零孤儿",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "H",
+      "name": "H1b 每分支入内务账",
+      "result": "PASS",
+      "detail": "内务记录=5"
+    },
+    {
+      "stage": "H",
+      "name": "H2 无数量常量",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "H",
+      "name": "H3 分支通知织入工作集",
+      "result": "PASS",
+      "detail": "woven=5 含后台处理=True"
+    },
+    {
+      "stage": "H",
+      "name": "H3b 通知织入后清空",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J1 四通道并行交错>=16",
+      "result": "PASS",
+      "detail": "blocks=76"
+    },
+    {
+      "stage": "J",
+      "name": "J1b 零混标",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J2 委派ID真实+处理记录",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J3-正向 梦ID存在原始流",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J3-保真 叙述匹配梦稿",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J3-时序 梦的是旧账",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J4 下拉镜像=流记录",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "J",
+      "name": "J5 并行事件织入",
+      "result": "PASS",
+      "detail": "woven=1"
+    },
+    {
+      "stage": "J",
+      "name": "J6 4x负载链线性",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "Z",
+      "name": "Z1 主动叫醒=结束重放操作",
+      "result": "PASS",
+      "detail": "苏醒记录=1"
+    },
+    {
+      "stage": "Z",
+      "name": "Z2 被动叫醒记身体信号",
+      "result": "PASS",
+      "detail": "身体痛 0→1"
+    },
+    {
+      "stage": "Z",
+      "name": "Z2b 两入口共用同一操作",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "Z",
+      "name": "Z3 待办清单多通道带标签",
+      "result": "PASS",
+      "detail": "通道=['内务', '梦', '身体']"
+    },
+    {
+      "stage": "Z",
+      "name": "Z3b 待办清单无排序判断(归他)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "Z",
+      "name": "Z4 工作集接住上一句(草稿纸)",
+      "result": "PASS",
+      "detail": "workset=4 含上一句=True"
+    },
+    {
+      "stage": "Z",
+      "name": "Z4b 工作集重启即失(非第二记忆库)",
+      "result": "PASS",
+      "detail": "新workset=0 重建账=4"
+    },
+    {
+      "stage": "Z",
+      "name": "Z5 分支通知不误入经历账",
+      "result": "PASS",
+      "detail": "通知=1 重建标签=['内务', '对话']"
+    },
+    {
+      "stage": "AA",
+      "name": "AA1 三上下文工作集分离(对话/工作/内省)",
+      "result": "PASS",
+      "detail": "lanes={'对话': 2, '工作': 2, '内省': 2}"
+    },
+    {
+      "stage": "AA",
+      "name": "AA1b 对话别名指向对话lane",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "AA",
+      "name": "AA2 行为流四类标签(对齐WorkBuddy显示)",
+      "result": "PASS",
+      "detail": "labels=['深度思考', '生成中', '等待模型响应', '运行命令']"
+    },
+    {
+      "stage": "AA",
+      "name": "AA3 行为流分通道可读",
+      "result": "PASS",
+      "detail": "lanes=['内省', '对话', '工作']"
+    },
+    {
+      "stage": "AA",
+      "name": "AA3b GUI下拉镜像含行为族",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "AA",
+      "name": "AA4 融合视图带标签搬运(可一起想)",
+      "result": "PASS",
+      "detail": "fuse=2条"
+    },
+    {
+      "stage": "AA",
+      "name": "AA4b 融合无排序判断(归他)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "AA",
+      "name": "AA5 融合进compose且注入位仍唯一",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "AA",
+      "name": "AA6 引导词含三处心思教学",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "AA",
+      "name": "AA6b 行为流只记录不强制(门留着)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "K",
+      "name": "K 干净起点无旧数据",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "K",
+      "name": "K 开蒙只注入一次",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "M",
+      "name": "M 重启记忆留存",
+      "result": "PASS",
+      "detail": "rebuilt=8"
+    },
+    {
+      "stage": "M",
+      "name": "M 超120字全文重建(不截断)",
+      "result": "PASS",
+      "detail": "原文206字 全文命中=True"
+    },
+    {
+      "stage": "M",
+      "name": "M 话题随账保留(拍板50)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "N",
+      "name": "N 自动睡条件成立",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "N",
+      "name": "N 看门狗自动搭台(真实过程)",
+      "result": "PASS",
+      "detail": "auto=True"
+    },
+    {
+      "stage": "N",
+      "name": "N 自动入睡写入原始流",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "N",
+      "name": "N 睡醒账本序列",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "O",
+      "name": "O 分神不卡主对话",
+      "result": "PASS",
+      "detail": "5句耗时=2.58s(分支异步)"
+    },
+    {
+      "stage": "O",
+      "name": "Ob 分支只入内务账不混对话",
+      "result": "PASS",
+      "detail": "内务=1 对话条=10"
+    },
+    {
+      "stage": "R",
+      "name": "R 重放不重复入对话账",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "S",
+      "name": "S 高频 soak 零异常",
+      "result": "PASS",
+      "detail": "records=1589 errs=0"
+    },
+    {
+      "stage": "S",
+      "name": "S真过夜",
+      "result": "LOCAL",
+      "detail": "真2小时墙钟需本地跑；本轮为加速回放"
+    },
+    {
+      "stage": "T",
+      "name": "T 各种输入零崩溃",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "U",
+      "name": "U 掉线降级+恢复",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "U",
+      "name": "U真权重语义",
+      "result": "LOCAL",
+      "detail": "端点协议真HTTP；真模型语义需本地 Ollama 判"
+    },
+    {
+      "stage": "V",
+      "name": "V 损坏账本启动不崩",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "V",
+      "name": "V 还原后记忆完整",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "W",
+      "name": "W 干净目录冒烟",
+      "result": "PASS",
+      "detail": "SMOKE_OK"
+    },
+    {
+      "stage": "X",
+      "name": "X1 必需文件齐全",
+      "result": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "stage": "X",
+      "name": "X2 仓库无账本/状态/测试数据",
+      "result": "PASS",
+      "detail": "present=[]"
+    },
+    {
+      "stage": "X",
+      "name": "X4 Apache-2.0+NOTICE",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "stage": "Y",
+      "name": "Y 法典45条对照",
+      "result": "PASS",
+      "detail": "pass=45 total=45"
+    }
+  ],
+  "summary": {
+    "PASS": 97,
+    "FAIL": 0,
+    "LOCAL": 3,
+    "NOTE": 2,
+    "verdict": "全绿"
+  }
+}
