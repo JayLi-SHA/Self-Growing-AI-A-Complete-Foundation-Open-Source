@@ -12,7 +12,7 @@
 KEY 只从环境变量 HIM_CLOUD_KEY 读，不落盘。
 用法：
   HIM_CLOUD_KEY=... HIM_CLOUD_ENDPOINT=... HIM_CLOUD_MODEL=... \
-  "C:/Program Files/Python310/python.exe" him_teaching_test.py
+  python him_teaching_test.py
 """
 import os, sys, json, tempfile, shutil, time
 

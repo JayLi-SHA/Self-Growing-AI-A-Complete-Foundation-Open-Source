@@ -1,0 +1,15 @@
+# Stamp: JayLi·SHA1988
+# 落款: JayLi（李嘉·SHA1988） ｜ 钢印: JayLi·SHA1988 ｜ Apache-2.0
+# 本体与桥接运行依赖（Python 3.10+）
+# 安装：pip install -r core/requirements.txt
+
+# --- 运行必需 ---
+requests>=2.32.4 # him_bridge.py 云元格（CellCloud）HTTP 调用
+psutil>=5.9             # him_v10.py 硬件真读（CPU/内存/磁盘/电量/温度）
+
+# --- 报告生成（gen_*.py，按需）---
+python-docx>=1.0        # 所有 docx 报告生成脚本
+
+# --- GUI 压力测试（stress_gui.py，可选）---
+# 只跑本体/桥接/主考卷时可不装；浏览器驱动需另执行 playwright install chromium
+playwright>=1.40        # stress_gui.py 大数据与长跑测试

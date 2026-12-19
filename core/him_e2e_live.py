@@ -5,7 +5,10 @@ him_e2e_live.py — 壳 ↔ 本体 全通道真机实测
 用真实 HTTP 请求驱动 him_bridge 的全部端点（等效 GUI 点击），
 真模型 gemma4:e4b 走 Ollama，每条证据落 JSON。
 """
-import json, time, urllib.request, urllib.error, datetime, sys
+import json, time, urllib.request, urllib.error, datetime, sys, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPORTS = os.path.join(ROOT, "reports")
+os.makedirs(REPORTS, exist_ok=True)
 
 BASE = "http://127.0.0.1:11436"
 RESULTS = []
@@ -185,7 +188,8 @@ print(f"真机实测总判定: {summary}")
 print("=" * 66)
 
 out = {"summary": summary, "items": RESULTS}
-with open("C:/Users/Administrator/Desktop/AI/him_e2e_live_report.json", "w", encoding="utf-8") as f:
+_ev = os.path.join(REPORTS, "him_e2e_live_report.json")
+with open(_ev, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
-print("证据已落: 桌面/AI/him_e2e_live_report.json")
+print("证据已落: " + _ev)
 sys.exit(0 if n_fail == 0 else 1)
