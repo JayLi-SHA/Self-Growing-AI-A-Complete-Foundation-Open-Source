@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/louloulin/OpenBuddy/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/louloulin/OpenBuddy/release.yml?branch=main&label=build" alt="build"></a>
+  <a href="https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/release.yml?branch=main&label=build" alt="build"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey" alt="platform">
-  <a href="https://github.com/louloulin/OpenBuddy/issues"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <a href="https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/issues"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
 > [!IMPORTANT]
@@ -45,7 +45,7 @@
 
 ### 方式 A：使用预览产物
 
-从 [Releases](https://github.com/louloulin/OpenBuddy/releases) 获取审核包。当前构建未签名，macOS 首次打开需要「右键 → 打开」。
+从 [Releases](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/releases) 获取审核包。当前构建未签名，macOS 首次打开需要「右键 → 打开」。
 
 ### 方式 B：从源码运行
 
@@ -145,7 +145,7 @@ OpenBuddy 是 MIT 许可的开源项目。欢迎从以下方式开始：
 
 - 修复文档、补充中文 / 英文表达：[用户手册](docs/user-guide.md)、[功能状态总表](docs/FEATURE-STATUS.md)
 - 贡献 Buddy 模板、专家包与技能配置（路线图见 [产品主张](docs/VISION.md)）
-- 认领 `good first issue`：[Issues](https://github.com/louloulin/OpenBuddy/issues)
+- 认领 `good first issue`：[Issues](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/issues)
 
 改动前后请跑一遍：`pnpm test`、`pnpm check:docs`、`pnpm audit:ipc`。
 

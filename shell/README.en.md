@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/louloulin/OpenBuddy/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/louloulin/OpenBuddy/release.yml?branch=main&label=build" alt="build"></a>
+  <a href="https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/release.yml?branch=main&label=build" alt="build"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey" alt="platform">
 </p>
@@ -42,7 +42,7 @@ Most AI tools are one-shot chats: close the window and they forget you, while yo
 
 ### Option A: preview build
 
-Grab a review artifact from [Releases](https://github.com/louloulin/OpenBuddy/releases). The build is unsigned, so on macOS use **right-click → Open** the first time.
+Grab a review artifact from [Releases](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/releases). The build is unsigned, so on macOS use **right-click → Open** the first time.
 
 ### Option B: from source
 
@@ -141,7 +141,7 @@ OpenBuddy is MIT licensed. Good starting points:
 
 - Improve docs and translations: [user guide](docs/user-guide.md), [feature status](docs/FEATURE-STATUS.md)
 - Contribute buddy templates, expert packs and skills (see the [vision](docs/VISION.md) roadmap)
-- Pick up a `good first issue`: [Issues](https://github.com/louloulin/OpenBuddy/issues)
+- Pick up a `good first issue`: [Issues](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/issues)
 
 Before submitting: `pnpm test`, `pnpm check:docs`, `pnpm audit:ipc`.
 

@@ -52,7 +52,7 @@ pnpm test:electron-ui      # 真实 Electron 走查（本地 fixture）
 
 ## 提交与讨论
 
-- 问题与建议：[Issues](https://github.com/louloulin/OpenBuddy/issues)
+- 问题与建议：[Issues](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/issues)
 - 传播与产品思路：[增长与传播计划](docs/GROWTH.md)
 - 产品方向：[让每个人都能拥有自己的 Buddy](docs/VISION.md)
 

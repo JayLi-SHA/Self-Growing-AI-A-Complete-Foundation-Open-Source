@@ -10,7 +10,7 @@ OpenBuddy 是一个本地优先的桌面 AI 工作台：界面是 WorkBuddy 风�
 
 ## 1. 安装与首次启动
 
-- 安装包：从 [Releases](https://github.com/louloulin/OpenBuddy/releases) 获取 macOS（`.dmg`）或 Windows（`.exe`）审核产物。当前构建未签名，macOS 首次打开需右键 →「打开」；不提供 Linux 安装包。
+- 安装包：从 [Releases](https://github.com/JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source/releases) 获取 macOS（`.dmg`）或 Windows（`.exe`）审核产物。当前构建未签名，macOS 首次打开需右键 →「打开」；不提供 Linux 安装包。
 - 从源码运行（开发者）：
 
 ```bash
