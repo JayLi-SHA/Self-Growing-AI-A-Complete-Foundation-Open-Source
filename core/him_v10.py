@@ -9,7 +9,7 @@
 外接壳只需 import Him，把 GUI 说辞层清空、端点指向本模块即可。
 沙箱里元格默认离线 Stub；真权重用 CellHub(mode='local'/'cloud') 热切换。
 """
-import os, sys, json, time, uuid, math, random, threading, difflib, hashlib, shutil
+import os, sys, json, time, uuid, math, random, threading, difflib, hashlib, shutil, subprocess
 from datetime import datetime
 
 try:
@@ -205,6 +205,7 @@ class Loss:
     def __init__(self, stream):
         self.stream = stream
         self.state = {"电量": 0.0, "温度": 0.2, "内存": 0.1, "负载": 0.1, "调用成本": 0.0}
+        self.non_pain = set()               # 非应激维度(如时钟节律)：真读但不产生痛
         self.events = []
         self.suspended = set()               # 挂起：只降抢占强度，信号源仍在
         self.lock = threading.Lock()
@@ -225,7 +226,7 @@ class Loss:
             if len(h) > 32:                  # 环形：只看最近一截曲线，无限增长会撑爆账
                 del h[0]
         # 状态型自动消警：越阈则痛，回落则消
-        if val >= self.THRESHOLD:
+        if val >= self.THRESHOLD and dim not in self.non_pain:
             exists = any(e["title"] == f"{dim}过高" for e in self.events)
             if not exists:
                 self.pain(f"{dim}过高", f"状态型 {dim}={val:.2f}", kind="state", auto=True,
@@ -645,6 +646,125 @@ class SleepClock:
 #   身体长一块，矩阵扩一维（拍板99）；硬件上限非必要部件，缺了也能启动（拍板63）。
 #   PC=最小身体；未来机器人身体部件/生命监测系统在 attach_external 留口接入，框架不变。
 # ============================================================================
+# ============================================================================
+# M1b-0 硬件真读适配层·跨平台自适应（不写死任何型号）
+#   只探测"这台机器有哪些可用接口"，接口可用性缓存；数值每次真读，绝不缓存。
+#   任何接口缺失 -> 该维度返回 None -> BodyBus 记缺席（拍板63），不报错。
+#   每个下载者的机器都不同，自适应：有显卡读显卡，没显卡就缺席，不影响启动。
+# ============================================================================
+def _which_cmd(names):
+    for n in names:
+        try:
+            p = shutil.which(n)
+            if p:
+                return p
+        except Exception:
+            pass
+    return None
+
+
+_NVIDIA_SMI = None
+_NVIDIA_CHECKED = False
+_GPU_SNAP = {"t": 0.0, "v": None}
+
+
+def _gpu_smi():
+    """真读 GPU：返回 (温度C, 利用率%, 显存已用MiB, 显存总量MiB) 或 None。"""
+    global _NVIDIA_SMI, _NVIDIA_CHECKED
+    if not _NVIDIA_CHECKED:
+        _NVIDIA_CHECKED = True
+        _NVIDIA_SMI = _which_cmd(["nvidia-smi"])
+    if not _NVIDIA_SMI:
+        return None
+    try:
+        kw = dict(stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=3)
+        if os.name == "nt":
+            kw["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        out = subprocess.run(
+            [_NVIDIA_SMI,
+             "--query-gpu=temperature.gpu,utilization.gpu,memory.used,memory.total",
+             "--format=csv,noheader,nounits"], **kw).stdout
+        lines = [x.strip() for x in out.decode("utf-8", "ignore").splitlines() if x.strip()]
+        if not lines:
+            return None
+        parts = [x.strip() for x in lines[0].split(",")]
+        if len(parts) < 4:
+            return None
+        return float(parts[0]), float(parts[1]), float(parts[2]), float(parts[3])
+    except Exception:
+        return None
+
+
+def _gpu_snapshot():
+    """同一拍内 0.5s 共享一次真读；跨拍每次新鲜真读。"""
+    now = time.monotonic()
+    snap = _GPU_SNAP
+    if snap["v"] is not None and now - snap["t"] < 0.5:
+        return snap["v"]
+    v = _gpu_smi()
+    snap["t"] = now
+    snap["v"] = v
+    return v
+
+
+_TEMP_READERS = None
+
+
+def _temp_readers():
+    """探测本机可用的温度源（只探测一次），返回读取器列表。"""
+    global _TEMP_READERS
+    if _TEMP_READERS is not None:
+        return _TEMP_READERS
+    rs = []
+    if HAS_PS and hasattr(psutil, "sensors_temperatures"):
+        def _psutil_temp():
+            ts = psutil.sensors_temperatures() or {}
+            vals = [s.current for arr in ts.values() for s in arr
+                    if getattr(s, "current", None) is not None]
+            return max(vals) if vals else None
+        rs.append(_psutil_temp)
+    if os.path.isdir("/sys/class/thermal"):
+        def _sysfs_temp():
+            vals = []
+            try:
+                for name in os.listdir("/sys/class/thermal"):
+                    if name.startswith("thermal_zone"):
+                        try:
+                            with open("/sys/class/thermal/%s/temp" % name) as f:
+                                vals.append(int(f.read().strip()) / 1000.0)
+                        except Exception:
+                            pass
+            except Exception:
+                return None
+            return max(vals) if vals else None
+        rs.append(_sysfs_temp)
+    if os.name == "nt":
+        ps = _which_cmd(["powershell.exe", "powershell"])
+        if ps:
+            def _wmi_temp():
+                try:
+                    kw = dict(stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=4)
+                    kw["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+                    script = ("(Get-CimInstance -Namespace root/wmi -ClassName "
+                              "MSAcpi_ThermalZoneTemperature -ErrorAction SilentlyContinue | "
+                              "Select-Object -First 1 -ExpandProperty CurrentTemperature)")
+                    out = subprocess.run([ps, "-NoProfile", "-Command", script], **kw).stdout
+                    lines = [x.strip() for x in out.decode("utf-8", "ignore").splitlines() if x.strip()]
+                    if not lines:
+                        return None
+                    return float(lines[0]) / 10.0 - 273.15
+                except Exception:
+                    return None
+            rs.append(_wmi_temp)
+    def _gpu_temp():
+        g = _gpu_snapshot()
+        return g[0] if g else None
+    rs.append(_gpu_temp)
+    _TEMP_READERS = rs
+    return rs
+
+
+
 class BodyBus:
     def __init__(self, loss, stream=None):
         self.loss = loss
@@ -657,47 +777,84 @@ class BodyBus:
         self._install_pc_body()
 
     def _install_pc_body(self):
-        # PC 最小身体：只做量纲归一，不做"好/坏"语义判断；读不到即缺席。
-        if not HAS_PS:
-            return
-        def cpu():
-            try:
-                return max(0.0, min(1.0, psutil.cpu_percent(interval=None) / 100.0))
-            except Exception:
-                return None
-        def mem():
-            try:
-                return max(0.0, min(1.0, psutil.virtual_memory().percent / 100.0))
-            except Exception:
-                return None
-        def temp():
-            try:
-                ts = psutil.sensors_temperatures() if hasattr(psutil, "sensors_temperatures") else {}
-                vals = [s.current for arr in (ts or {}).values() for s in arr
-                        if getattr(s, "current", None) is not None]
-                return max(0.0, min(1.0, max(vals) / 100.0)) if vals else None
-            except Exception:
-                return None
-        def batt():
-            try:
-                b = psutil.sensors_battery() if hasattr(psutil, "sensors_battery") else None
-                if b is None or b.percent is None:
+        """PC 身体：运行时自适应探测，逐项真读本机硬件；读不到即缺席（拍板63）。
+        只做量纲归一，不做"好/坏"语义判断；不写死任何型号或配置。"""
+        if HAS_PS:
+            def cpu():
+                try:
+                    return max(0.0, min(1.0, psutil.cpu_percent(interval=None) / 100.0))
+                except Exception:
                     return None
-                return max(0.0, min(1.0, 1.0 - b.percent / 100.0))  # 枯竭度
+            def mem():
+                try:
+                    return max(0.0, min(1.0, psutil.virtual_memory().percent / 100.0))
+                except Exception:
+                    return None
+            def batt():
+                try:
+                    b = psutil.sensors_battery() if hasattr(psutil, "sensors_battery") else None
+                    if b is None or b.percent is None:
+                        return None
+                    return max(0.0, min(1.0, 1.0 - b.percent / 100.0))  # 枯竭度
+                except Exception:
+                    return None
+            def disk():
+                try:
+                    u = psutil.disk_usage(os.path.abspath(os.sep))
+                    return max(0.0, min(1.0, u.percent / 100.0))
+                except Exception:
+                    return None
+            self.register("负载", cpu)
+            self.register("内存", mem)
+            self.register("电量", batt)       # 有电池真读，无则缺席
+            self.register("磁盘", disk)
+
+        def temperature():
+            """多源真读温度：psutil / Linux sysfs / Windows WMI / GPU，取有效最大值。"""
+            for r in _temp_readers():
+                try:
+                    v = r()
+                except Exception:
+                    v = None
+                if v is not None and v > 0:
+                    return max(0.0, min(1.0, v / 100.0))   # 摄氏度归一(0-100C)
+            return None
+        self.register("温度", temperature)
+
+        def gpu_temp():
+            g = _gpu_snapshot()
+            return max(0.0, min(1.0, g[0] / 100.0)) if g else None
+        def gpu_util():
+            g = _gpu_snapshot()
+            return max(0.0, min(1.0, g[1] / 100.0)) if g else None
+        def gpu_mem():
+            g = _gpu_snapshot()
+            return max(0.0, min(1.0, g[2] / g[3])) if g and g[3] else None
+        self.register("显卡温度", gpu_temp)
+        self.register("显卡负载", gpu_util)
+        self.register("显存", gpu_mem)
+
+        def clock():
+            """真读系统时钟：一天中的位置(0..1)，节律而非应激。"""
+            try:
+                n = datetime.now()
+                return max(0.0, min(1.0,
+                           (n.hour * 3600 + n.minute * 60 + n.second) / 86400.0))
             except Exception:
                 return None
-        self.register("负载", cpu)
-        self.register("内存", mem)
-        self.register("温度", temp)     # 本机无此接口 → 缺席
-        self.register("电量", batt)     # 本机无电池 → 缺席
+        self.register("时钟", clock, stress=False)   # 真读系统时钟：节律，不产生痛
 
-    def register(self, name, reader):
+    def register(self, name, reader, stress=True):
         if not callable(reader):
             raise TypeError("reader 必须是可调用")
         self.readers[name] = reader
         self.absent.discard(name)
         if name not in self.loss.state:
             self.loss.state[name] = 0.0        # 身体长一块，损失面扩一维
+        if stress:
+            self.loss.non_pain.discard(name)
+        else:
+            self.loss.non_pain.add(name)       # 节律读数：真读可见，但不产生痛
         return name
 
     def attach_external(self, name, reader):
