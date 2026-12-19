@@ -2,13 +2,13 @@
 Copyright 2026 JayLi·SHA1988 (李嘉)
 
 本产品依据《他的架构·全息交付包 v1.0》（法典第十二稿）与 v1.1 增补卷实现。
-本体与示例代码以 Apache License, Version 2.0 授权（见 LICENSE）。
+本体与参考实现代码以 Apache License, Version 2.0 授权（见 LICENSE）。
 
 架构与法典原创设计：JayLi（李嘉·SHA1988）
 实现与沙箱验证：2026-12-18
 
-本仓库为架构示例发布，非商业产品。衍生与再分发须保留本声明及 LICENSE / NOTICE /
-THIRD_PARTY_NOTICES；其中对 OpenBuddy 桌面壳的示例改动还须遵守其 MIT 许可与
+本仓库为开源参考实现发布，非商业产品。衍生与再分发须保留本声明及 LICENSE / NOTICE /
+THIRD_PARTY_NOTICES；其中对 OpenBuddy 桌面壳的接入改动还须遵守其 MIT 许可与
 shell/HIM-SHELL-NOTICE.md 的署名要求。
 
 本仓库不附带任何模型权重，也不附带 Ollama；本地肌肉需使用者自行安装配置。
