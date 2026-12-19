@@ -4,7 +4,7 @@ import { execFile } from "node:child_process";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, normalize } from "node:path";
 import { promisify } from "node:util";
 import { parseWorktreePorcelain, worktreeCommands } from "./worktrees.js";
 
@@ -59,7 +59,8 @@ describe("git worktree (G4-5)", () => {
     };
     expect(listed.gitRepo).toBe(true);
     expect(listed.worktrees.map((row) => row.main)).toEqual([true, false]);
-    expect(listed.worktrees[1].path).toBe(created.path);
+    // git 输出用 `/`、realpath 用平台分隔符；按平台归一化后比较同一路径。
+    expect(normalize(listed.worktrees[1].path)).toBe(normalize(created.path));
 
     await expect(call("worktree_create", { cwd: repo, name: "--bad" })).rejects.toThrow();
     await expect(call("worktree_create", { cwd: repo, name: "feat-login" })).rejects.toThrow();

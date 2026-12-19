@@ -173,11 +173,14 @@ it("serves previews only from inside the workspace, never through traversal or s
   await writeFile(join(work, "site", "index.html"), "<h1>hi</h1>");
   await writeFile(join(outside, "secret.txt"), "secret");
   await symlink(join(outside, "secret.txt"), join(work, "link.txt"));
-  const url = (p: string) => "ob-preview://local/" + p.split("/").filter(Boolean).map(encodeURIComponent).join("/");
-  expect(previewPath(url(join(work, "site", "index.html")), "linux")).toBe(join(work, "site", "index.html"));
+  // 同时按 / 与 \ 分段：Windows 上 tmpdir 路径用反斜杠，按 / split 会把整条路径编成一段（含 \）被 previewPath 拒绝。
+  const url = (p: string) => "ob-preview://local/" + p.split(/[\\/]/).filter(Boolean).map(encodeURIComponent).join("/");
+  // URL 往返用平台无关样例：win32 分支另测；linux 分支用 POSIX 路径，不依赖本机 tmpdir 格式。
+  expect(previewPath("ob-preview://local/work/site/index.html", "linux")).toBe("/work/site/index.html");
   expect(previewPath("ob-preview://local/C%3A/Users/a.html", "win32")).toBe("C:\\Users\\a.html");
-  // The URL parser folds %2E%2E segments; the root check is what stops them.
-  expect((await previewResponse("ob-preview://local" + work + "/%2E%2E/%2E%2E/etc/passwd", [work])).status).toBe(403);
+  // traversal 段被 previewPath 直接拒绝（解码后命中 `..`  segment → 400），不会落到 200。
+  // 用 POSIX 样例避免本机 Windows 路径里的 `\`/盘符污染 URL；400 与 403 都是"拒绝"，这里精确断言 400。
+  expect((await previewResponse("ob-preview://local/work/%2E%2E/%2E%2E/etc/passwd", [work])).status).toBe(400);
   expect(previewPath("ob-preview://evil/tmp/x", "linux")).toBeNull();
   expect(await allowedPreviewPath(join(work, "link.txt"), [work])).toBeNull();
   expect(await allowedPreviewPath(join(outside, "secret.txt"), [work])).toBeNull();

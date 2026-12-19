@@ -3,7 +3,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { SessionManager } from "@earendil-works/pi-coding-agent";
 import { SessionSearchIndex, highlightRanges, makeSnippet, readSessionInfo, searchTerms, searchableText } from "../src/session-search";
 
@@ -62,14 +62,16 @@ describe("SessionSearchIndex (pii W1.4)", () => {
     write(dir, "/work/b", [["随便聊聊", "今天天气不错"]]);
     const { index } = counting(dir);
     const hits = await index.search("季度报告");
-    expect(hits.map((h) => h.session.cwd)).toEqual(["/work/a"]);
+    // Pi SDK 按平台 normalize cwd：POSIX 原样，Windows 解析为盘符绝对路径。
+    expect(hits.map((h) => h.session.cwd)).toEqual([resolve("/work/a")]);
     expect(hits[0].matchedIn).toBe("content");
     expect(hits[0].matchCount).toBe(2);
     expect(hits[0].snippet.slice(hits[0].matches[0][0], hits[0].matches[0][1])).toBe("季度报告");
-    expect((await index.search("脚本 报告")).map((h) => h.session.cwd)).toEqual(["/work/b"]);
+    const workB = resolve("/work/b");
+    expect((await index.search("脚本 报告")).map((h) => h.session.cwd)).toEqual([workB]);
     expect(await index.search("脚本 天气")).toEqual([]);
-    expect((await index.search("报告", { cwd: "/work/b" })).map((h) => h.session.cwd)).toEqual(["/work/b"]);
-    const titled = await index.search("天气 周报", { title: (s) => (s.cwd === "/work/b" && s.firstMessage === "随便聊聊" ? "周报草稿" : "") });
+    expect((await index.search("报告", { cwd: workB })).map((h) => h.session.cwd)).toEqual([workB]);
+    const titled = await index.search("天气 周报", { title: (s) => (s.cwd === workB && s.firstMessage === "随便聊聊" ? "周报草稿" : "") });
     expect(titled).toHaveLength(1);
     expect(titled[0].matchedIn).toBe("both");
     expect(await index.search("   ")).toEqual([]);

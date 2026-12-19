@@ -83,7 +83,7 @@ pnpm dev:electron          # 原生桌面开发
 > 以下截图来自本地 fixture 的 UI 验证流程，不包含真实用户数据或凭据。原始图集位于 `docs/plan/shots-20261121-penguin/`，此处为便于阅读挑选并归档到 `docs/screenshots/`。
 
 <p align="center">
-  <img src="docs/screenshots/01-home.png" alt="OpenBuddy 首页" width="820">
+  <img src="docs/screenshots/01-home.png" alt="他·Him 首页" width="820">
 </p>
 <p align="center"><sub>首页：场景模板、任务入口、模型与权限状态</sub></p>
 

@@ -20,7 +20,7 @@ describe("HomePage §9.2 首页/空会话", () => {
   it("空态只保留：问候 + 输入卡 + 最多 4 张启动建议 + 最近任务入口", () => {
     render(<HomePage {...base} />);
     // 问候/标题。
-    expect(screen.getByText("OpenBuddy")).toBeInTheDocument();
+    expect(screen.getByText("他·Him")).toBeInTheDocument();
     expect(screen.getByText("你的职场超能力")).toBeInTheDocument();
     // 居中输入卡（同一个 Composer）。
     expect(screen.getByRole("textbox")).toBeInTheDocument();

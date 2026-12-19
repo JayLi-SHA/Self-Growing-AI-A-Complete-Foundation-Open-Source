@@ -138,6 +138,8 @@ export interface PptxSpec {
 export interface PptxBuildOptions {
   /** Maps an image block path to an absolute, already-authorised file path; null skips the image. */
   resolveImage?: (path: string) => string | null;
+  /** 图表中间文件的临时根目录；缺省用系统 tmpdir。可注入以便隔离/权限受限环境。 */
+  tempRoot?: string;
 }
 
 const LIMITS = {
@@ -1049,7 +1051,7 @@ export async function buildPptx(spec: PptxSpec, options: PptxBuildOptions = {}):
   const plan = planDeckPages(spec, { imageAvailable: (path) => Boolean(options.resolveImage?.(path)) });
   const usesCharts = plan.pages.some((page) => page.items.some((item) => item.kind === "chart"));
   // officegen writes each chart's embedded workbook to tempDir before packaging; keep it out of the cwd.
-  const tempDir = usesCharts ? await mkdtemp(join(tmpdir(), "ob-pptx-")) : null;
+  const tempDir = usesCharts ? await mkdtemp(join(options.tempRoot ?? tmpdir(), "ob-pptx-")) : null;
   try {
     const doc = (tempDir ? officegen({ type: "pptx", tempDir: `${tempDir}${sep}` }) : officegen("pptx")) as PptxDoc & { setWidescreen?: (wide: boolean) => void; makeNewSlide(): SlideHandle };
     doc.setWidescreen?.(true);

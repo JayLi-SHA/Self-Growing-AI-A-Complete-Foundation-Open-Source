@@ -2,7 +2,7 @@
 // @vitest-environment node
 // B2b: ob_xlsx is a normal Pi tool — permission gate, checkpoint snapshot, file on disk.
 import { existsSync, readFileSync, realpathSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { sdkFixture, until, type FixtureRequest } from "./helpers/sdk-fixture.js";
 
@@ -153,7 +153,7 @@ describe("办公产物工具 (B2b)", () => {
 
     // Both files belong to the one tool call, so a turn revert removes them together.
     const all = (await f.call("checkpoint_list", { sessionId: f.sid })) as Array<{ toolCallId?: string; path: string }>;
-    const mine = all.filter((record) => record.toolCallId === "office-4").map((record) => record.path.split("/").pop());
+    const mine = all.filter((record) => record.toolCallId === "office-4").map((record) => basename(record.path));
     expect(mine.sort()).toEqual(["industry.deck.json", "industry.pptx"]);
   });
 

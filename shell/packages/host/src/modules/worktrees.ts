@@ -1,7 +1,7 @@
 // Stamp: JayLi·SHA1988
 import { execFile } from "node:child_process";
 import { access, realpath } from "node:fs/promises";
-import { join } from "node:path";
+import { join, normalize } from "node:path";
 import { promisify } from "node:util";
 import { protocolError } from "@openbuddy/protocol/errors";
 import { text } from "@openbuddy/services/settings/settings";
@@ -95,9 +95,12 @@ export function worktreeCommands(_ctx: HostContext): HostModule {
       const root = await repoRoot(cwd);
       if (!root) throw protocolError("not_a_git_repo", "这个任务不在 git 仓库里");
       const { stdout } = await run("git", ["-C", root, "worktree", "list", "--porcelain"], { timeout: 10_000 });
-      // 两侧都取真实路径再比：git 报的是规范化后的路径，界面可能拿到 /var 形式。
-      const wanted = await realpath(path).catch(() => path);
-      const row = parseWorktreePorcelain(stdout).find((item) => item.path === path || item.path === wanted);
+      // 两侧都取真实路径并归一化分隔符再比：git 报的是 `/` 形式，界面/realpath 在 Windows 上是 `\`，
+      // macOS 上 /var ↔ /private/var。不归一化会让 Windows 上 create 返回的路径无法 remove。
+      const wanted = normalize(await realpath(path).catch(() => path));
+      const row = parseWorktreePorcelain(stdout).find(
+        (item) => normalize(item.path) === normalize(path) || normalize(item.path) === wanted,
+      );
       if (!row) throw protocolError("not_found", "这不是这个仓库的工作树");
       if (row.main) throw protocolError("worktree_main", "主工作区不能这样移除");
       await run("git", ["-C", root, "worktree", "remove", "--force", row.path], { timeout: 60_000 });

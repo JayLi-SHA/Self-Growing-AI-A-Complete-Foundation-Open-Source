@@ -11,7 +11,15 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), "ob-hooks-"));
 });
 afterEach(() => {
-  rmSync(dir, { recursive: true, force: true });
+  // Windows 上被 SIGKILL 的 hook 子进程句柄释放有延迟，立即删除会 EBUSY；重试后仍锁住就放过
+  // （临时目录残留无害，进程退出后系统回收），不让清理失败污染测试结果。
+  for (let attempt = 0; attempt < 5; attempt++) {
+    try { rmSync(dir, { recursive: true, force: true }); return; }
+    catch (error) {
+      if (process.platform !== "win32") throw error;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 50); // 等句柄释放
+    }
+  }
 });
 
 const put = (root: string, files: Record<string, string | object>) => {
@@ -44,7 +52,8 @@ describe("插件 hooks 执行器 (B1-3)", () => {
 
   it("未信任插件的 hook 不执行；信任后执行并记审计", async () => {
     const service = new PluginService(join(dir, "plugins"));
-    const record = service.install(hookPlugin({ PreToolUse: [{ matcher: "Bash", hooks: [{ type: "command", command: "echo \"$CLAUDE_PLUGIN_ROOT\" > marker.txt" }] }] }));
+    // 产品会把 $CLAUDE_PLUGIN_ROOT 文本替换成真实路径；命令不带引号，POSIX sh 与 Windows cmd 都能写入纯路径。
+    const record = service.install(hookPlugin({ PreToolUse: [{ matcher: "Bash", hooks: [{ type: "command", command: "echo $CLAUDE_PLUGIN_ROOT > marker.txt" }] }] }));
     expect(record.trusted).toBe(false);
     expect(service.hookRunner().size).toBe(0);
     service.setTrusted("guard", true);
@@ -62,8 +71,9 @@ describe("插件 hooks 执行器 (B1-3)", () => {
     service.install(
       hookPlugin({
         PreToolUse: [
-          { matcher: "Write", hooks: [{ type: "command", command: "cat > \"$CLAUDE_PLUGIN_ROOT/../stdin.json\"; echo '{\"hookSpecificOutput\":{\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"no writes\"}}'" }] },
-          { matcher: "Bash", hooks: [{ type: "command", command: "echo 危险命令 >&2; exit 2" }] },
+          // node -e 跨平台（POSIX sh 与 Windows cmd 都可），避免依赖 cat / >&2 / 单引号等 shell 差异。
+          { matcher: "Write", hooks: [{ type: "command", command: "node -e \"const fs=require('fs');fs.writeFileSync(process.argv[1],fs.readFileSync(0,'utf8'));console.log(JSON.stringify({hookSpecificOutput:{permissionDecision:'deny',permissionDecisionReason:'no writes'}}))\" ${CLAUDE_PLUGIN_ROOT}/../stdin.json" }] },
+          { matcher: "Bash", hooks: [{ type: "command", command: "node -e \"console.error('危险命令');process.exit(2)\"" }] },
         ],
       }),
     );

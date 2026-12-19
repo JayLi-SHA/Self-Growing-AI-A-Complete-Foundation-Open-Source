@@ -13,6 +13,7 @@ import { runAutomationFlows } from './lib/automation-flows.mjs';
 import { runSettingsFlows } from './lib/settings-flows.mjs';
 import { openSettings, closeSettings } from './lib/settings-window.mjs';
 import { runPluginFlows } from './lib/plugin-flows.mjs';
+import { patchElectronScreenshot } from './lib/electron-screenshot.mjs';
 import { runCreatorFlows } from './lib/creator-flows.mjs';
 import { runAppFlows } from './lib/app-flows.mjs';
 import { runWave2Flows } from './lib/wave2-flows.mjs';
@@ -55,16 +56,26 @@ let app, page;
 const call = (command, payload = {}) => page.evaluate(({ command, payload }) => window.openbuddy.invoke(command, payload), { command, payload });
 const checkpoint = (name, evidence) => { checks.push({ name, evidence }); console.log('UI_CHECK', name, JSON.stringify(evidence)); };
 async function launch() {
-  app = await electron.launch({ executablePath: require('electron'), args: [harness], env: {
-      ...process.env,
-      OPENBUDDY_SMOKE_TEST: '0',
-      // 默认应用自动安装会联网克隆 UpUp，走查里显式关掉（保持"未安装"空态断言）。
-      OPENBUDDY_DEFAULT_APPS: 'off',
-      OPENBUDDY_GATEWAY_URL: `http://127.0.0.1:${gatewayPort}`,
-      OPENBUDDY_GATEWAY_ADMIN_TOKEN: 'ui-check-admin',
-      OPENBUDDY_GATEWAY_AGENT_TOKEN: 'ui-check-agent',
-    }, timeout: 30000 });
+  // 某些 CI/终端会话全局设了 ELECTRON_RUN_AS_NODE=1：透传会让 electron.exe 以纯 Node 模式启动、
+  // 不加载 GUI，playwright 握手直接失败。这里显式剔除，保证以真正的 Electron GUI 进程运行。
+  const childEnv = {
+    ...process.env,
+    OPENBUDDY_SMOKE_TEST: '0',
+    // 默认应用自动安装会联网克隆 UpUp，走查里显式关掉（保持"未安装"空态断言）。
+    OPENBUDDY_DEFAULT_APPS: 'off',
+    OPENBUDDY_GATEWAY_URL: `http://127.0.0.1:${gatewayPort}`,
+    OPENBUDDY_GATEWAY_ADMIN_TOKEN: 'ui-check-admin',
+    OPENBUDDY_GATEWAY_AGENT_TOKEN: 'ui-check-agent',
+  };
+  delete childEnv.ELECTRON_RUN_AS_NODE;
+  // 反后台节流：Electron 窗口在后台时合成器暂停，CDP Page.captureScreenshot 会卡在 fonts loaded 之后。
+  const launchArgs = [harness,
+    '--disable-backgrounding-occluded-windows', '--disable-renderer-backgrounding',
+    '--disable-background-timer-throttling', '--disable-features=CalculateNativeWinOcclusion'];
+  app = await electron.launch({ executablePath: require('electron'), args: launchArgs, env: childEnv, timeout: 30000 });
   page = await app.firstWindow();
+  // CDP 截图在本环境卡死；改走 Electron capturePage（实现见 lib/electron-screenshot.mjs）。
+  patchElectronScreenshot(app, page);
   page.on('pageerror', error => consoleErrors.push(error.message));
   await page.locator('.wb-composer__input').waitFor({ state: 'visible', timeout: 30000 });
   const actualProfile = await app.evaluate(({ app }) => app.getPath('userData'));
@@ -163,7 +174,7 @@ try {
     checkpoint('real native ask/open/save and one-shot export grant', {});
   }
   const persisted = await state();
-  await page.screenshot({ path: 'release/electron-ui-check.png', fullPage: true });
+  await page.screenshot({ path: 'release/electron-ui-check.png', fullPage: true , animations: 'disabled', timeout: 60000 });
   await app.close(); app = undefined;
   await launch();
   await page.getByRole('button', { name: '新建任务', exact: true }).first().click();
@@ -189,7 +200,7 @@ try {
   const bulkRows = page.locator(".sidebar__conv");
   await bulkRows.first().click(); await bulkRows.nth(1).click();
   await page.getByText("已选 2 项").waitFor();
-  await page.screenshot({ path: 'release/ui-batch-select.png' });
+  await page.screenshot({ path: 'release/ui-batch-select.png' , animations: 'disabled', timeout: 60000 });
   await page.getByRole("region", { name: "批量操作" }).getByRole("button", { name: "取消" }).click();
   await page.getByText("已选 2 项").waitFor({ state: "hidden" });
   checkpoint('sidebar batch selection counts rows without navigating', {});
@@ -199,7 +210,7 @@ try {
   const referenceRow = page.locator('.iam-item').filter({ hasText: '引用对话中的文件' });
   await referenceRow.hover();
   await hoverUntil(referenceRow, page.getByText('ui-reference.md', { exact: true }));
-  await page.screenshot({ path: 'release/ui-reference-menu.png' });
+  await page.screenshot({ path: 'release/ui-reference-menu.png' , animations: 'disabled', timeout: 60000 });
   await page.keyboard.press('Escape');
   checkpoint('reference menu lists a workspace file', {});
   await runArtifactFlows({ page, app, call, checkpoint, writeFile, join, init, persisted, assert });
@@ -234,7 +245,7 @@ try {
   await importPage.getByRole('button', { name: '读取', exact: true }).click();
   await importPage.getByText('季度复盘', { exact: true }).waitFor({ timeout: 15000 });
   await importPage.getByText('ChatGPT 导出', { exact: true }).waitFor();
-  await importPage.screenshot({ path: 'release/ui-import-conversations.png' });
+  await importPage.screenshot({ path: 'release/ui-import-conversations.png' , animations: 'disabled', timeout: 60000 });
   await importPage.getByRole('button', { name: /导入 1 个会话/ }).click();
   await importPage.getByText(/已导入 1 个会话到工作区/).waitFor({ timeout: 20000 });
   const imported = await readdir(init.cwd).catch(() => []);
@@ -267,9 +278,9 @@ try {
   await policyCard.scrollIntoViewIfNeeded().catch(() => {});
   const policyText = (await policyCard.innerText()).replace(/\s+/g, ' ');
   assert.ok(policyText.includes('真实交易'), 'platform deny is shown in the security centre');
-  await settingsPage.screenshot({ path: 'release/ui-tool-policy.png' });
+  await settingsPage.screenshot({ path: 'release/ui-tool-policy.png' , animations: 'disabled', timeout: 60000 });
   checkpoint('the security centre shows the platform tool policy (UP-3.2)', { text: policyText.slice(0, 60) });
-  await settingsPage.screenshot({ path: 'release/ui-security-skills.png' });
+  await settingsPage.screenshot({ path: 'release/ui-security-skills.png' , animations: 'disabled', timeout: 60000 });
   checkpoint('the security centre shows the tool rules and the skill review card', {});
 
   await runSettingsFlows({ page: settingsPage, assert, checkpoint });
@@ -287,7 +298,7 @@ try {
   await settingsPage.waitForFunction(() => document.body.innerText.includes('/work/output'), undefined, { timeout: 10000 });
   await secTabs.filter({ hasText: '审计日志' }).click();
   await settingsPage.getByText('审计日志', { exact: true }).first().waitFor();
-  await settingsPage.screenshot({ path: 'release/ui-security-audit.png' });
+  await settingsPage.screenshot({ path: 'release/ui-security-audit.png' , animations: 'disabled', timeout: 60000 });
   await secTabs.filter({ hasText: '系统授权' }).click();
   await settingsPage.getByText('麦克风', { exact: true }).waitFor();
   checkpoint('the security centre exposes the sandbox policy and the audit log', { tabs: tabNames });
@@ -305,7 +316,7 @@ try {
   await styleChip.click();
   await page.getByRole('option', { name: /专业严谨/ }).click();
   await page.getByRole('button', { name: '设计风格：专业严谨' }).waitFor();
-  await page.screenshot({ path: 'release/ui-status-chip.png' });
+  await page.screenshot({ path: 'release/ui-status-chip.png' , animations: 'disabled', timeout: 60000 });
   await setSettingsOpen(false);
   const styleRequest = requests.length + 1;
   await send('check fixture design style');
@@ -372,7 +383,7 @@ try {
   assert.equal(sendSkin.sendFillReady, 'rgba(0, 0, 0, 0.9)');
   assert.deepEqual(sendSkin.sendSize, ['32px', '32px']);
   assert.equal(sendSkin.sendRadius, '50%');
-  await page.screenshot({ path: 'release/ui-composer.png' });
+  await page.screenshot({ path: 'release/ui-composer.png' , animations: 'disabled', timeout: 60000 });
   await page.locator('.wb-composer__input').fill('');
   checkpoint('the chat composer matches the WorkBuddy input skin', { ...composerSkin, ...sendSkin });
 
@@ -407,7 +418,7 @@ try {
   assert.equal(b09.inputLineHeight, '26px');
   assert.deepEqual(b09.sendSize, ['32px', '32px']);
   assert.ok(b09.bodyFont.startsWith('"PingFang SC"') || b09.bodyFont.startsWith('PingFang SC'), `中文字体应苹方优先，实测 ${b09.bodyFont}`);
-  await page.screenshot({ path: 'release/ui-composer-home.png' });
+  await page.screenshot({ path: 'release/ui-composer-home.png' , animations: 'disabled', timeout: 60000 });
   checkpoint('B0-9 numbers: nav 32/r8/14, home input line-height 26, send 32, PingFang first', b09);
   // 20261128-ui §7.6: a tool row expands in place; the right panel never opens for it.
   {
@@ -445,7 +456,7 @@ try {
     const scrollAfter = await page.evaluate(() => { const s = document.querySelector('.chatview__scroll'); const r = document.querySelector('.toolrow__main'); const chain = []; for (let e = r; e && !e.classList.contains('chatview__inner'); e = e.parentElement) chain.push(e.className.split(' ')[0] + ':' + Math.round(e.getBoundingClientRect().top) + '/' + Math.round(e.getBoundingClientRect().height)); return { top: s?.scrollTop, h: s?.scrollHeight, chain }; });
     assert.ok(Math.abs(topAfter - topBefore) <= 2, `the clicked row must stay put (moved ${topAfter - topBefore}px) ${JSON.stringify({ scrollBefore, scrollAfter })}`);
     assert.equal(await row.getAttribute('aria-expanded'), 'true');
-    await page.screenshot({ path: 'release/ui-tool-inline.png' });
+    await page.screenshot({ path: 'release/ui-tool-inline.png' , animations: 'disabled', timeout: 60000 });
     if (typeof priorMode === 'string') await call('permission_mode_set', { mode: priorMode }).catch(() => {});
     checkpoint('a tool row expands its detail in place without opening the right panel (§7.6)', { ...inline, shift: topAfter - topBefore });
   }
@@ -531,7 +542,7 @@ try {
     assert.equal(inline.benchOpen, false, 'inline previews must not open the right panel');
     assert.equal(inline.insideTurn, true);
     await htmlCard.scrollIntoViewIfNeeded();
-    await page.screenshot({ path: 'release/ui-inline-artifact.png' });
+    await page.screenshot({ path: 'release/ui-inline-artifact.png' , animations: 'disabled', timeout: 60000 });
     // 代码视图就地切换。
     await htmlCard.getByRole('tab', { name: '代码' }).click();
     await frame.waitFor({ state: 'detached', timeout: 5000 });
@@ -556,11 +567,14 @@ try {
   await writeFile('release/electron-ui-check.json', JSON.stringify({ mode: 'Electron bootstrap imports supplied main in isolated profile; not installation verification', main, artifact, artifactSha256, profile, checks, ipcAudit, requestSummary: requests.map(({ provider, model, input }) => ({ provider, model, reasoningEffort: input.reasoning_effort, imageCount: input.messages.flatMap(message => Array.isArray(message.content) ? message.content : []).filter(part => part.type === 'image_url').length })), screenshot: 'release/electron-ui-check.png', consoleErrors }, null, 2));
   console.log('ELECTRON_UI_PASS', checks.length, 'release/electron-ui-check.json');
 } catch (error) {
-  if (page) { await page.screenshot({ path: 'release/electron-ui-check-failed.png' }).catch(() => {}); console.error('UI_BODY', await page.locator('body').innerText().catch(() => 'unavailable')); }
+  if (page) { await page.screenshot({ path: 'release/electron-ui-check-failed.png' , animations: 'disabled', timeout: 60000 }).catch(() => {}); console.error('UI_BODY', await page.locator('body').innerText().catch(() => 'unavailable')); }
   await writeFile('release/electron-ui-check-failed.json', JSON.stringify({ main, profile, checks, message: String(error), consoleErrors }, null, 2));
+  process.exitCode = 1;
   throw error;
 } finally {
   await app?.close().catch(() => {});
   fixtureServer.server.closeAllConnections(); await new Promise(resolve => fixtureServer.server.close(resolve));
   await gatewayFixture.close();
+  // Electron 关闭后仍可能残留子进程的 handle，让 Node 挂着不退出；走查结果已全部落盘，显式收尾。
+  process.exit(process.exitCode ?? 0);
 }

@@ -132,7 +132,7 @@ describe("切换当前应用并生成根 prompt (U4)", () => {
     const ctx = context();
     const result = (await appsModule(ctx).commands.apps_set_current({ appId: "openbuddy" })) as { appId: string; prompt: string };
     expect(result.appId).toBe("openbuddy");
-    expect(result.prompt).toContain("当前应用：OpenBuddy");
+    expect(result.prompt).toContain("当前应用：他·Him");
     expect(ctx.state.currentAppId).toBe("openbuddy");
   });
 

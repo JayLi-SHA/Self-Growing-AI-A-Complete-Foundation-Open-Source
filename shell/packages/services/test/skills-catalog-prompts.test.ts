@@ -78,7 +78,7 @@ describe("技能目录 catalog service (pii W2.7)", () => {
       ["周报助手", "other", true],
       ["股票行情", "invest", false],
     ]);
-    expect(result.skills[1].iconLocal).toContain("icons/tonghuashun.svg"); // connector icon resolved
+    expect(result.skills[1].iconLocal).toContain(join("icons", "tonghuashun.svg")); // connector icon resolved（平台分隔符）
     // The dedupe rule: a builtin with the same id wins and is featured.
     expect(result.skills.find((s) => s.name === "周报助手")?.origin).toBe("builtin");
     expect(await catalog.readSkill(join(market, "connectors", "tonghuashun", "skills"))).toContain("资金流");

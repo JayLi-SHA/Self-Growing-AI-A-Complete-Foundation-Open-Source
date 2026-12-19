@@ -54,7 +54,7 @@ describe("插件运行时扩展 (B1-1a / B1-3)", () => {
   });
 
   it("PreToolUse 拦截映射为 tool_call block；hooks 每次 reload 重新快照", async () => {
-    const { fire, snapshots } = load([{ pluginId: "guard", root: process.cwd(), event: "PreToolUse", matcher: "Bash", command: "echo nope >&2; exit 2" }]);
+    const { fire, snapshots } = load([{ pluginId: "guard", root: process.cwd(), event: "PreToolUse", matcher: "Bash", command: "node -e \"console.error('nope');process.exit(2)\"" }]);
     expect(fire("resources_discover", { reason: "startup" })).toEqual({ skillPaths: ["/s"], promptPaths: ["/p"] });
     expect(await fire("tool_call", { toolName: "read", input: {} })).toBeUndefined();
     expect(await fire("tool_call", { toolName: "bash", input: { command: "ls" } })).toEqual({ block: true, reason: "插件 guard 拦截了此操作：nope" });

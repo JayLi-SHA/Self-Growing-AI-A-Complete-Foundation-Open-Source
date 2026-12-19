@@ -2,7 +2,7 @@
 // B2b: the office builders produce real OOXML packages (officegen) that unzip and parse.
 import { describe, expect, it } from "vitest";
 import { readWorkBuddyZip } from "../src/agents/workbuddy";
-import { readFileSync, readdirSync } from "node:fs";
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildDocx, buildPptx, buildXlsx, deckSpecToDocx, deckSpecToXlsx, mermaidTable, PPTX_CHART_TYPES, PPTX_THEMES, type PptxSpec } from "../src/office/index";
@@ -99,7 +99,8 @@ describe("PPTX 版式块 (P2-1)", () => {
   const slideNames = (files: Map<string, Uint8Array>) => [...files.keys()].filter((name) => /^ppt\/slides\/slide\d+\.xml$/.test(name));
 
   it("renders tables, native charts, KPI cards and source footers", async () => {
-    const before = readdirSync(tmpdir()).filter((name) => name.startsWith("ob-pptx-")).length;
+    // 用私有临时根，避免并行测试共享系统 tmpdir 导致清理计数互相干扰。
+    const tempRoot = mkdtempSync(join(tmpdir(), "ob-pptx-test-"));
     const bytes = await buildPptx({
       title: "产业分析",
       autoLayout: false,
@@ -110,7 +111,7 @@ describe("PPTX 版式块 (P2-1)", () => {
         { title: "份额", layout: "chart", blocks: [{ kind: "chart", chartType: "pie", title: "份额", categories: ["A", "B"], series: [{ name: "份额", values: [60, 40] }] }, { kind: "note", text: "份额为输入值", tone: "assumption" }] },
         { title: "指标", layout: "kpi", blocks: [{ kind: "kpi", items: [{ label: "CAGR", value: "9.5%" }, { label: "CR4", value: "95%" }] }] },
       ],
-    });
+    }, { tempRoot });
     const files = readWorkBuddyZip(Buffer.from(bytes));
     expect(slideNames(files)).toHaveLength(5);
     const all = [...files.entries()].map(([, value]) => new TextDecoder().decode(value)).join("\n");
@@ -122,9 +123,10 @@ describe("PPTX 版式块 (P2-1)", () => {
     expect(all).toContain("<c:pieChart>");
     expect(all).toContain("<c:barChart>");
     expect([...files.keys()].some((name) => name.startsWith("ppt/embeddings/"))).toBe(true);
-    // 16:9 and the chart temp dir is cleaned up.
+    // 16:9 and the chart temp dir is cleaned up (私有临时根内应为空).
     expect(text(files, "ppt/presentation.xml")).toContain('cx="12192000"');
-    expect(readdirSync(tmpdir()).filter((name) => name.startsWith("ob-pptx-")).length).toBe(before);
+    expect(readdirSync(tempRoot).filter((name) => name.startsWith("ob-pptx-"))).toEqual([]);
+    rmSync(tempRoot, { recursive: true, force: true });
   });
 
   it("flows long tables and second charts onto continuation slides", async () => {

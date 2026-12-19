@@ -1,4 +1,5 @@
 // Stamp: JayLi·SHA1988
+import { isAbsolute, normalize, resolve } from "node:path";
 import { discoverAndLoadExtensions, type PackageSource, type ResolvedPaths } from "@earendil-works/pi-coding-agent";
 import type { ExtensionPackageFilters } from "@openbuddy/protocol/extensions";
 import { EXTENSION_RESOURCE_KINDS } from "@openbuddy/protocol/extensions";
@@ -101,7 +102,14 @@ export async function setPackageFilters(
 ): Promise<void> {
   const sdk = engine.settings.pi.manager(engine.trusted(cwd));
   const packages = sdk.getPackages();
-  const index = packages.findIndex((item) => packageSourceOf(item) === source);
+  // Pi 把本地包按"安装时 cwd"记成相对路径（Windows 上还用 `\`），而调用方传绝对路径；
+  // 两侧都相对 cwd resolve + 归一化再比，否则 Windows 上应用包安装后设资源会误判 not_found。
+  // 远端 scheme（npm:/git:/https:…）保持原样，避免误改语义。
+  const isLocalPath = (s: string) => !/^(npm:|git:|https?:|ssh:|github:|file:)/i.test(s);
+  const canon = (s: string) => normalize(isAbsolute(s) ? s : resolve(cwd, s));
+  const eq = (a: string, b: string) =>
+    a === b || (isLocalPath(a) && isLocalPath(b) && (normalize(a) === normalize(b) || canon(a) === canon(b)));
+  const index = packages.findIndex((item) => eq(packageSourceOf(item), source));
   if (index < 0) throw Error("not_found: package");
   packages[index] = applyPackageFilters(packages[index], enabled);
   sdk.setPackages(packages);

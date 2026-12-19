@@ -134,7 +134,9 @@ export class PluginHookRunner {
     const timeoutMs = Math.min(entry.timeout ? entry.timeout * 1000 : DEFAULT_HOOK_TIMEOUT_MS, MAX_HOOK_TIMEOUT_MS);
     const started = Date.now();
     const vars = { CLAUDE_PLUGIN_ROOT: entry.root, CODEBUDDY_PLUGIN_ROOT: entry.root, OPENBUDDY_PLUGIN_ROOT: entry.root };
-    const command = entry.command.replace(/\$\{(CLAUDE|CODEBUDDY|OPENBUDDY)_PLUGIN_ROOT\}/g, entry.root);
+    // 同时替换 `${VAR}` 与 `$VAR` 两种写法：Windows 的 shell 是 cmd.exe，不认识 POSIX 的 `$VAR`，
+    // 只靠环境变量注入在 Windows 上会写入字面量 "$CLAUDE_PLUGIN_ROOT"。文本替换跨平台可靠。
+    const command = entry.command.replace(/\$\{?(CLAUDE|CODEBUDDY|OPENBUDDY)_PLUGIN_ROOT\}?/g, entry.root);
     return new Promise((resolve) => {
       let stdout = "";
       let stderr = "";

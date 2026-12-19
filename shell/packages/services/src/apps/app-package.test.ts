@@ -24,8 +24,11 @@ const tmp = () => {
   dirs.push(dir);
   return dir;
 };
+/** win32 用 System32\tar.exe(bsdtar，支持绝对路径)，与产品 extractAppPackage 一致；
+ *  GNU tar 会把 `C:` 当远程主机报 "Cannot connect to C: resolve failed"。 */
+const tarBin = () => (process.platform === "win32" && process.env.SystemRoot ? join(process.env.SystemRoot, "System32", "tar.exe") : "tar");
 const tar = (file: string, dir: string, entries = ["."]) =>
-  execFileSync("tar", ["-czf", file, "-C", dir, ...entries], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
+  execFileSync(tarBin(), ["-czf", file, "-C", dir, ...entries], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
 
 function source(root: string, marker: Record<string, unknown> | null = { format: 1, id: "demo", version: "1.0.0", commit: "abcdef123456", links: [{ path: "node_modules/@d/core", target: "../../packages/core" }] }) {
   const dir = join(root, "src");

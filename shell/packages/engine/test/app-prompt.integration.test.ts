@@ -82,7 +82,7 @@ describe("应用级根 prompt (U4)", () => {
     const sid = await f.newSession();
     await f.call("agent_send", { sessionId: sid, text: "hello" });
     const system = systemOf(f.requests.at(-1)!);
-    expect(system).toContain("当前应用：OpenBuddy — 通用智能助手。");
+    expect(system).toContain("当前应用：他·Him — 本地认知体。");
     expect(system).toContain("优先使用该应用声明的场景与工具");
   });
 
@@ -94,6 +94,6 @@ describe("应用级根 prompt (U4)", () => {
     await f.restart();
     const sid = await f.newSession();
     await f.call("agent_send", { sessionId: sid, text: "after restart" });
-    expect(systemOf(f.requests.at(-1)!)).toContain("当前应用：OpenBuddy");
+    expect(systemOf(f.requests.at(-1)!)).toContain("当前应用：他·Him");
   });
 });

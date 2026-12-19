@@ -25,6 +25,10 @@ const realPackage = (() => {
   const files = readdirSync(dir).filter((f) => /^upup-.*\.obapp$/.test(f)).sort();
   return files.length ? join(dir, files[files.length - 1]!) : undefined;
 })();
+/** 与产品 extractAppPackage 的 tarBin 一致：win32 用 System32\tar.exe(bsdtar，支持绝对路径)，
+ *  否则 GNU tar 会把 `C:` 当成远程主机报 "Cannot connect to C: resolve failed"。 */
+const tarBin = () => (process.platform === "win32" && process.env.SystemRoot ? join(process.env.SystemRoot, "System32", "tar.exe") : "tar");
+
 const cleanups: Array<() => unknown> = [];
 afterEach(async () => {
   for (const cleanup of cleanups.splice(0).reverse()) await cleanup();
@@ -50,7 +54,7 @@ function finPackage(root: string, version: string, commit: string, opts: { marke
     );
   }
   const file = join(root, `finapp-${version}-${commit.slice(0, 8)}.obapp`);
-  execFileSync("tar", ["-czf", file, "-C", dir, "."], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
+  execFileSync(tarBin(), ["-czf", file, "-C", dir, "."], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
   return file;
 }
 
@@ -120,7 +124,7 @@ describe("从文件安装应用包 (.obapp)", () => {
     writeFileSync(join(evil, "x.txt"), "x");
     const file = join(root, "evil.obapp");
     // `a/../../x.txt` 解压时会越出目标目录。
-    execFileSync("tar", ["-czf", file, "-C", evil, "a/../x.txt"], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
+    execFileSync(tarBin(), ["-czf", file, "-C", evil, "a/../x.txt"], { env: { ...process.env, COPYFILE_DISABLE: "1" } });
     await expect(h.apps_install_package({ path: file })).rejects.toThrow(/不安全的路径|invalid_app_package/);
     await expect(h.apps_install_package({ path: join(root, "x.zip") })).rejects.toThrow(/invalid_app_package/);
     expect(readdirSync(join(root, "userData", "apps")).filter((n) => n.startsWith(".staging-"))).toEqual([]);

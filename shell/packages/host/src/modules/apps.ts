@@ -1,7 +1,7 @@
 // Stamp: JayLi·SHA1988
 import { execFile } from "node:child_process";
 import { mkdir, mkdtemp, readdir, readFile, rename, rm } from "node:fs/promises";
-import { isAbsolute, join, relative, resolve, sep } from "node:path";
+import { isAbsolute, join, normalize, relative, resolve, sep } from "node:path";
 import { promisify } from "node:util";
 import { readUpupPlugins, writeUpupPlugins } from "@openbuddy/services/apps/upup-settings";
 import { appEnabled, collectApps, type InstalledPackage } from "@openbuddy/services/apps/catalog";
@@ -234,7 +234,7 @@ export function appsModule(ctx: HostContext): HostModule {
     apps_reconcile: async () => {
       const removed: string[] = [];
       for (const old of ctx.settings.config.read().bundledAppPaths ?? []) {
-        if ((ctx.engine.extensionPackages() as Array<{ source: string }>).some((pkg) => pkg.source === old)) {
+        if ((ctx.engine.extensionPackages() as Array<{ source: string }>).some((pkg) => normalize(pkg.source) === normalize(old))) {
           await ctx.engine.removeExtensionPackage(old).catch(() => undefined);
           removed.push(old);
         }

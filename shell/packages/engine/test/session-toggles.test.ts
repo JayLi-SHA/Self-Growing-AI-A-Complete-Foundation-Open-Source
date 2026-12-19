@@ -90,7 +90,7 @@ describe("通用会话开关表 (B1-11)", () => {
     const off: Record<string, string[]> = { s1: ["guard"] };
     pluginRuntimeExtension({
       resources: () => ({ skillPaths: [], promptPaths: [] }),
-      hooks: () => new PluginHookRunner([{ pluginId: "guard", root: process.cwd(), event: "PreToolUse", command: "echo nope >&2; exit 2" }]),
+      hooks: () => new PluginHookRunner([{ pluginId: "guard", root: process.cwd(), event: "PreToolUse", command: "node -e \"console.error('nope');process.exit(2)\"" }]),
       sessionOffPlugins: (id) => off[id] ?? [],
     })({ on: (name: string, handler: Handler) => handlers.set(name, handler) } as unknown as ExtensionAPI);
     const ctx = (id: string) => ({ cwd: process.cwd(), sessionManager: { getSessionId: () => id } });

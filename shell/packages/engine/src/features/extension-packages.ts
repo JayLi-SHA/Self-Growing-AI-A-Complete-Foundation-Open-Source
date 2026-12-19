@@ -125,7 +125,8 @@ export async function installExtensionPackage(host: ExtensionPackageHost, source
       const source = typeof entry === "string" ? entry : entry.source;
       if (!isLocal(entry)) return entry;
       const tail = absolute.split(/[\\/]/).slice(-2).join("/");
-      return source.endsWith(tail) ? absolute : entry;
+      // Pi 在 Windows 上存的是反斜杠相对路径，tail 用 `/`；统一成 `/` 再比，否则修正永远不生效。
+      return source.replace(/\\/g, "/").endsWith(tail) ? absolute : entry;
     });
     manager.setPackages(next as never);
   } catch { /* 兼容性兜底：改不动就按 Pi 原样 */ }
