@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 appId: app.sha1988.him.shell
 productName: 他·Him
 directories:
@@ -14,10 +15,25 @@ files:
 # 他 Him 本体：桥接脚本随壳分发，壳启动时机械拉起（非插件、非行为决策）。
 # 落到 resources/ 下，主进程 ensureBodyBridge() 从 app.getAppPath()/resources 读取。
 extraResources:
-  - from: ../../him_bridge.py
+  - from: ../core/him_bridge.py
     to: him_bridge.py
-  - from: ../../him_v10.py
+  - from: ../core/him_v10.py
     to: him_v10.py
+  # Legal notices and stamped attribution shipped with the distributed application.
+  - from: ../LICENSE
+    to: licenses/HIM-APACHE-2.0-LICENSE
+  - from: ../NOTICE
+    to: licenses/HIM-NOTICE
+  - from: ../ATTRIBUTION.md
+    to: licenses/ATTRIBUTION.md
+  - from: ../THIRD_PARTY_NOTICES.md
+    to: licenses/THIRD_PARTY_NOTICES.md
+  - from: ../STAMP-MANIFEST.sha256
+    to: licenses/STAMP-MANIFEST.sha256
+  - from: HIM-SHELL-NOTICE.md
+    to: licenses/HIM-SHELL-NOTICE.md
+  - from: LICENSE
+    to: licenses/OPENBUDDY-MIT-LICENSE
 asar: true
 asarUnpack:
   - node_modules/@earendil-works/**/dist/**/*

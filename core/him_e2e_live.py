@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 him_e2e_live.py — 壳 ↔ 本体 全通道真机实测
 用真实 HTTP 请求驱动 him_bridge 的全部端点（等效 GUI 点击），

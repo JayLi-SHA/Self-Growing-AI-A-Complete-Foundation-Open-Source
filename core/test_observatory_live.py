@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """观察窗真机验证（http 连线模式）：CORS/真实端点/真对话/截图。"""
 import asyncio, os
 from playwright.async_api import async_playwright

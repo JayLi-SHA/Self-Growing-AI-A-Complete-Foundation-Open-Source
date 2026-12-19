@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """生成《做梦真实性与GUI梦显示验证报告》docx。"""
 import json, os
 from docx import Document

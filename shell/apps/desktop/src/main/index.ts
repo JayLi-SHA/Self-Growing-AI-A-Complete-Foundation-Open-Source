@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { app, BrowserWindow, crashReporter, dialog, nativeImage, nativeTheme, protocol, safeStorage, shell, session, globalShortcut, net } from 'electron';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';

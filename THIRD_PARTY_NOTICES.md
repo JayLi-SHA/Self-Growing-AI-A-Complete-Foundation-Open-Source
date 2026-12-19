@@ -1,5 +1,7 @@
 # Third-party notices
 
+Repository stamp: **JayLi·SHA1988**
+
 This repository contains the following third-party components. The copyright and license
 statements of each are preserved verbatim in the corresponding directory; this file is a summary only.
 

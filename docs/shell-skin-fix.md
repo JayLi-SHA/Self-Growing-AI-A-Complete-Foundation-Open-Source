@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Shell skin checkup and fix (Him)
 
 > Origin: the user found a square green box appearing after selecting the input, and pointed out "the shell already has its own box, no extra box is needed".

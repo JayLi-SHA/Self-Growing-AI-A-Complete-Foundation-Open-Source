@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """通过桥接真实端点造数据并抓取所有 him 端点响应，存成 GUI 可消费的样本 JSON。"""
 import json, time, urllib.request, os
 

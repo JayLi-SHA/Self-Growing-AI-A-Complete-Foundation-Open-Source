@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """他·Him 观察窗本地静态服务（http://127.0.0.1:11437）。
 只托管一个 HTML；数据来自桥接 11436 的 him 端点（CORS 已放行）。
 用法：py him_view_server.py

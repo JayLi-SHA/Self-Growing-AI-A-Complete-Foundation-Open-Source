@@ -1,5 +1,6 @@
 Him — Self-Growing AI: A Complete Foundation
-Copyright 2026 JayLi·SHA1988 (Li Jia)
+Copyright 2026 JayLi（李嘉·SHA1988）
+Stamp: JayLi·SHA1988
 
 This product is implemented from "The Architecture of Him · Holographic Delivery Package v1.0"
 (12th draft of the codex) and its v1.1 supplement.
@@ -11,8 +12,9 @@ Implementation and sandbox verification: 2026-12-18
 
 This repository is released as an open-source reference implementation, not a commercial product.
 Derivatives and redistributions must retain this notice together with LICENSE / NOTICE /
-THIRD_PARTY_NOTICES; the integration modifications to the OpenBuddy desktop shell must additionally
-comply with its MIT license and the attribution requirements in shell/HIM-SHELL-NOTICE.md.
+ATTRIBUTION.md / STAMP-MANIFEST.sha256 / THIRD_PARTY_NOTICES; the integration modifications to the
+OpenBuddy desktop shell must additionally comply with its MIT license and the attribution
+requirements in shell/HIM-SHELL-NOTICE.md.
 
 This repository ships no model weights and no Ollama; the local muscle must be installed and
 configured by the user.

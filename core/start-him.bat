@@ -1,3 +1,4 @@
+REM Stamp: JayLi·SHA1988
 @echo off
 chcp 65001 >nul
 title 他 Him · 一键启动（本体 + 桥接 + GUI壳）

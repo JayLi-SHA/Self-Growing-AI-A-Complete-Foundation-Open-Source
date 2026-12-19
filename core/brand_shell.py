@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 brand_shell.py — 给 OpenBuddy 壳造「他」自己的署名（MIT 授权内）。
 

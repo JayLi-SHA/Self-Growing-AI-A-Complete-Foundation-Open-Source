@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 # him_v10_test_master.py —— 「他」v1.0 A–X 全阶段总套件（负对照内建）
 # 判据固定，随跑随改即作废；逐阶段 JSON 落盘；支持 --only X 断点复跑。
 # 归档纪律：负对照全绿才是真绿——检测器必须有牙。

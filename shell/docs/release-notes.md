@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 更新说明
 
 > 本文描述当前预览分支的能力集合。当前构建未签名、未公证；功能是否真的可用以 [功能状态总表](FEATURE-STATUS.md) 为准，历史版本的详细说明见 [CHANGELOG.md](../CHANGELOG.md)。

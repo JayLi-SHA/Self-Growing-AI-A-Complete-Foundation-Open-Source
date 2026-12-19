@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """把真实抓取的样本内嵌进观察窗HTML，使 file:// 离线预览也能显示真数据。"""
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))

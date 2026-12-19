@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Shell feature completion and the "Him Observatory"
 
 > Goal: complete the OpenBuddy display layer using WorkBuddy as the blueprint; pipe the body him_v10's metadata (dreams / activity / provenance / checkup) into the GUI.

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Him — Windows exe delivery notes
 
 > Upgraded from "desktop shortcut pointing to a `.bat` named 'Launch Him'" to a **proper Windows installer + production-grade exe + automatically created desktop shortcut**.

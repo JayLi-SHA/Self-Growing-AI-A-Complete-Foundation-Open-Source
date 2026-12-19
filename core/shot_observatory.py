@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """用 playwright 对观察窗截图（file:// 走内嵌真实数据）。"""
 import asyncio, os
 from playwright.async_api import async_playwright

@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """生成《教会与真学会验证报告》docx：机制层9/9 + 行为层对照洞察。"""
 import json, os
 from docx import Document

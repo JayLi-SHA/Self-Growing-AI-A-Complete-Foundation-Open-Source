@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """完整GUI真机数据：对话造账→睡一觉造真梦→抓全端点→存样本。"""
 import json,time,urllib.request,os
 BASE="http://127.0.0.1:11436"; HERE=os.path.dirname(os.path.abspath(__file__))

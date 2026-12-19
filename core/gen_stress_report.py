@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """生成《压力测试与主流问题预判验证报告》docx。"""
 import json, os
 from docx import Document

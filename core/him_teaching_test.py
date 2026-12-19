@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """「教会 + 真学会」对照实测（非 IF-FOR）。
 
 方法：
