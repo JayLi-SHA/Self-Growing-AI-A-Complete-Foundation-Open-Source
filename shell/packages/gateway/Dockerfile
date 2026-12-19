@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 # The OpenBuddy gateway, as one image.
 #
 # The gateway is a Bun program; the image carries the Bun runtime and the
