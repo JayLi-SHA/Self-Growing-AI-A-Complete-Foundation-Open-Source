@@ -4,7 +4,7 @@ import asyncio, os
 from playwright.async_api import async_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-HTML = os.path.join(ROOT, "他Him-观察窗.html")
+HTML = os.path.join(ROOT, "him-observatory.html")
 
 async def main():
     async with async_playwright() as pw:

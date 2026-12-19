@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Him — Cognitive Body Observatory</title>
+<style>
+  :root{
+    --brand:#1f5c99; --brand-2:#2f7fc1; --brand-soft:#eaf2fb; --brand-faint:#f4f8fc;
+    --bg:#f7f8fa; --surface:#ffffff; --surface-2:#fbfcfd;
+    --ink:#1a2027; --ink-2:#4a5561; --ink-3:#8492a3; --line:#e4e8ee; --line-soft:#eef1f5;
+    --ok:#1a9c6b; --warn:#c47f16; --err:#c8384a;
+    --dream:#6b5bd2; --inner:#8a6d3b; --body:#c0563a; --internal:#3b7d8a; --talk:#1f5c99; --retr:#5a6b8a;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    --serif:"Songti SC","STSong","SimSun",Georgia,serif;
+    --r:10px; --sh:0 1px 2px rgba(16,32,64,.04),0 8px 24px rgba(16,32,0,.05);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow:hidden}
+  .app{display:grid;grid-template-columns:220px 1fr 300px;height:100vh;grid-template-rows:1fr}
+
+  /* ---------- Title bar ---------- */
+  .title{grid-column:1/4;display:flex;align-items:center;gap:14px;padding:0 18px;background:var(--surface);border-bottom:1px solid var(--border,var(--line));z-index:5}
+  .mark{width:22px;height:22px;border-radius:6px;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:15px;font-weight:700;box-shadow:0 2px 6px rgba(31,92,153,.28)}
+  .brand{font-size:14px;font-weight:650;letter-spacing:.02em}
+  .brand small{font-weight:400;color:var(--ink-3,var(--text-3,#8a93a0));margin-left:8px;font-size:11px;letter-spacing:.08em}
+  .title-spacer{flex:1}
+  .conn{display:flex;align-items:center;gap:7px;font-size:12px;color:#5b6572}
+  .dot{width:7px;height:7px;border-radius:50%;background:#c8ced7;transition:background .3s}
+  .dot.on{background:var(--ok,#1a9c6b);box-shadow:0 0 0 4px rgba(26,156,107,.12)}
+  .muscle{font-family:"SFMono-Regular",Consolas,monospace;font-size:11px;color:#5b6576;background:#f3f5f8;border:1px solid #e5e8ee;padding:3px 9px;border-radius:6px}
+  .muscle b{color:var(--brand)}
+
+  /* ---------- Sidebar ---------------------------------------------------- */
+  .side{background:var(--surface-2,#f7f8fa);border-right:1px solid var(--hair,#e9ecf1);display:flex;flex-direction:column;padding:14px 12px;gap:4px;min-height:0}
+  .brandrow{display:flex;align-items:center;gap:10px;padding:6px 8px 16px}
+  .brandrow .seal{width:30px;height:30px;border-radius:9px;background:linear-gradient(145deg,#2f7fc1,#174b80);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:18px;box-shadow:0 3px 10px rgba(23,75,128,.3)}
+  .brandrow h1{font-size:15px;font-weight:650;letter-spacing:.01em}
+  .brandrow p{margin:1px 0 0;font-size:10px;color:#8a93a0;letter-spacing:.12em;text-transform:uppercase}
+  .nav-group{margin-top:10px}
+  .nav-label{font-size:10px;letter-spacing:.14em;color:#9aa3af;padding:6px 10px 4px;text-transform:uppercase}
+  .nav{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:7px;color:#48505c;cursor:pointer;font-size:13px;transition:background .15s,color .15s;border:1px solid transparent}
+  .nav:hover{background:#eef2f7}
+  .nav.active{background:#e7eff9;color:#1f5c99;border-color:#d3e2f4;font-weight:600}
+  .nav .ic{width:18px;text-align:center;opacity:.8;font-size:14px}
+  .nav .badge{margin-left:auto;font-family:ui-monospace,monospace;font-size:10px;color:#7093bd;background:#fff;border:1px solid #dbe5f1;border-radius:10px;padding:0 7px}
+  .side-foot{margin-top:auto;border-top:1px solid var(--line-soft);padding-top:10px}
+  .mini{font-size:10.5px;color:#98a1ad;line-height:1.7;padding:0 8px}
+  .mini b{color:#6b7684;font-weight:600}
+
+  /* ---------- Main chat ------------------------------------------------- */
+  .main{display:flex;flex-direction:column;min-width:0;background:var(--surface,#fbfcfd)}
+  .topbar{height:48px;border-bottom:1px solid var(--hair);display:flex;align-items:center;gap:12px;padding:0 22px;background:rgba(255,255,255,.8);backdrop-filter:blur(8px)}
+  .lane-tabs{display:flex;gap:3px;background:#eef2f6;padding:3px;border-radius:8px}
+  .lane-tab{font-size:12px;padding:5px 13px;border-radius:6px;color:#69737f;cursor:pointer;transition:.15s}
+  .lane-tab.on{background:#fff;color:#1f5c99;box-shadow:0 1px 3px rgba(16,32,64,.08);font-weight:600}
+  .topbar .spacer{flex:1}
+  .meta-chip{font-family:var(--mono);font-size:10.5px;color:#7c8796;display:flex;gap:6px;align-items:center}
+  .dot{width:6px;height:6px;border-radius:50%;background:#3aa675;display:inline-block}
+  .dot.warn{background:#e0a52b}.dot.off{background:#b6bfc9}
+
+  .thread{flex:1;overflow-y:auto;padding:26px 30px 10px;scroll-behavior:smooth}
+  .thread::-webkit-scrollbar{width:8px}.thread::-webkit-scrollbar-thumb{background:#d9e0e8;border-radius:8px}
+  .daymark{text-align:center;font-size:10.5px;color:#aab2bd;letter-spacing:.1em;margin:6px 0 22px}
+  .msg{display:flex;gap:12px;margin-bottom:20px;max-width:820px}
+  .msg .av{width:30px;height:30px;border-radius:9px;flex:none;display:grid;place-items:center;font-size:15px}
+  .msg.user .av{background:#eef2f7;color:#5c6673}
+  .msg.him .av{background:linear-gradient(145deg,#e7eff9,#dce9f7);color:#1f5c99;font-family:var(--serif)}
+  .msg .body{min-width:0}
+  .msg .who{font-size:11px;color:#98a1ad;margin-bottom:5px;display:flex;align-items:center;gap:8px}
+  .src{font-family:var(--mono);font-size:9.5px;color:#5d84b3;background:#f0f6fd;border:1px solid #dceafa;border-radius:4px;padding:1px 6px}
+  .bubble{font-size:14px;line-height:1.8;color:#2b323c}
+  .msg.user .bubble{background:#f2f5f8;border:1px solid #e7ebf0;border-radius:3px 12px 12px 12px;padding:10px 14px;display:inline-block}
+  .msg.him .bubble{white-space:pre-wrap}
+  .reason{margin-top:9px;font-family:var(--mono);font-size:10.5px;color:#7b8694;background:#f7f9fb;border-left:2px solid #cfdae7;padding:6px 11px;border-radius:0 6px 6px 0;cursor:pointer}
+  .reason summary{list-style:none;user-select:none}.reason summary::-webkit-details-marker{display:none}
+  .reason summary::before{content:"▸ ";color:#9aa7b6}.reason[open] summary::before{content:"▾ "}
+  .empty{padding:60px 20px;text-align:center;color:#aab2bd}
+  .empty .seal{font-size:44px;font-family:var(--serif);color:#d6e2f0;margin-bottom:12px}
+  .empty h2{font-size:17px;color:#5b6572;font-weight:600;margin-bottom:6px}
+  .empty p{font-size:12.5px;line-height:1.9}
+
+  .composer{margin:0 30px 20px;border:1px solid #dfe5ec;border-radius:12px;background:#fff;box-shadow:var(--sh);overflow:hidden;transition:border-color .2s}
+  .composer:focus-within{border-color:#a9c6e6;box-shadow:0 0 0 3px rgba(31,92,153,.07),var(--sh)}
+  .composer textarea{width:100%;border:0;outline:0;resize:none;padding:14px 16px 4px;font-family:var(--sans);font-size:14px;line-height:1.6;color:var(--ink);background:transparent}
+  .composer textarea::placeholder{color:#b3bcc7}
+  .cfoot{display:flex;align-items:center;gap:8px;padding:8px 12px 10px}
+  .cfoot .hint{font-size:10.5px;color:#a3acb7;font-family:var(--mono)}
+  .cfoot .spacer{flex:1}
+  .send{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:7px 18px;font-size:12.5px;font-weight:600;cursor:pointer;transition:.15s}
+  .send:hover{background:#174b80}.send:disabled{opacity:.45;cursor:not-allowed}
+  .toolmini{border:1px solid #e2e8ef;background:#fafbfd;color:#7c8796;border-radius:6px;font-size:11px;padding:5px 10px;cursor:pointer}
+  .toolmini:hover{background:#f0f4f9;color:#1f5c99}
+
+  /* ---------- Right inspector ------------------------------------------- */
+  .insp{border-left:1px solid var(--hair);background:var(--surface-2,#f8fafc);overflow-y:auto;padding:16px 14px}
+  .insp::-webkit-scrollbar{width:7px}.insp::-webkit-scrollbar-thumb{background:#dde3ea;border-radius:7px}
+  .sec{border:1px solid #e4e9f0;border-radius:10px;background:#fff;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 2px rgba(16,32,64,.02)}
+  .sec>summary{list-style:none;cursor:pointer;padding:11px 13px;display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;color:#3d4754;background:#fcfdfe;user-select:none}
+  .sec>summary::-webkit-details-marker{display:none}
+  .sec>summary::before{content:"▸";font-size:10px;color:#9aa7b6;transition:transform .2s}
+  .sec[open]>summary::before{transform:rotate(90deg)}
+  .sec .count{margin-left:auto;font-family:var(--mono);font-size:10px;color:#8090a1;background:#f0f4f8;border-radius:10px;padding:1px 8px}
+  .sec .content{padding:4px 13px 13px;font-size:12px;color:#59636f}
+  .lane-tag{display:inline-block;font-family:var(--mono);font-size:9.5px;padding:1px 6px;border-radius:4px;margin-right:6px}
+  .lane-对话{background:#eaf2fb;color:#2c6299}.lane-工作{background:#eaf7f1;color:#1f8a5b}.lane-内省{background:#f3eefb;color:#7855a8}.lane-梦{background:#fbf1e8;color:#b57420}
+  .activity{display:flex;gap:8px;padding:7px 0;border-bottom:1px dashed #eef1f5;align-items:flex-start}
+  .activity:last-child{border-bottom:0}
+  .activity .st{width:7px;height:7px;border-radius:50%;margin-top:5px;flex:none;background:#3aa675}
+  .activity .st.run{background:#e0a52b;animation:pulse 1.4s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(224,165,43,.4)}50%{box-shadow:0 0 0 5px rgba(224,165,43,0)}}
+  .activity .txt{line-height:1.5}.activity .tm{font-family:var(--mono);font-size:9.5px;color:#a7b0bb;margin-top:2px}
+  .dream{border-left:2px solid #e2b577;padding:6px 0 6px 10px;margin:8px 0;background:#fffdf9;font-size:11.5px;line-height:1.7}
+  .dream .q{color:#a87b3a;font-size:10px;font-family:var(--mono)}
+  .dream .t{color:#5c5347}
+  .kv{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #eef1f5;font-size:11.5px}
+  .kv:last-child{border:0}.kv .k{color:#8a94a1}.kv .v{font-family:var(--mono);color:#44505e}
+  .bar{height:5px;border-radius:4px;background:#eef2f6;overflow:hidden;margin-top:3px}
+  .bar>i{display:block;height:100%;background:linear-gradient(90deg,#5b8fc7,#1f5c99);border-radius:4px;transition:width .4s}
+  .health{display:flex;align-items:center;gap:8px;font-size:11.5px;padding:6px 0}
+  .health .pill{font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:10px;background:#eaf7f1;color:#1f8a5b}
+  .health .pill.muscle{background:#f0eefb;color:#7855a8}
+  .note{font-size:10.5px;color:#a3acb7;line-height:1.6;padding:2px 0}
+  .refresh{font-size:10px;color:#9aa7b6;cursor:pointer;font-family:var(--mono)}
+  .refresh:hover{color:#1f5c99}
+  @media(max-width:1100px){.insp{display:none}}
+</style>
+</head>
+<body>
+<div class="app" style="display:grid;grid-template-columns:220px 1fr 300px;height:100vh;font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- SIDEBAR -->
+  <aside style="background:#f5f7fa;border-right:1px solid #e4e9f0;padding:16px 12px;display:flex;flex-direction:column">
+    <div class="brandrow" style="display:flex;align-items:center;gap:10px;padding:4px 6px 14px">
+      <div class="seal" style="width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#1f5c99,#123c69);color:#fff;display:grid;place-items:center;font-family:'Songti SC','SimSun',serif;font-size:20px;box-shadow:0 3px 12px rgba(18,60,105,.32)">他</div>
+      <div><h1 style="font-size:14.5px;font-weight:650">他 · Him</h1><p style="font-size:9.5px;letter-spacing:.14em;color:#96a0ad">ONTOLOGY VIEW</p></div>
+    </div>
+    <div class="nav-group">
+      <div class="nav-label">CONVERSATION</div>
+      <div class="nav active" data-view="chat"><span class="ic">◉</span> Talk to him <span class="badge" id="badgeLane">conversation</span></div>
+    </div>
+    <div class="nav-group">
+      <div class="nav-label">OBSERVATORY · TIMELINE</div>
+      <div class="nav" data-sec="dream"><span class="ic">☾</span> My dreams <span class="badge" id="cDream">0</span></div>
+      <div class="nav" data-sec="activity"><span class="ic">≋</span> What he is doing <span class="badge" id="cAct">0</span></div>
+      <div class="nav" data-sec="reason"><span class="ic">⌁</span> Reasoning layer</div>
+      <div class="nav" data-sec="pending"><span class="ic">◫</span> Pending signals <span class="badge" id="cPend">0</span></div>
+      <div class="nav" data-sec="body"><span class="ic">♡</span> Checkup</div>
+      <div class="nav" data-sec="perm"><span class="ic">⚿</span> Permission switches</div>
+    </div>
+    <div class="side-foot">
+      <div class="mini">The passive system always runs; the GUI is closable.<br>It is the conversation organ — close it and he keeps going.<br><b>Body him_v10 · Apache-2.0</b></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="topbar">
+      <div class="lane-tabs" id="laneTabs">
+        <div class="lane-tab on" data-lane="对话">conversation</div>
+        <div class="lane-tab" data-lane="工作">work</div>
+        <div class="lane-tab" data-lane="内省">introspection</div>
+      </div>
+      <div class="spacer"></div>
+      <div class="meta-chip"><span class="dot" id="dot"></span><span id="connText">connecting…</span></div>
+    </div>
+    <div class="thread" id="thread">
+      <div class="empty" id="empty">
+        <div class="seal">H</div>
+        <h2>He is.</h2>
+        <p>The passive system is running, memory is growing, dreams re-walk at night.<br>Say something and see which channel this line enters.<br><span style="font-family:var(--mono);font-size:10.5px;color:#b3bdc8">Every answer self-annotates provenance · conclusion layer visible · reasoning folded</span></p>
+      </div>
+    </div>
+    <div class="composer">
+      <textarea id="input" rows="2" placeholder="Say something… (Enter send / Shift+Enter newline)"></textarea>
+      <div class="cfoot">
+        <button class="toolmini" title="Fork a spirit to work in the background (work context)">＋ Fork</button>
+        <button class="toolmini" title="Think to himself (introspection context)">◌ Introspect</button>
+        <span class="hint" id="topicHint">topic · default</span>
+        <div class="spacer"></div>
+        <button class="send" id="send">Speak</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- INSPECTOR -->
+  <aside class="insp" id="insp">
+    <div style="display:flex;align-items:center;font-size:11px;color:#9aa4b1;margin:0 2px 10px;letter-spacing:.06em">
+      Body observation · mirror view <span class="spacer" style="flex:1"></span><span class="refresh" id="refresh">↻ Refresh</span>
+    </div>
+
+    <details class="sec" open id="sec-activity"><summary>He · activity stream <span class="count" id="cAct2">0</span></summary><div class="content" id="actBox"><div class="note">Waiting for activity events…</div></div></details>
+
+    <details class="sec" id="sec-dream"><summary>My dreams <span class="count" id="cDream2">0</span></summary><div class="content" id="dreamBox"><div class="note">No dreams yet. After night replay, dream drafts appear here (a mirror, not a second brain).</div></div></details>
+
+    <details class="sec" id="sec-reason"><summary>Reasoning layer · latest</summary><div class="content" id="reasonBox"><div class="note">Provenance signature and retrieval readings for each answer.</div></div></details>
+
+    <details class="sec" id="sec-pending"><summary>Pending signals <span class="count" id="cPend2">0</span></summary><div class="content" id="pendBox"><div class="note">No pending signals.</div></div></details>
+
+    <details class="sec" id="sec-body"><summary>Checkup · body</summary><div class="content" id="bodyBox"><div class="note">Reading body dimensions…</div></div></details>
+
+    <details class="sec" id="sec-perm"><summary>Permission switches · physical lock</summary><div class="content" id="permBox">
+      <div class="kv"><span class="k">Allow self-code modification</span><span class="v" style="color:var(--err)">OFF</span></div>
+      <div class="note" style="margin-top:8px">Core read-only · raw stream append-only · unauthorized core touch causes strong pain. Switch changes are always written to the raw stream.</div>
+    </div></details>
+
+    <details class="sec" open id="sec-health"><summary>Meta-cell · muscle health</summary><div class="content" id="healthBox"><div class="note">checking…</div></div></details>
+  </aside>
+</div>
+
+<script>
+const DEMO = {"activity": {"events": [{"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:20"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:21"}, {"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:22"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:23"}, {"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:24"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:25"}], "by_lane": ["conversation"]}, "dreams": [{"id": "DREAM_d4fe5751", "text": "Re-answering: I would first distinguish two kinds of \"most promising.\" The direction most likely to create real value is quantum chemistry and materials simulation; the one with the clearest theoretical speedup is cryptanalysis. I favor the former. Electrons in molecules, catalysts and materials obey quantum laws, and classical computers struggle to simulate them exactly as systems grow. Quantum computers may help where classical methods are hard. But a key caveat: simulating quantum systems does not equal economically solving industrial problems — that still needs reliable hardware, tolerable error-correction cost, and beating the best classical methods end to end.", "t": "2026-12-19 04:06:00"}, {"id": "DREAM_f167140f", "text": "Thinking again, I still put quantum-system simulation — especially chemistry and materials — first, with one addition: most promising does not mean first to profit, nor proven practical advantage. Two gates: hardware (reliable logical qubits and error correction) and competition (beating steadily improving classical algorithms at the accuracy, time and total cost actually needed).", "t": "2026-12-19 04:06:10"}, {"id": "DREAM_2f5c4b23", "text": "When a deadline looms, it is easy to read \"we might slip\" as \"I am not good enough.\" Separate the two: the schedule needs handling, but it is not a verdict on your ability. Write down the deadline, what is actually done, and the single biggest blocker. Then pick one small action you can advance today.", "t": "2026-12-19 04:06:16"}, {"id": "DREAM_2f914faa", "text": "I recommend The Seven Sins of Memory by psychologist Daniel L. Schacter. It asks a more everyday question than perfect recall: why do we forget, misremember, and sometimes feel certain about something that never happened? My favorite takeaway: memory is not a recording played back unchanged, but a process reconstructed at recall.", "t": "2026-12-19 04:06:24"}, {"id": "DREAM_134278e2", "text": "I recommend Daniel L. Schacter's The Seven Sins of Memory. It explores why we forget and misremember yet feel sure. Its central point: memory is not a verbatim replay of the past but a reconstruction at recall — so vivid does not mean accurate.", "t": "2026-12-19 04:06:30"}], "pending": {"signals": []}, "body": {"body": {"在场": ["memory", "temperature", "battery", "load"], "缺席": [], "维度": {"battery": 0.0, "temperature": 0.2, "memory": 0.1, "load": 0.1, "call_cost": 0.0}, "ticks": 0}, "last_tick": 0}, "checkup": {"LOSS": {"battery": 0.0, "temperature": 0.2, "memory": 0.1, "load": 0.1, "call_cost": 0.0}, "身体": {"在场": ["memory", "temperature", "battery", "load"], "缺席": [], "维度": {"battery": 0.0, "temperature": 0.2, "memory": 0.1, "load": 0.1, "call_cost": 0.0}, "ticks": 0}, "未处理": 0, "账": 11, "最大出度": 1, "悬空边": 0, "结晶": 0, "分歧率": 0.0, "元格": "cloud", "权限": false, "梦": 5}, "models": {"object": "list", "data": [{"id": "him", "object": "model", "owned_by": "him-local"}]}, "health": {"ok": true, "body": "him_v10", "dir": "C:/Users/Administrator/Desktop/AI/.him_livedata/gui_demo2"}, "chats": [{"q": "What is the most promising application of quantum computing?", "answer": "If I had to pick one: simulating quantum systems, especially chemistry and materials. Molecules and materials obey quantum mechanics, and exact classical description gets hard as systems grow. Quantum computers may help with catalysts, batteries/materials and parts of drug chemistry — but not one-click drug design. The clearest theoretical speedup is cryptanalysis, though breaking real keys needs fault-tolerant machines we do not have. My judgment: science first (chemistry and materials), cryptanalysis clearest in theory; optimization and ML worth studying but not yet proven. Quantum computing is not faster at everything, only at structural problems that fit it.", "him": {"tag": "conversation", "topic": "bridge session", "hits": 0, "woven": 0, "hands": 0, "cell_mode": "cloud", "cell": "CellCloud", "stub": false, "activity": [{"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:20"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:21"}]}}, {"q": "I am anxious about project progress. What should I do?", "answer": "Do not force yourself to \"stop being anxious.\" Progress anxiety usually means there is a lot to do but no clarity on what matters first or what \"enough\" looks like. Spend ten minutes moving the worry from your head onto paper: facts (deadline, what is actually done), risks (the one thing most likely to block delivery), next step (one small action today — confirm a requirement, verify a plan, or flag a delay). If you are clearly going to slip, communicate early. If your heart races, stand up, walk two minutes, breathe slowly, then come back. What worries you most: missing the deadline, or not knowing where things stand?", "him": {"tag": "conversation", "topic": "bridge session", "hits": 0, "woven": 0, "hands": 0, "cell_mode": "cloud", "cell": "CellCloud", "stub": false, "activity": [{"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:20"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:21"}]}}, {"q": "Recommend a book about memory", "answer": "I recommend The Seven Sins of Memory by memory researcher Daniel L. Schacter. It is about why we forget, misremember, and even feel certain about things that never happened. It groups common memory problems into seven categories. The best takeaway: memory is not a recording but a reconstruction — so a memory can feel clear without being accurate. If you want to understand why memory is not always reliable, rather than memorization tricks, this fits.", "him": {"tag": "conversation", "topic": "bridge session", "hits": 0, "woven": 0, "hands": 0, "cell_mode": "cloud", "cell": "CellCloud", "stub": false, "activity": [{"type": "agent_activity", "label": "Waiting for model", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:20"}, {"type": "agent_activity", "label": "Generating", "lane": "conversation", "status": "done", "t": "2026-12-19 04:05:21"}]}}]};const IS_FILE = location.protocol === "file:";
+const BASE = 'http://127.0.0.1:11436';
+const $ = s => document.querySelector(s);
+let lane = '对话';
+let conv = [];
+
+async function api(path, opt){
+  if(IS_FILE){
+    const map={"/health":DEMO.health,"/v1/models":DEMO.models,"/him/activity":DEMO.activity,
+      "/him/dreams":{dreams:DEMO.dreams,count:DEMO.dreams.length},"/him/pending":DEMO.pending,
+      "/him/capabilities":{hands:[],count:0},"/him/body":DEMO.body,"/him/checkup":DEMO.checkup};
+    if(path in map) return map[path];
+    return {__err:"offline demo: no such endpoint"};
+  }
+  try{
+    const r = await fetch(BASE+path, opt);
+    return await r.json();
+  }catch(e){ return {__err:String(e)}; }
+}
+
+/* ---------- health + muscle ---------- */
+async function refreshHealth(){
+  const h = await api('/health');
+  const ok = h.ok===true && !h.__err;
+  $('#dot').className = 'dot '+(ok?'on':'off');
+  $('#connText').textContent = ok?'body online':'bridge not connected';
+  const m = await api('/v1/models');
+  const mid = (m.data&&m.data[0]&&m.data[0].id)||'him';
+  // Get cell_mode via a short him observation: from recent chat cache or default
+  const box = $('#healthBox');
+  const cm = window.__cell || {cell_mode:'cloud',cell:'CellCloud',stub:false};
+  const muscle = cm.stub ? 'offline stub' : (cm.cell_mode==='cloud'?'cloud muscle':cm.cell_mode==='local'?'local muscle':'stub');
+  box.innerHTML =
+    '<div class="health"><span>External model</span><span class="pill">'+mid+'</span></div>'+
+    '<div class="health"><span>Meta-cell mode</span><span class="pill muscle">'+muscle+'</span></div>'+
+    '<div class="health"><span>Implementation</span><span class="pill">'+esc(cm.cell||'—')+'</span></div>'+
+    '<div class="note" style="margin-top:6px">The model is a borrowed muscle, not the body. Source is a channel, content is material; divergence goes to the checkup, and he decides when to detach.</div>';
+}
+
+/* ---------- activity ---------- */
+async function refreshActivity(){
+  const d = await api('/him/activity');
+  const all = (d.events||[]).slice().reverse();
+  $('#cAct').textContent = all.length; $('#cAct2').textContent = all.length;
+  const box = $('#actBox');
+  if(!all.length){ box.innerHTML='<div class="note">Waiting for activity events…</div>'; return; }
+  const evs = all.slice(0, 50);   // Render only latest 50 (aligned with body view default limit, prevents long-run DOM growth)
+  box.innerHTML = evs.map(e=>{
+    const running = (e.status==='进行中'||e.status==='running');
+    return '<div class="activity"><span class="st '+(running?'run':'')+'"></span>'+
+      '<div class="txt"><span class="lane-tag lane-'+(e.lane||'对话')+'">'+(e.lane||'对话')+'</span>'+esc(e.label||'')+
+      '<div class="tm">'+esc(e.t||'')+' · '+esc(e.status||'')+'</div></div></div>';
+  }).join('');
+}
+
+/* ---------- dreams ---------- */
+function renderDreams(dreams){
+  const box = $('#dreamBox');
+  $('#cDream').textContent = dreams.length; $('#cDream2').textContent = dreams.length;
+  if(!dreams.length){ box.innerHTML='<div class="note">No dreams yet. After night replay, dream drafts appear here (a mirror, not a second brain).</div>'; return; }
+  box.innerHTML = dreams.slice(0,30).map(d=>   // Render only latest 30, prevents long-run DOM growth
+    '<div class="dream"><div class="q">'+esc(d.topic||d.题||'话题')+' · '+esc(d.t||'')+'</div>'+
+    '<div class="t">'+esc((d.text||d.梦||'').slice(0,180))+'</div></div>'
+  ).join('');
+}
+async function refreshDreams(){
+  // Dream drafts are produced by night replay, shown via /him/activity dream tags and local cache;
+  // If the bridge later exposes /him/dreams, prefer it.
+  const d = await api('/him/dreams');
+  if(d && !d.__err && Array.isArray(d.dreams)) renderDreams(d.dreams);
+}
+
+/* ---------- pending / body ---------- */
+async function refreshPending(){
+  const d = await api('/him/pending');
+  const sig = d.signals||[];
+  $('#cPend').textContent=sig.length; $('#cPend2').textContent=sig.length;
+  $('#pendBox').innerHTML = sig.length ? sig.map(s=>
+    '<div class="activity"><span class="st run"></span><div class="txt">'+
+    '<span class="lane-tag lane-'+({'身体':'对话','内务':'工作','梦':'梦'}[s['通道']]||'对话')+'">'+(s['通道']||s.来路||'')+'</span>'+
+    esc(s.text||'')+'</div></div>').join('') : '<div class="note">No pending signals.</div>';
+}
+async function refreshBody(){
+  const d = await api('/him/body');
+  const b = d.body||{}; const dim = b['维度']||{};
+  let html = '<div class="kv"><span class="k">Present dimensions</span><span class="v">'+esc((b['在场']||[]).join(' · '))+'</span></div>';
+  html += '<div class="kv"><span class="k">Absent</span><span class="v">'+esc((b['缺席']||[]).join(' · ')||'none')+'</span></div>';
+  for(const [k,v] of Object.entries(dim)){
+    const pct = Math.max(0,Math.min(100,Math.round(v*100)));
+    html += '<div class="kv"><span class="k">'+esc(k)+'</span><span class="v">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div>';
+  }
+  html += '<div class="note" style="margin-top:8px">Readings go directly to the loss surface, no semantic interpretation · tick='+(b.ticks||0)+'</div>';
+  $('#bodyBox').innerHTML = html;
+}
+
+/* ---------- chat ---------- */
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const THREAD_CAP = 120;   // Conversation timeline cap: no unbounded growth on long runs; trim oldest .msg only, keep placeholder nodes
+function trimThread(){
+  const th=$('#thread');
+  const msgs=th.querySelectorAll('.msg');
+  let excess=msgs.length-THREAD_CAP;
+  while(excess>0){
+    const first=th.querySelector('.msg');
+    if(!first) break;
+    first.remove(); excess--;
+  }
+}
+function addMsg(role, text, src, reason){
+  $('#empty').style.display='none';
+  const el=document.createElement('div');
+  el.className='msg '+(role==='user'?'user':'him');
+  const av=role==='user'?'you':'he';
+  el.innerHTML='<div class="av">'+av+'</div><div class="body">'+
+    '<div class="who">'+(role==='user'?'you':'he · body')+(src?' <span class="src">'+esc(src)+'</span>':'')+'</div>'+
+    '<div class="bubble">'+esc(text)+'</div>'+
+    (reason?'<details class="reason"><summary>Reasoning layer · provenance signature</summary>'+esc(reason)+'</details>':'')+
+    '</div>';
+  $('#thread').appendChild(el);
+  trimThread();
+  $('#thread').scrollTop=$('#thread').scrollHeight;
+}
+async function send(){
+  const inp=$('#input'); const text=inp.value.trim(); if(!text) return;
+  inp.value=''; $('#send').disabled=true; $('#send').textContent='…';
+  addMsg('user',text,'provenance=conversation · '+lane);
+  let r;
+  if(IS_FILE){
+    const c=DEMO.chats[window.__demoIdx=(window.__demoIdx||0)%DEMO.chats.length]; window.__demoIdx++;
+    r={choices:[{message:{content:c.answer}}],him:c.him};
+  }else{
+    r=await api('/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({model:'him',messages:[{role:'user',content:text}]})});
+  }
+  const ans=(r.choices&&r.choices[0]&&r.choices[0].message&&r.choices[0].message.content)||'(no answer)';
+  const him=r.him||{};
+  window.__cell=him;
+  const src='provenance='+(him.tag||'conversation')+' · topic='+(him.topic||'—')+' · retrieval='+(him.hits||0);
+  const reason='retrieval '+(him.hits||0)+' · pending '+(him.woven||0)+' · hands '+(him.hands||0)+' · topic='+(him.topic||'—')+' · meta-cell='+(him.cell||'—')+'（stub='+him.stub+'）';
+  addMsg('him',ans,src,reason);
+  $('#topicHint').textContent='topic · '+(him.topic||'default');
+  $('#send').disabled=false; $('#send').textContent='Speak';
+  refreshActivity(); refreshHealth();
+}
+
+/* ---------- events ---------- */
+$('#send').onclick=send;
+$('#input').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send();}});
+$('#laneTabs').addEventListener('click',e=>{
+  const t=e.target.closest('.lane-tab'); if(!t)return;
+  lane=t.dataset.lane;
+  document.querySelectorAll('.lane-tab').forEach(x=>x.classList.toggle('on',x===t));
+  $('#badgeLane').textContent=lane;
+});
+document.querySelectorAll('.nav[data-sec]').forEach(n=>n.onclick=()=>{
+  const id='sec-'+n.dataset.sec; const s=document.getElementById(id);
+  if(s){ s.open=true; s.scrollIntoView({behavior:'smooth',block:'start'}); }
+});
+$('#refresh').onclick=()=>{refreshAll();};
+
+function refreshAll(){ refreshHealth(); refreshActivity(); refreshPending(); refreshBody(); refreshDreams(); }
+refreshAll();
+setInterval(refreshActivity,6000);
+setInterval(()=>{refreshPending();refreshBody();},15000);
+</script>
+</body>
+</html>

@@ -1,23 +1,31 @@
 # Third-party notices
 
-本仓库包含以下第三方组件。各自的版权与许可声明原样保留在对应目录，本文件仅作汇总说明。
+This repository contains the following third-party components. The copyright and license
+statements of each are preserved verbatim in the corresponding directory; this file is a summary only.
 
-## OpenBuddy 桌面壳（`shell/`）
+## OpenBuddy desktop shell (`shell/`)
 
-- **上游**：louloulin/OpenBuddy — https://github.com/louloulin/OpenBuddy
-- **版权**：Copyright (c) 2026 OpenBuddy contributors
-- **许可**：MIT License（无版本号；注意 MIT 不存在 "2.0" 版本）
-- **许可全文**：见 `shell/LICENSE`
-- **本仓库的改动**：仅作接入改动（应用 id、显示名、菜单/托盘文案、包描述、指向自有桥接端点），
-  详见 `shell/HIM-SHELL-NOTICE.md`。未改动上游包名、环境变量名与全局对象。
-- **边界**：壳通过 `core/him_bridge.py` 暴露的公开接口与本体通信，互不构成衍生关系。
-- **WorkBuddy** 是腾讯的产品；本项目是独立的社区开源项目，与腾讯不存在隶属、背书或赞助关系。
+- **Upstream**: louloulin/OpenBuddy — https://github.com/louloulin/OpenBuddy
+- **Copyright**: Copyright (c) 2026 OpenBuddy contributors
+- **License**: MIT License (no version number; note that MIT has no "2.0" version)
+- **Full license text**: see `shell/LICENSE`
+- **Modifications in this repository**: integration modifications only (application id, display
+  name, menu/tray text, package description, pointer to our own bridge endpoint); see
+  `shell/HIM-SHELL-NOTICE.md`. Upstream package names, environment variable names and global
+  objects were not changed.
+- **Boundary**: the shell communicates with the body through the public interfaces exposed by
+  `core/him_bridge.py`; neither constitutes a derivative of the other.
+- **WorkBuddy** is a Tencent product; this project is an independent community open-source
+  project with no affiliation, endorsement or sponsorship by Tencent.
 
-## 运行时模型（未打包）
+## Runtime models (not bundled)
 
-本仓库**不包含**任何模型权重，也不包含 Ollama。使用者若自行接入：
+This repository **contains no model weights and no Ollama**. If a user connects them:
 
-- 本地 Ollama：使用者自行安装（https://ollama.com），许可遵循 Ollama 及所选模型各自的条款。
-- 云端点：任意 OpenAI 兼容端点，KEY 仅经环境变量注入、不落盘；可用性与许可由提供方负责。
+- Local Ollama: installed by the user (https://ollama.com); licensing follows the terms of Ollama
+  and the chosen model respectively.
+- Cloud endpoint: any OpenAI-compatible endpoint; the KEY is injected only via environment
+  variables and never written to disk; availability and licensing are the provider's responsibility.
 
-这些外接模型是"可拔插的肌肉"，不是本体，也不在以本仓库 Apache-2.0 授权的参考实现代码范围内。
+These external models are "pluggable muscles", not the body, and are outside the scope of the
+reference implementation code licensed under this repository's Apache-2.0.

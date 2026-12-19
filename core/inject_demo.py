@@ -3,7 +3,7 @@
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-p = os.path.join(ROOT, "他Him-观察窗.html")
+p = os.path.join(ROOT, "him-observatory.html")
 s = open(p, encoding="utf-8").read()
 demo = open(os.path.join(HERE, "_demo_embed.json"), encoding="utf-8").read()
 

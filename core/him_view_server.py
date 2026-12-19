@@ -6,7 +6,7 @@
 import http.server, socketserver, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-HTML = os.path.join(ROOT, "他Him-观察窗.html")
+HTML = os.path.join(ROOT, "him-observatory.html")
 PORT = 11437
 
 class H(http.server.BaseHTTPRequestHandler):

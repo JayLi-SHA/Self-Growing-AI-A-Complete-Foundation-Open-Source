@@ -8,7 +8,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from playwright.sync_api import sync_playwright
 
-HTML = "file:///" + (ROOT + "/他Him-观察窗.html").replace("\\", "/")
+HTML = "file:///" + (ROOT + "/him-observatory.html").replace("\\", "/")
 RES = []
 def ck(cid, desc, ok, detail=""):
     RES.append({"id": cid, "desc": desc, "verdict": "PASS" if ok else "FAIL", "detail": detail})
