@@ -25,6 +25,7 @@ import { PREVIEW_SCHEME, previewResponse } from '@openbuddy/services/preview/pre
 import { StructuredLogger } from '@openbuddy/services/support/logger';
 import { KNOWLEDGE_BASE_ORIGIN } from '@openbuddy/protocol/knowledge-base';
 import { isKnowledgeBaseUrl, rewriteEmbedResponseHeaders } from './embedded-session.js';
+import { seedBodyBridgeProvider } from './body-bridge-seed.js';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const developmentURL = 'http://127.0.0.1:1420/';
@@ -365,6 +366,14 @@ app.whenReady().then(async () => {
   notificationsEnabled = engine.notificationsEnabled;
   cleanup = undefined;
   shutdown = async () => { await engine!.shutdown(); };
+  // 全新安装预置「他·本体」provider/model（本体桥接回环端点，免 Key，开箱即用）。
+  // 只在 catalog 为空时写入；用户已配置任何模型都不动。纯功能层接线，不碰本体/主动规则。
+  try {
+    const seeded = await seedBodyBridgeProvider(engine.handlers as never);
+    log().info('main', 'body-bridge-seed', { seeded });
+  } catch (error) {
+    log().warn('main', 'body-bridge-seed-failed', { message: error instanceof Error ? error.message : String(error) });
+  }
   // 应用包 (20261130-upup-dynamic)：UpUp 不再随安装包分发。清掉旧版内置副本留下的登记（目录已随旧版删除），
   // 用户之后在应用页「从文件安装」.obapp。
   try {
