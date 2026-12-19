@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 drive/get_download_link.py —— 按节点 ID 拿网盘文件下载链接（仅网盘文件节点适用）
 

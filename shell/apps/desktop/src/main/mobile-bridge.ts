@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The desktop side of the mobile path (20261115-mobile.md Phase 2.6).
  *

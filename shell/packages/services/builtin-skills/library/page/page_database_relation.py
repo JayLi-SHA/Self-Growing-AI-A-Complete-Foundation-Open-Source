@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """管理 Page ↔ Database 关联关系。
 
     --action link   --page-id X --database-id Y   # 建立关联

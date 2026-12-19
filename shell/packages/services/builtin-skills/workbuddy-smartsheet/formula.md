@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 公式列（field type: `formula`）
 
 公式列是计算列：值由系统自动算出，**不能**用 `add_records` / `update_records` 直接写入。

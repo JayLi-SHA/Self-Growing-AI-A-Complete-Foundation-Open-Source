@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # database · field-normalization
 
 Source of truth for naming fields detected from a CSV header row, CSS class, or JS variable. Page-side `html-parse-spec.md` references this file; the rule bodies live here.

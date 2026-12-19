@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Batch replace and global delete
 
 When to read: the user asks "replace every X with Y", "delete all X", "X should not appear in the doc", or a unified change spanning many sections.

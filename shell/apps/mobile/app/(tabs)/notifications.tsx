@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Notifications (20261115-mobile.md §4.2 P0, §5.8).
  *

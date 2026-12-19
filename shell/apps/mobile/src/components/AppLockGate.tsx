@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The lock screen (20261115-mobile.md §4.2 P1 "安全锁").
  *

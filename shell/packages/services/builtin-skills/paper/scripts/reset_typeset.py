@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """任务三返工：把学生副本回到排版前，保留已填的 role / layout 绑定，之后可重新跑 run_roles.py。
 

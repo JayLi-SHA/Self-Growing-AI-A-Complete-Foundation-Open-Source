@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `automation` module (pii W4.1–W4.3): the local scheduler and its run history.
 import type { Automation, AutomationSnapshot, AutomationStatus } from "@openbuddy/protocol/dto";
 import { invoke } from "../ipc";

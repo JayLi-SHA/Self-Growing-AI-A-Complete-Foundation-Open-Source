@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { COMMANDS } from "@openbuddy/protocol/commands";
 import { EVENTS } from "@openbuddy/protocol/events";
 import { PROTOCOL_VERSION } from "@openbuddy/protocol/version";

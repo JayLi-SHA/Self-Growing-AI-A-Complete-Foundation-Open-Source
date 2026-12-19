@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 Skill Initializer - Creates a new skill from template
 

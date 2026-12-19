@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Hono, type Context } from 'hono'
 import { cors } from 'hono/cors'
 import { upgradeWebSocket } from 'hono/bun'

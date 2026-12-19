@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 批量创建专家 — 每个专家串行走完整标准流程（init → validate → register）。
 

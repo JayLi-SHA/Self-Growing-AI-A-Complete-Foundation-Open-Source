@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { randomUUID } from "node:crypto";
 import type { ExtensionUIContext } from "@earendil-works/pi-coding-agent";
 import type { Emit } from "../permissions/permissions.js";

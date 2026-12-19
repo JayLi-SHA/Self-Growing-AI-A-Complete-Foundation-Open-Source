@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Expert detail: avatar, name, category · source, ability intro, tags, what it changes in a task
  * (model / thinking / tools), 试试这样问我 sample tasks, the persona itself (collapsed), and the

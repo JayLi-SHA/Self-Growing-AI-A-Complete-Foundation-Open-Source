@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { bool, text } from "@openbuddy/services/settings/settings";
 import { ExtensionRegistryService } from "@openbuddy/services/extensions/registry";
 import { MIGRATED_EXTENSIONS_ID } from "@openbuddy/services/plugins/migrate";

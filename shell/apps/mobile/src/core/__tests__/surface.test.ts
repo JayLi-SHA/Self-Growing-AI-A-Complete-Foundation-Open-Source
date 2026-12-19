@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from 'vitest'
 
 import { canRun, isMobileHost, unavailableReason, visibleTabs, type Capabilities } from '../surface'

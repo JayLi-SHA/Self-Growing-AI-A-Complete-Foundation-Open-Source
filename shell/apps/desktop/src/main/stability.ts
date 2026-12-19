@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { appendFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { monitorEventLoopDelay } from 'node:perf_hooks';

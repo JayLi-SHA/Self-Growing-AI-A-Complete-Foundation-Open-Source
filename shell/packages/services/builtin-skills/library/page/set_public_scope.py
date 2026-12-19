@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """Set a page's public scope; use unpublish_page.py to take it offline."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { mkdtemp, readFile, readdir, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";

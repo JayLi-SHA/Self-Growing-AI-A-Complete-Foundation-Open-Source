@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 import { useEffect, useState } from "react";
 import { XCloseIcon, CheckIcon } from "@openbuddy/ui/icon/icons/index";

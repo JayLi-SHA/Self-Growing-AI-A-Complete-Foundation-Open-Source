@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* 对话中推荐卡 (20261130-buddy §8.6 / B2-8)：沿用 app-rec 的视觉，加一次一张的分页。 */
 .chat-rec { display: flex; align-items: center; gap: 0.625rem; flex-wrap: wrap; margin-top: 0.75rem; padding: 0.625rem 0.75rem; border: 0.0625rem solid var(--wb-border-default); border-radius: 0.75rem; background: var(--wb-bg-primary); }
 .chat-rec__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 0.5rem; background: var(--wb-bg-secondary); color: var(--wb-brand); }

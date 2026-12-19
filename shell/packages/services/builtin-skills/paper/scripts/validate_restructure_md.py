@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """student_restructure.md 工作面校验器。
 
 这是任务二「修改内容」写回 Word 之前的硬性门禁。写回是一串有副作用的 MCP

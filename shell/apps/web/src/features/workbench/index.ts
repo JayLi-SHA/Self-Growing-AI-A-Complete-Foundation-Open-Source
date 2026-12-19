@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Public API of the workbench feature (20261115-md §5.2: other features import it from here).
 export { confirmOverwrite, filesTouchedBy, revertToolCalls } from "./revert";
 export { Workbench } from "./Workbench";

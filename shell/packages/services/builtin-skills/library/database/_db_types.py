@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 database/_db_types.py —— database 品类内部共享的字段类型常量
 """

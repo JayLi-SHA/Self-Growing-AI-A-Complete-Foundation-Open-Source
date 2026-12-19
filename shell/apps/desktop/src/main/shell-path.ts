@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { homedir } from 'node:os';

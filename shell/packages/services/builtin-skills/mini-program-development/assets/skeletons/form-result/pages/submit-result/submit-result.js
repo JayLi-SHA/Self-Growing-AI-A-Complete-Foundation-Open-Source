@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 Page({
     data: {
         status: 'fail',

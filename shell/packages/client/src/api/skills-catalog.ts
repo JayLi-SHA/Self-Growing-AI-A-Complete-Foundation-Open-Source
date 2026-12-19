@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 技能目录 (20261116-pii W2.7): skills_catalog_default_root / list_roots / load / read_skill.
 import type { SkillCatalog } from "@openbuddy/protocol/dto";
 import { invoke } from "../ipc";

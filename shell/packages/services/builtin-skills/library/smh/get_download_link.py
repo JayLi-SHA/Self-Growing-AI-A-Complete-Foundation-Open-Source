@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 smh/get_download_link.py —— 按节点 ID 拿资料库文件下载链接。
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """开启 Page 编辑事务，选择性下载产物并建立不可修改的 baseline。"""
 
 from __future__ import annotations

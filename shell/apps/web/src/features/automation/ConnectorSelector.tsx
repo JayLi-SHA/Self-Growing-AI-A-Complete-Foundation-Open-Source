@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * ConnectorSelector — 连接器多选（勾选即授权该连接器在任务中免确认使用）。
  *

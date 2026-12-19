@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Line icons drawn with react-native-svg (20261115-mobile.md §4.3).
  *

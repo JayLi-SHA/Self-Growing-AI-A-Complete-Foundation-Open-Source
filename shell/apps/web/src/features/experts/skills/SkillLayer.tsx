@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { SkillInfo, SkillTier } from "@openbuddy/protocol/dto";
 import "../connectors/mcp-import.css";
 import { t } from "@/shared/i18n";

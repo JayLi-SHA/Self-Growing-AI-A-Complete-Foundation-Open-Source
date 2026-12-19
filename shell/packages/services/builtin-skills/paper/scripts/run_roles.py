@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """任务三入口：按 paper_spec、学生 role 与 layout 对学生副本执行套版。
 

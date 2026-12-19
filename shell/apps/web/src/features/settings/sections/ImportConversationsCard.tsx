@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { Download } from "@/shared/icons/lucide";
 import { invoke, open as openDialog } from "@openbuddy/client/ipc";

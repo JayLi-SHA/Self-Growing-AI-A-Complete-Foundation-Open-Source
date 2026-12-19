@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { DEFAULT_PERSONALIZATION, type AgentSettings } from "@openbuddy/protocol/agent-settings";

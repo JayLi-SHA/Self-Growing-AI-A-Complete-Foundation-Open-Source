@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { HostModuleFactory } from "../module.js";
 import type { ProjectRecord } from "@openbuddy/protocol/projects";
 

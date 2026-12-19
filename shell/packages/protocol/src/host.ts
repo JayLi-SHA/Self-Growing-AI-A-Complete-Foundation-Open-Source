@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** `host_capabilities` (20261115-md R1/R4, pii W0.1): what the connected host actually serves. */
 export interface HostCapabilities {
   protocolVersion: number;

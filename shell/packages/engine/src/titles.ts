@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 const PERSONA = /<!--EXPERT_PERSONA_BEGIN-->[\s\S]*?<!--EXPERT_PERSONA_END-->/g;
 /** First-turn title shown in the sidebar: the user's own words, without injected context. */
 export function deriveTitle(raw: string): string | undefined {

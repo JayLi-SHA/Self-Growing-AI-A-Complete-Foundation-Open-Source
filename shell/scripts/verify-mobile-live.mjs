@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Real-link verification for the phone UI (20261117-mobile.md §8, §9.26).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from 'vitest'
 
 import { exportFilename, isTruncatedRead, jsonlEntryCount, MAX_EXPORT_BYTES } from '../export'

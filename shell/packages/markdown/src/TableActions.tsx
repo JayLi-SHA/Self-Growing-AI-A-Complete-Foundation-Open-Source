@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Children, cloneElement, isValidElement, memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useMarkdownHost } from "./host";
 import "./table.css";

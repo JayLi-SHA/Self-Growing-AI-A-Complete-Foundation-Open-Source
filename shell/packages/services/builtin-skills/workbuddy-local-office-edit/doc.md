@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # doc（本地 Word 类）编辑接口
 
 上级：[SKILL.md](./SKILL.md)。工具名带 `doc_` 前缀。

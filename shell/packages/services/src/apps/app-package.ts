@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { execFile } from "node:child_process";
 import { lstat, mkdir, readdir, readFile, rm, symlink, copyFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";

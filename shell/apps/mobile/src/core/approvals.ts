@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Permission / question / folder-trust requests (20261117-mobile.md 阶段 B).
  *

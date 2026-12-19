@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo } from "react";
 import type { DeckReferenceProfile, DeckSlideSpec } from "./DeckPreview";
 

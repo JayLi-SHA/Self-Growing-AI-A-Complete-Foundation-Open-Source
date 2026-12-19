@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useState, type MouseEvent, type ReactNode } from "react";
 import "./url-preview.css";
 import { domainOf, skeletonMeta, type UrlPreviewMeta } from "./url-preview";

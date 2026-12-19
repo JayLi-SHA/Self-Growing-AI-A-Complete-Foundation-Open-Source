@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from 'vitest'
 
 import { messageFilename, messageMarkdown, transcriptFilename, transcriptMarkdown } from '../share'

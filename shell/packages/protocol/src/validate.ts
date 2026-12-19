@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { CommandName } from './commands.js';
 import type { Payload } from './types.js';
 

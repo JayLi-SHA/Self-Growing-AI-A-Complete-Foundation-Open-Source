@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `turn` module: agent_send, agent_steer, agent_follow_up, agent_cancel, agent_get_queue, agent_clear_queue, agent_set_queue.
 import type { BashRunOptions, BashRunResult } from "@openbuddy/protocol/bash";
 import { invoke } from "../ipc";

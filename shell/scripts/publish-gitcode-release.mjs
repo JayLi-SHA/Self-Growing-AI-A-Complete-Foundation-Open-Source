@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 把已构建好的安装包同步到 GitCode Release（国内下载/更新镜像）。
  *

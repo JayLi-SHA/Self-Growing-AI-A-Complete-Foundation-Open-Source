@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { appsIcon, appsList, type AppEntry } from "@openbuddy/client/api/files";
 import { useAppsStore } from "./state/apps-store";

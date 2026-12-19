@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Module boundary checker (20261115-md §5.2 / P0.5 / P3.1).
 //
 // Builds the internal import graph of electron/ src/ apps/ packages/ (static imports,

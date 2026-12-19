@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { agentFollowUp, agentSteer, type AgentMode } from "@openbuddy/client/agent-client";
 import { ArrowDown } from "@/shared/icons/lucide";
 import { Composer } from "../../composer/Composer";

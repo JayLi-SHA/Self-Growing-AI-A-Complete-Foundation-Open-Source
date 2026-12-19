@@ -7,6 +7,7 @@ description_en: Read and edit local Office/WPS files in real time through the lo
 author: Tencent Docs
 version: "0.0.12"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 本地 editor_sdk MCP 应用
 

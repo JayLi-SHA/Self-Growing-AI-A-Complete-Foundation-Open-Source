@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import ReactDOM from "react-dom/client";
 import { lazy, Suspense } from "react";
 import App from "./App";

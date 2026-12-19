@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """创建 Database、批量写入初始记录并读回核验。"""
 
 from __future__ import annotations

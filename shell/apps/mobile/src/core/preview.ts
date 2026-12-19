@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Screenshot harness (20261115-mobile.md §4.3).
  *

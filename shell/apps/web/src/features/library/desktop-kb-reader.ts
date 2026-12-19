@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 import { invoke } from "@openbuddy/client/ipc";
 import type { DirectoryReader } from "./local-kb-provider";

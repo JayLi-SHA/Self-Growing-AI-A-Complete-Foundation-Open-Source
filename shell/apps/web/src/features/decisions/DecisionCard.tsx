@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, type ReactNode } from "react";
 import type { PermissionRequest } from "@openbuddy/protocol/dto";
 import { permissionTitle, toolSubject } from "@openbuddy/chat-core/tool-summary";

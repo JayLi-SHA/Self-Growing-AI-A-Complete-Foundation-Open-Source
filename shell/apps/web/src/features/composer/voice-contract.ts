@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 语音能力 provider-agnostic 契约 —— 对齐 WorkBuddy `tts:*` / `asr:*` RPC
  * (`tts:startTts` / `tts:stopTts` / `tts:event` / `asr:speechToText`)。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { coreZh, coreEn } from "../dicts/core";
 import { generalZh, generalEn } from "../dicts/general";

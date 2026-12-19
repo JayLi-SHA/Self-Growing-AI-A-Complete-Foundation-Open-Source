@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """复杂表格（含合并单元格 / 行宽不一）在整体改写工作面里的改字：导出、校验、写回。
 
 整体改写工作面（``student_restructure.md``）里这类表是原子块 ``⟦Pn⟧``：整块移动或删除，表结构

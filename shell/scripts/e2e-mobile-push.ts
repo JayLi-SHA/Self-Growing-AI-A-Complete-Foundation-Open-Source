@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Push loop end-to-end (20261115-mobile.md §5.8, closed loop).
  *

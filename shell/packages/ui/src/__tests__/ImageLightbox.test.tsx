@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { expect, it } from "vitest";
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { ImageLightboxHost, openLightbox, useLightbox } from "../ImageLightbox";

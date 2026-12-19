@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Session unread marks (20261115-mobile.md §4.2 P0 "会话列表 · 未读徽标").
  *

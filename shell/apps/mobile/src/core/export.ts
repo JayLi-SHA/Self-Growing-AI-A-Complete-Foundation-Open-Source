@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Session export (20261117-mobile.md C2).
  *

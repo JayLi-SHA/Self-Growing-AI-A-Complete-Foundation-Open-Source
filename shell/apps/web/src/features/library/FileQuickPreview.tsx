@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { readFileBase64, readTextFile } from "@openbuddy/client/api/files";
 

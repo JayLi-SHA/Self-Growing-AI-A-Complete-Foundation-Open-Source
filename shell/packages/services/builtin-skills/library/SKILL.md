@@ -11,6 +11,7 @@ metadata:
     data_classification: L2
     lifecycle: draft
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Library Skill
 

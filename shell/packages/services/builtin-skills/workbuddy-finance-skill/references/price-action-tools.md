@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 技术指标与形态识别（price-action-tools）
 
 > **何时参考**：用户问"K 线形态 / MACD / RSI / KDJ / 布林带 / 谐波形态 / 艾略特波浪 / 缠论 / 一目均衡表 / SMC 聪明钱 / 指标怎么用"。

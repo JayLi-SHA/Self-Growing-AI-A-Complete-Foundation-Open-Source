@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { PROFILE_MAX_CHARS, PROFILE_SECTIONS, type MemoryProfile } from "@openbuddy/protocol/evolution";
 import type { MemoryImportSource, ProfileSection } from "@openbuddy/protocol/memory-import";
 import { redactText } from "../support/logger.js";

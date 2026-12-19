@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Dirent } from "node:fs";
 import { readFile, readdir, realpath, stat } from "node:fs/promises";
 import { dirname, join, relative, sep } from "node:path";

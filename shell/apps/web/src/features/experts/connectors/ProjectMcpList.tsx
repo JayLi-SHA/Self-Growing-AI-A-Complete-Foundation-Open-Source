@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { McpIcon, RefreshCwIcon } from "@openbuddy/ui/icon/icons/index";
 import { folderTrustRespond, mcpProjectList } from "@openbuddy/client/agent-client";

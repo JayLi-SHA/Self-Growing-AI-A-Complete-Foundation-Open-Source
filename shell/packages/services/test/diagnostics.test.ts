@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 反馈诊断 (pii W6.5): local preview only, no API keys and no absolute paths.
 import { describe, expect, it } from "vitest";

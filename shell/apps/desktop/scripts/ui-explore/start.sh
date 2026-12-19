@@ -1,4 +1,5 @@
 #!/bin/bash
+# Stamp: JayLi·SHA1988
 # Real-Electron UI driver under xvfb with a local fixture model (no real keys).
 # Env: SHOTS_DIR (screenshot output), RUN_DIR (throwaway profile), FRESH=0 keeps the profile,
 #      CONTROL_PORT / FIXTURE_PORT. Logs and pid go to $RUN_DIR (default: OS temp dir).

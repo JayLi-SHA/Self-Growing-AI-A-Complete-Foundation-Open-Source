@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import {
   notifyChannelsDelete,

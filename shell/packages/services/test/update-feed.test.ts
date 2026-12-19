@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { describe, expect, it, vi } from "vitest";
 import { DEFAULT_GITCODE_REPO, DEFAULT_UPDATE_REPO, resolveBetaFeed, resolveGitCodeFeed, stableFeedUrl } from "../src/update/feed";

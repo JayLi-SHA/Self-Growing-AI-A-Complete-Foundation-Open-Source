@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * §7.7 引用来源：把 web_search / search_knowledge / 读文件三类工具结果汇总成
  * 统一的编号来源，并把正文里的 `[n]` 角标改写为可点击的 `openbuddy-cite:n` 链接。

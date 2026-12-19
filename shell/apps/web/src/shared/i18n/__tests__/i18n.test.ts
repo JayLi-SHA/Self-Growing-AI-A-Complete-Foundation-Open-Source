@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it } from "vitest";
 import { applyLocale, getLocale, setLocale, t, tOptional } from "..";
 import { coreZh, coreEn } from "../dicts/core";

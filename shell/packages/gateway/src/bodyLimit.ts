@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * JSON bodies read under a byte cap.
  *

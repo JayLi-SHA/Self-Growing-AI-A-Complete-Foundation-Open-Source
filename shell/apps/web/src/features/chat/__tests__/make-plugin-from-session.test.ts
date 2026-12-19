@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import type { ChatMessage } from "@openbuddy/chat-core/transcript";
 import { buildMakePluginPrompt } from "../make-plugin-from-session";

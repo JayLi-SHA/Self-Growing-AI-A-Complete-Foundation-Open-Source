@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Steering semantics online vs offline (20261117-mobile.md §2.3, §9.35).
  *

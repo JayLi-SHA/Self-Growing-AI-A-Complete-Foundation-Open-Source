@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Context } from 'hono'
 import { getCookie } from 'hono/cookie'
 

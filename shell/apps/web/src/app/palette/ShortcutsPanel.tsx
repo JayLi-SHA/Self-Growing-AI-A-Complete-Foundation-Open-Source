@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState } from "react";
 import { keyLabel, SHORTCUTS, type ShortcutScope } from "@/shared/lib/shortcuts";
 import type { SessionSummary } from "@openbuddy/protocol/dto";

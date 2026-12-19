@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Built-in provider presets (base URL / backend / auth scheme). */
 export const PROVIDER_PRESETS: Record<
   string,

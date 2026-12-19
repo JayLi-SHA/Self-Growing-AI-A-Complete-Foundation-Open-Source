@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { PRESET_ORDER, PRESETS } from "../model-config";
 

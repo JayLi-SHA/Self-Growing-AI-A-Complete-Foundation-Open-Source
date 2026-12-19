@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Turn the prompt text that reached the engine back into what the user typed.
  *

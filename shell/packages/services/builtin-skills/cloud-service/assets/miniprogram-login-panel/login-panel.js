@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 邮箱验证码登录组件：发送与验证是两个动作；验证只使用当前邮箱对应的已发送结果；成功后触发 signedin 事件。
 // 依赖 utils/cloud.js 导出的 { cloud }（createMiniProgramWorkBuddyCloud 创建的唯一实例）。
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 
 /** Actions an in-turn artifact card / inline preview can invoke (20261128-ui §10.1). */

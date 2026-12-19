@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Logging port (§9). Not wired yet: the desktop host would back it with `console`. */
 export interface Logger {
   info(message: string, details?: unknown): void;

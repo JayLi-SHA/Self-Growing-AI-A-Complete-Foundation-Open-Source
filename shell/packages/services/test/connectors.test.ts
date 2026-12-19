@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 一切 MCP 都属于某个插件 + 导入向导 + 项目级 MCP (20261130-buddy B1-9 §7.1.5)。
 import { afterEach, beforeEach, describe, expect, it } from "vitest";

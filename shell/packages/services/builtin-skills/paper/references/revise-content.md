@@ -1,6 +1,7 @@
 ---
 description: "任务二：只依据 paper_spec 修改 student_restructure.md，写回学生副本并重新生成学生 brief 与 role 骨架。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 修改内容
 

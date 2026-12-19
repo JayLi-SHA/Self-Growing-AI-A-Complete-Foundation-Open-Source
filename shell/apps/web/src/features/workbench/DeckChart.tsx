@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { BODY_W, chartDecorations, COLOR, PT, type Palette } from "@openbuddy/services/office/layout";
 import { chartValueFormat } from "@openbuddy/services/office/chart-xml";
 import type { PageItem } from "@openbuddy/services/office/pages";

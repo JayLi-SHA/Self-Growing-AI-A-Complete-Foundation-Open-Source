@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """manage/mention_confirm.py —— 用户确认后，给被 @ 的人「授权 + 通知」。
 
 服务端写入 <Mention> 时不授权也不通知。本脚本把确认后的两步固化下来，避免

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { websocket } from 'hono/bun'
 
 import { createGateway, type Gateway } from '../src/app.js'

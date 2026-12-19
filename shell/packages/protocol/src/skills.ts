@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // ---------- skills (x.ai/skills) ----------
 // Split out of dto.ts (B1c) so the shared DTO file stays inside its boundary size budget.
 

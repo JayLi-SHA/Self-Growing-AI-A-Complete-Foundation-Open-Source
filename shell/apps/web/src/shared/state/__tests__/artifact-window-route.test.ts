@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, describe, expect, it } from "vitest";
 import { parseArtifactRoute, rememberArtifactRoute, takePendingArtifact } from "../artifact-window-route";
 

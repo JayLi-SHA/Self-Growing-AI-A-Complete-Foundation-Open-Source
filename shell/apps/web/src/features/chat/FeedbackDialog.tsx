@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 消息反馈完整评分弹窗 —— 对齐 WorkBuddy `cb-chat-ui/message-feedback`
  * 的 rating bar + 反馈弹窗(thumbs 选向 → 1–5 星评分 + 文字备注)。

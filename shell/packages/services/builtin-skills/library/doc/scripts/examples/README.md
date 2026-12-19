@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # doc scenario examples (executable compliant samples)
 
 This directory holds actions-JSON examples for `submit_review_edit.py` / `submit_doc_edit.py`. Every example passes `verify_examples.py` (script dry-run validation) — they are "living" compliant samples.

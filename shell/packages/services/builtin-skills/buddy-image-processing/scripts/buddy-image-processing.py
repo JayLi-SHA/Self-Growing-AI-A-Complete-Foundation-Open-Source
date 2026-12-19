@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """Process existing images through Buddy image services."""
 
 import argparse

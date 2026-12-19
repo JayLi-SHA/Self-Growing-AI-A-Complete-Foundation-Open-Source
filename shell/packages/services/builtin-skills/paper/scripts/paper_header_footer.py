@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """按 sections_layout.desired_sections[].header_footer 写学生稿页眉页脚。
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { bool, text } from "@openbuddy/services/settings/settings";
 import { AutomationService, type AutomationExecutor } from "@openbuddy/services/automation/automation";
 import { FileTriggerWatcher, readTriggerContent } from "@openbuddy/services/automation/triggers";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import { projectsDelete, projectsImport, projectsSave, projectsSnapshot } from "@openbuddy/client/agent-client";
 import type { ProjectRecord } from "@openbuddy/protocol/projects";

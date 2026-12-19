@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // Main-process classification of shell commands (`!cmd` strong confirmation, the agent's bash card).
 // The renderer's `risk` may only raise the confirmation level, never lower it.

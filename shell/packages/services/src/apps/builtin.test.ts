@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { BUILTIN_APP_ID, builtinApp, isBuiltinApp } from "./builtin";

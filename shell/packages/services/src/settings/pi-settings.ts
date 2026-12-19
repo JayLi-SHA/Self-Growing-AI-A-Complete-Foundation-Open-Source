@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { SettingsManager } from "@earendil-works/pi-coding-agent";
 import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { randomUUID } from "node:crypto";

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """目录处理（库，无独立 CLI，由 run_roles.py 调用）。
 

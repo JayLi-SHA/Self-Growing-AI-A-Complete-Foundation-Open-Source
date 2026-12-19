@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The plan's §8 product metrics, measured instead of asserted
  * (20261117-mobile.md §9.30).

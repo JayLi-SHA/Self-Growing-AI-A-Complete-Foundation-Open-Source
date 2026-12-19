@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Bottom tabs (20261115-mobile.md §4.1, §4.3).
  *

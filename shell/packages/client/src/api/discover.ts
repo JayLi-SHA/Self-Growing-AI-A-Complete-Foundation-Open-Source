@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 插件工作室 (20261130-buddy B2-6)、推荐「不再推荐」(B2-8)、发现页 (B4-4)、MCP 反向暴露 (B4-6)。
 import type { PluginStudioDraft, PluginStudioDraftSummary, PluginStudioFile, PluginStudioTemplate } from "@openbuddy/protocol/plugin-studio";
 import type { DiscoverFeed, McpExposeStatus, RecommendKind } from "@openbuddy/protocol/discover";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii-sec: `ob_*` tool names belong to OpenBuddy's enabled built-ins. A look-alike from a user
 // extension (or a switched-off built-in's name) must not be admitted, auto-approved or kept

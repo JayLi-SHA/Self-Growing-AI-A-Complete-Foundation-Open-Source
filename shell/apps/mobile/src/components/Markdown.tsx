@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Markdown blocks as React Native text (20261115-mobile.md §5.5).
  *

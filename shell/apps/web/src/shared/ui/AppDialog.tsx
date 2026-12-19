@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { create } from "zustand";
 import { DiffBlock } from "../../features/workbench/DiffBlock";

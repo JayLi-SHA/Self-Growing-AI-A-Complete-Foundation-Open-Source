@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Default update feeds on GitHub Releases.
  *

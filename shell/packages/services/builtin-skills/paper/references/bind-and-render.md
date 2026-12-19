@@ -1,6 +1,7 @@
 ---
 description: "任务三：按最新学生 brief 绑定 role 与 layout，并依据 paper_spec 一次性完成 Word 排版。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 绑定并排版
 

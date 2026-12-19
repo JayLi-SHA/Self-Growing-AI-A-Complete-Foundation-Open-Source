@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExtensionContext, ExtensionFactory, ToolDefinition } from "@earendil-works/pi-coding-agent";
 import { PLAN_TOOL } from "@openbuddy/protocol/plan";
 import type { EngineContext } from "../engine-context.js";

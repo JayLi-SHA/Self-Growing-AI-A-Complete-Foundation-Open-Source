@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """表格版式读取与 HTML 渲染：改字工作面（paper_fill_md）和整体改写工作面（paper_restructure_md）共用。
 
 两个工作面都要把「含合并单元格、或行宽不一」的表画成 ``<table>`` + colspan / rowspan：

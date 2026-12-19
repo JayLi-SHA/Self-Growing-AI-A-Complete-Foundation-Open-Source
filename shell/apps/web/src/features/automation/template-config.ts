@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 自动化任务模版 — 1:1 复刻 WorkBuddy template-config.ts + zh-cn 文案。
  *

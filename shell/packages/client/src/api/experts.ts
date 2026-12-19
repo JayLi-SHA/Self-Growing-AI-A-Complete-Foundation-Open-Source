@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // `experts` module (20261116-pii W2.1–W2.3): agents_list / get / save / delete / template,
 // agent_set_session_expert / agent_clear_session_expert, experts_default_root / list_roots / set_roots /
 // load / read_agent_prompt / thumbnail / image_bytes / link_agents.

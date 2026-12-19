@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The audio side of read-aloud (20261115-mobile.md §1.4).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Turns the desktop server's live-session poll into push events.
  *

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/create_page_transaction.py —— 开启 Page 编辑事务，并列出该基线版本的产物
 

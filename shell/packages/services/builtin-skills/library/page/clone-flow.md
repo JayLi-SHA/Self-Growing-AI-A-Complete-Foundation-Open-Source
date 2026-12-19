@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # page · HTML Artifact Clone Flow (clone-flow)
 
 > **Responsibility**: clone an equivalent page into the library from a "source artifact". The source can be a detail-page link

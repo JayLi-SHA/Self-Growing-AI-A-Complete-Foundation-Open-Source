@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Auth · Write Auth Code
 
 Use this reference when adding end-user authentication to a WorkBuddy application.

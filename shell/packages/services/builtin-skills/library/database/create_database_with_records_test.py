@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """create_database_with_records 纯函数测试，不访问网络。"""
 
 from __future__ import annotations

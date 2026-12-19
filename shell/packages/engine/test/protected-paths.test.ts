@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 受保护路径 (pii W6.2 / W6.4): write/edit/delete may never touch .env / .git / keys,
 // not even under always-approve or an automation's full-access grant.

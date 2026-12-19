@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ChatMessage, MessagePart, ToolCallView } from "./transcript";
 
 /** One row of the transcript: a user prompt, the assistant turn answering it, or a divider. */

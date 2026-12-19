@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 资料库 knowledge sources (20261117-mobile.md D1).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, readFileSync, statSync, watch, type FSWatcher } from "node:fs";
 import { dirname, resolve } from "node:path";
 

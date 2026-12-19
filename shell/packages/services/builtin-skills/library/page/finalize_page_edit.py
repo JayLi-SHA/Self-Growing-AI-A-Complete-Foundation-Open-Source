@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """检查、上传并提交一次已有 Page 编辑事务。"""
 
 from __future__ import annotations

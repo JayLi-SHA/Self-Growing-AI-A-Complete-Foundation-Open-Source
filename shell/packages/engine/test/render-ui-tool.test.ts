@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // §8.5 M2-5: ob_render_ui is a normal Pi tool; validation drives success/retry.
 import { describe, expect, it } from "vitest";

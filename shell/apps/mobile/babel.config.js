@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 module.exports = function (api) {
   api.cache(true);
   return {

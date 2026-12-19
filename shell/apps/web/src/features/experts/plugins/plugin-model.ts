@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { PluginEntry } from "@openbuddy/protocol/dto";
 import type { PluginEntryDetails } from "@openbuddy/client/agent-client";
 

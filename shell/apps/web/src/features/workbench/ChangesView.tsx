@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { invoke } from "@openbuddy/client/ipc";
 import { checkpointList, checkpointRead, checkpointRestore, type ArtifactInfo } from "@openbuddy/client/agent-client";

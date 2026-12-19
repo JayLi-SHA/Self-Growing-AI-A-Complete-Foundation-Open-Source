@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 内嵌在线知识库「发现」页（20261201-kb，对齐 lumos 的 KnowledgeBase）。
  *

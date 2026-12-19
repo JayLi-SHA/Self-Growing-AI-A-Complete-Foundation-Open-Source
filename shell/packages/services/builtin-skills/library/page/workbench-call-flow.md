@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Use an existing workbench from the Agent
 
 Use `space_api.py` and the current authorized WorkBuddy session to query live business data or perform a workbench action. No backend-source download or SDK installation is needed.

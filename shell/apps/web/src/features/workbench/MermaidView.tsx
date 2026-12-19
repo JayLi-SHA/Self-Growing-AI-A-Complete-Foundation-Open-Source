@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useId, useState } from "react";
 import { useTheme } from "@openbuddy/ui/ThemeProvider";
 import { mermaidSourceForRender } from "./mermaid-source";

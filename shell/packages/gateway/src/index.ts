@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { dirname } from 'node:path'
 
 import { websocket } from 'hono/bun'

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import type { ExtensionUiState } from "@openbuddy/client/agent-client";
 interface ExtensionView {

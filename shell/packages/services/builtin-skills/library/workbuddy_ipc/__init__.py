@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """WorkBuddy 端上 IPC 客户端（WBIPC）。
 
 两个原语，和 TS 客户端同形：

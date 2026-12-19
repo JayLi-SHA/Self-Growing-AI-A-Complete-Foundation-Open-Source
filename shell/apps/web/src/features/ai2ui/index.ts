@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AI2UI 功能对外出口（§5.2 feature boundary）。跨 feature 引用请走这里，
  * 不要深链到具体文件（例如 gallery.tsx / components.tsx）。

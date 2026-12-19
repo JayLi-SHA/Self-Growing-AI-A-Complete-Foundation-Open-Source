@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # canonical-schema — canonical schema rules (shared by both the retrofit and create branches)
 
 In this document, "phase N" refers to the execution phases of `modify-branch.md` / `create-branch.md`; the retrofit branch produces the schema via `parse_html.py`, the create branch via the Agent.

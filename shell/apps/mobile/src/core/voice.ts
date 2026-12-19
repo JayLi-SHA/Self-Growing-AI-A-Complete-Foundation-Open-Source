@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Voice input (20261115-mobile.md §1.4 gap list, §5.7).
  *

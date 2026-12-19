@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """改字工作面的渲染与解析：改字模型 ↔ ``student_fill.md`` 文本。
 
 属于 ``paper_fill_md`` 这一组模块。只管文本形态，不碰 Word：

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 供应商余额 / 权威支出读取（compute use）。
  *

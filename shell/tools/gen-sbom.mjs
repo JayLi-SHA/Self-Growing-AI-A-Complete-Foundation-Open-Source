@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // A5: deterministic CycloneDX SBOM from pnpm-lock.yaml (no network, no node_modules).
 //
 // Usage: node tools/gen-sbom.mjs [--out release/sbom.cdx.json] [--timestamp]

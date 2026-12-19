@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """读取与 Page 事务 baseVersion 一致的私有源码；不向 stdout 输出源码。
 
 用法：get_workbench_sources.py --node-id <id> --base-version <n> --out-dir <private_dir>

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 export interface ModelState {
   sessionId: string;
   providerId: string;

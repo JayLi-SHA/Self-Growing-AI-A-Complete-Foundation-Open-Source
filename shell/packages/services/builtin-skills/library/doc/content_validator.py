@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 doc/content_validator.py —— 编辑 / 修订链路内容提交契约校验。
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect } from "react";
 import { hasCommand, useCapabilitiesStore } from "./capabilities-store";
 import { STARTUP_CHECK_DELAY_MS, useUpdateStore } from "./update-store";

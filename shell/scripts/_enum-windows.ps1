@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 Add-Type @'
 using System;
 using System.Runtime.InteropServices;

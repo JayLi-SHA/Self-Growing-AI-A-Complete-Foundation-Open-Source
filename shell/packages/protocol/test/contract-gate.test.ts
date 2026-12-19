@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * IPC contract gate (plan 8.1). The preload bridge rejects anything outside

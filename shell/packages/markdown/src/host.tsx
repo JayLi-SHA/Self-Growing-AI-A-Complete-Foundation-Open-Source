@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Host capabilities the Markdown package uses (20261115-md §5.2 / R6): copying code, opening
  * links and local paths, reading and writing files for 应用到文件, and dialogs. The package does

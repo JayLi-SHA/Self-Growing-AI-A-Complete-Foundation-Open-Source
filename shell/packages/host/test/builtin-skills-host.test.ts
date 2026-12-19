@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * WorkBuddy 内置技能包在真实宿主上的接线 (20261130-buddy 补充)：

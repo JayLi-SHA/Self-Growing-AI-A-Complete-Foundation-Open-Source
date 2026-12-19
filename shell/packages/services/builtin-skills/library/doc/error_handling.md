@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Error handling and receipts (library doc)
 
 When to read: script stdout is empty, the user reports not seeing the card after a submit, or a retry decision is needed.

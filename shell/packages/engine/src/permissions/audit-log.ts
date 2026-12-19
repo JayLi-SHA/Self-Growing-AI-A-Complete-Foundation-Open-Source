@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname } from "node:path";
 

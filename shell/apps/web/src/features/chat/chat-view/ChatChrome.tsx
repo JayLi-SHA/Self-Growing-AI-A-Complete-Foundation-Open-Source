@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createPortal } from "react-dom";
 import type { ChatMessage } from "@/features/chat/state/session-store";
 import { ChatToolbar } from "./ChatToolbar";

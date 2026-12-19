@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Transcript data model: messages, parts and tool calls as the chat UI renders them.
  * Moved verbatim from apps/web/src/features/chat/state/session-store.ts (20261115-md R7);

@@ -9,6 +9,7 @@ metadata:
   scope: workspace
   integration: workbuddy-wecom-media
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 企业微信媒体上传（给企业微信聊天 Agent 发本地文件的前置流程）
 

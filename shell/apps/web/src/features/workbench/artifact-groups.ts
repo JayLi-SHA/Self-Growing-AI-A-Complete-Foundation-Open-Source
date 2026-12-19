@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import type { TurnSummary } from "./outline";
 

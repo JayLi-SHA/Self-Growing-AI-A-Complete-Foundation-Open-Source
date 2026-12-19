@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Mobile-path benchmark (20261115-mobile.md §5.3 / Phase 5).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Sharing a file the desktop produced (20261117-mobile.md C2).
  *

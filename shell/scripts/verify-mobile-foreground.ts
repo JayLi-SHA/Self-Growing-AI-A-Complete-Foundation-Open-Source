@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Returning to the foreground refreshes the open conversation
  * (20261117-mobile.md §2.5, §2.4 path 3, §9.37).

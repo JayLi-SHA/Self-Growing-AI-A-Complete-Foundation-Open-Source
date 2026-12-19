@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * U5 对真实 UpUp 的验证 (2026-11-27)：本机 UpUp checkout + 本地 OpenAI 协议 fixture 模型。

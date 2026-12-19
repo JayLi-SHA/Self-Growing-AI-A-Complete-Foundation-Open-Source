@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** 交接到新任务 (pii W1.7): the banner above a handed-off transcript. */
 export function HandoffBanner({ from, onOpen }: { from: { sessionId: string; title?: string }; onOpen?: (sessionId: string) => void }) {
   return (

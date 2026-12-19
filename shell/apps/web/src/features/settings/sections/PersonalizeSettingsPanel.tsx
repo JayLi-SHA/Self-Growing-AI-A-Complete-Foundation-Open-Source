@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { Sun, Moon, Type, Rows3, Code2, Lightbulb, UserRound, Bot, MessageSquareQuote, ScrollText, Drama, Cpu } from "@/shared/icons/lucide";
 import { useTheme } from "@openbuddy/ui/ThemeProvider";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { TeamStage, TeamTemplate } from "@openbuddy/protocol/teams";
 
 /**

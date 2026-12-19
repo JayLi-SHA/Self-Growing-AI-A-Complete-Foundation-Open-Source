@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 drive/upload_drive_file.py —— 把本地文件上传到资料库网盘，新建或覆盖网盘文件节点。
 

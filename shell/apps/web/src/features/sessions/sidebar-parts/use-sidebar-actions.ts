@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useRef, useState } from "react";
 import { appConfirm } from "../../../shared/ui/AppDialog";
 import { useSessionsStore } from "@/features/sessions/state/sessions-store";

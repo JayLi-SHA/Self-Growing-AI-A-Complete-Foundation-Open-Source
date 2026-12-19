@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 Extract numerical values from presentation content for consistency checking.
 

@@ -6,6 +6,7 @@ author: WorkBuddy
 version: "0.1.0"
 user-invocable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WeCom WeDrive references
 

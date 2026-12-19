@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * D-3: physical page plan of a deck, the way buildPptx (index.ts) paginates it — synthetic cover, 目录 page,
  * section pages, continuation pages (「（续）」), one chart per page, tables cut by estimated row height —

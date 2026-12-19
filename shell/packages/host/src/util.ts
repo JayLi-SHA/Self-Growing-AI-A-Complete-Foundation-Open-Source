@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { object } from "@openbuddy/services/settings/settings";
 import type { PiEngine } from "@openbuddy/engine/pi-engine";
 /** A list of non-empty strings (queued prompts). */

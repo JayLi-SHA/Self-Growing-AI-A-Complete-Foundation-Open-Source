@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # manage — Space & Node Management
 
 manage handles the space/directory tree, permissions, node comments, moving (within or across spaces) and renaming nodes, and image-to-link conversion. Search the library → the `library_search` tool; attach files to a node → `../attachment/entry.md`.

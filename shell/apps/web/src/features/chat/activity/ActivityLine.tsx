@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { MarkdownConfig } from "@openbuddy/markdown";
 import { CheckIcon } from "@openbuddy/ui/icon/icons/index";

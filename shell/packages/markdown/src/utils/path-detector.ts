@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { PathType } from "../types";
 
 const SYMBOL_PATTERN = /^[a-zA-Z_][a-zA-Z0-9_]*$/;

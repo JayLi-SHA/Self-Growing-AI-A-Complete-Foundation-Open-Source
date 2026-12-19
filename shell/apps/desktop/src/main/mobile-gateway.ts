@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The desktop's own client for the gateway's admin API
  * (20261115-mobile.md §4.4 "桌面设置页「手机接入」").

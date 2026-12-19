@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Machine-readable error codes for the wire protocol (20261115-md R1, pii W0.6).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from "node:path";
 import { LogReader } from "@openbuddy/services/support/log-reader";
 import type { HostContext, HostModule } from "../module.js";

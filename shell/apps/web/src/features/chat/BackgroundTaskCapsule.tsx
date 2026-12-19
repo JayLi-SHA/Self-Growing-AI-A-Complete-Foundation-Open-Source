@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 对话内的后台任务胶囊 —— 对齐 WorkBuddy `backgroundTask.capsuleLabel`。
  *

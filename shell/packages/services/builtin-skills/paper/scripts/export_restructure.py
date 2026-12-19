@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """任务二第一步：创建学生副本并导出 Markdown 工作面。
 
 做四件事：

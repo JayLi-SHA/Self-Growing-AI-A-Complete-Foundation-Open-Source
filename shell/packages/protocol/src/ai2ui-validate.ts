@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AI2UI 校验（20261128-ui §8.5 M2-2）：白名单、硬上限、循环引用、JSON Pointer、
  * 链接与图片安全。纯函数，不抛异常；超限截断并记录 `truncated`，无法渲染时 `fatal`。

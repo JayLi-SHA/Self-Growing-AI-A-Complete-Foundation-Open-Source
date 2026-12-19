@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { DEFAULT_PROTECTED_PATHS, bool, object, text } from "@openbuddy/services/settings/settings";
 import type { Handler, HostContext, HostModule } from "../module.js";
 /** §5.3 `approvals` module. Tool permission and extension UI answers, permission rules and mode, folder trust, protected paths. */

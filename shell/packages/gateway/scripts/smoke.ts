@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * End-to-end smoke test against the real gateway and agent code paths.
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import {
   createMcpExtension,
   type McpExtensionOptions,

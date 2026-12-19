@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { readFileSync, statSync } from "node:fs";
 import { basename, join } from "node:path";
 import { migrateLegacy, migrationFailure, retireLegacyLoaders, type LegacySources } from "@openbuddy/services/plugins/migrate";

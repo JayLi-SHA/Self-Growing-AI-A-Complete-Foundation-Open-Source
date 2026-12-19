@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # OpenBuddy 用户手册
 
 OpenBuddy 是一个本地优先的桌面 AI 工作台：界面是 WorkBuddy 风格，执行引擎是 Pi（`@earendil-works/pi-coding-agent`）。任务在你自己机器上运行，会话、项目与产物都保存在本机；只有模型请求会发往你配置的模型服务商。

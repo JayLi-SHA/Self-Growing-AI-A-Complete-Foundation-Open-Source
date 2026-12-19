@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** App.tsx 的纯函数辅助 —— 拆出后 App 保持在边界门禁的行数上限内。 */
 import { baseName, parseUserText } from "@openbuddy/chat-core/user-text";
 

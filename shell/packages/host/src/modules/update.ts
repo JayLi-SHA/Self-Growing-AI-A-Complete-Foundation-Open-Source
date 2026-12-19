@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from "node:path";
 import type { HostModuleFactory } from "../module.js";
 import { UpdateService, type UpdateChannel } from "@openbuddy/services/update/update";

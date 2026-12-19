@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Haptics (20261117-mobile.md F1).
  *

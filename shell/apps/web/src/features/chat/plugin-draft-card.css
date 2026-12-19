@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* AI2UI 插件草稿卡 (20261130-buddy §7.3 / B2-4)。 */
 .plugin-draft { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; padding: 0.75rem 0.875rem; border: 0.0625rem solid var(--wb-border-default); border-radius: 0.75rem; background: var(--wb-bg-primary); }
 .plugin-draft__head { display: flex; align-items: center; gap: 0.625rem; }

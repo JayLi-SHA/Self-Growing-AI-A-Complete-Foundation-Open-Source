@@ -2,6 +2,7 @@
 name: buddy-image-processing
 description: Process existing images with text and watermark removal, general enhancement, portrait beautification, image restoration, and general matting.
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Image Processing
 

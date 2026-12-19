@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 Page({
     data: {
         title: '开始构建你的小程序',

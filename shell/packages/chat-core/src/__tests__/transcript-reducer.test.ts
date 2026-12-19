@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // The transcript reducer runs without a DOM or a store (20261115-md R7).
 import { describe, expect, it } from "vitest";

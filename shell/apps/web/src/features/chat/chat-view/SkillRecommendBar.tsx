@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useState } from "react";
 import { skillsList } from "@openbuddy/client/api/skills";
 import type { SkillInfo } from "@openbuddy/protocol/skills";

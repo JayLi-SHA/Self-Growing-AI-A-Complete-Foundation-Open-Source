@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # LLM API · Write LLM Call Code
 
 Integrate large-model calls into the app — keyless, so the user needs no API key of their own:

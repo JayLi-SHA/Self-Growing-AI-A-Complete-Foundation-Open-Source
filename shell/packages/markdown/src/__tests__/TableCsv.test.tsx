@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import { Markdown } from "../index";

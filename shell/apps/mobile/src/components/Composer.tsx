@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The input card (20261115-mobile.md §4.3, §5.6).
  *

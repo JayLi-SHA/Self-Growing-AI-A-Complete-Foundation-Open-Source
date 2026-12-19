@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** 发送键偏好 (20261116-pii W6.3): Enter 发送（默认）或 Ctrl/Cmd+Enter 发送。 */
 export type SendKey = "enter" | "mod+enter";
 

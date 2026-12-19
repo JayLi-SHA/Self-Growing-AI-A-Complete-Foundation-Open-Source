@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { chromium } from 'playwright-core'
 const BASE = 'http://127.0.0.1:8078'
 const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true })

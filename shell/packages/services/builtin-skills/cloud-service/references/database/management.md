@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Database · Set Up and Manage Data
 
 Create the schema an app needs (tables, RLS policies, functions), seed initial data, and inspect or

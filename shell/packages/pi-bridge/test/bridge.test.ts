@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, test } from 'bun:test'
 
 import { createBridgeServer, type HostDispatcher } from '../src/server.js'

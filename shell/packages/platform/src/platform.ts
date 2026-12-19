@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 export function isMacOS(): boolean {
   if (typeof navigator === "undefined") return false;

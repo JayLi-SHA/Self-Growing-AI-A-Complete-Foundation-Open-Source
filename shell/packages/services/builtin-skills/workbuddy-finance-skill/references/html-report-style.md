@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # HTML 研报输出规范
 
 分析 / 对比 / 研报型回答产出 HTML 文件时遵循本规范。简短 Q&A、单数字查询、Yes-No 判断仍用 Markdown，不必出 HTML。

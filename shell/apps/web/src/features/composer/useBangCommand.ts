@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo } from "react";
 import { agentBash } from "@openbuddy/client/agent-client";
 import { checkCommandRisk, type CommandRiskResult } from "@openbuddy/chat-core/command-risk";

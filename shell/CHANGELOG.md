@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 更新日志 (Changelog)
 
 > 以下历史版本保留原始记录。Electron 迁移尚未发布，当前 CI 仅生成审核安装包。

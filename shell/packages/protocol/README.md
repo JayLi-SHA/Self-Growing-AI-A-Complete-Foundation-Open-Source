@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/protocol
 
 线协议：IPC 命令/事件表、payload 校验、DTO 类型。纯 TS，不依赖 node/DOM/react。

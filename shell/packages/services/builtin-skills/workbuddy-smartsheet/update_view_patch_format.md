@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # update_view patch 格式规范
 
 > 本文档定义 `wb_smartsheet.update_view` 的 patch 参数的 JSON 结构。参数名与其余入参以该工具的 schema 为准；若 schema 要求 patch 是**字符串**，就把本文档定义的 JSON 序列化后传入（嵌套引号需转义）。

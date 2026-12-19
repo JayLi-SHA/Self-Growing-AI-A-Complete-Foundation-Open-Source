@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState, useRef, useEffect } from "react";
 import { WbMoreNavIcon } from "@openbuddy/ui/icon/icons/index";
 import { useLocale } from "../../../shared/i18n";

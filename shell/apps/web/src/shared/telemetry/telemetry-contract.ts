@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 遥测 provider-agnostic 契约 —— 对齐 WorkBuddy `telemetry:*` /
  * `perf:*` / `feedback:*` RPC 的抽象层。

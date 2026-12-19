@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect } from "vitest";
 import { checkCommandRisk, riskLabel, type RiskLevel } from "../command-risk";
 

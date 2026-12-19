@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Content Component Reference
 
 When to read: when editing an existing document and you hit non-basic components, or are unsure about a component's attributes, children, or expanded format. `create_doc.py` accepts Markdown only and never uses the component syntax in this file.

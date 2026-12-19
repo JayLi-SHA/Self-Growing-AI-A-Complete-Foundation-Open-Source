@@ -16,7 +16,7 @@ The body, reference implementation, teaching content, observatory, verification 
 
 The desktop shell under `shell/` is derived from **OpenBuddy** (`louloulin/OpenBuddy`, Copyright (c) 2026 OpenBuddy contributors, MIT License). Upstream copyright and license text are preserved in `shell/LICENSE`. The shell is not represented as wholly original; our integration modifications are listed in `shell/HIM-SHELL-NOTICE.md` and `THIRD_PARTY_NOTICES.md`.
 
-Machine evidence under `reports/` and binary assets are not edited by hand. They are covered by `STAMP-MANIFEST.sha256`, a stamped SHA-256 manifest for the published repository.
+A stamp line in a file under `shell/` marks this published derivative distribution; it does **not** claim original authorship of upstream OpenBuddy code and does not replace or alter the upstream copyright and MIT license text in `shell/LICENSE`. Machine evidence JSON under `reports/`, license texts, and binary assets are not edited by hand because inline comments would break their data contract or legal text; they are covered by `STAMP-MANIFEST.sha256`, a stamped SHA-256 manifest for the published repository.
 
 ## Non-commercial positioning
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { randomUUID } from "node:crypto";
 import type { ExtensionFactory } from "@earendil-works/pi-coding-agent";
 import { DEFAULT_PROTECTED_PATHS, type Settings } from "@openbuddy/services/settings/settings";

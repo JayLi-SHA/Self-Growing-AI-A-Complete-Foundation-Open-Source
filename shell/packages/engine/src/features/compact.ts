@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { EngineContext } from "../engine-context.js";
 
 /** /compact: summarise older history into a compaction entry to free context. */

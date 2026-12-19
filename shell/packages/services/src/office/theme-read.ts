@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * P3-2 PPTX 模板读取：从模板 `.pptx` 的 `ppt/theme/theme1.xml` 读出配色（clrScheme）
  * 与字体（fontScheme），映射到最接近的内置 `PptxTheme`。

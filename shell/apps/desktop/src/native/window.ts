@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { CommandHandlers } from '@openbuddy/protocol/contract';
 import type { NativeContext } from './context.js';
 

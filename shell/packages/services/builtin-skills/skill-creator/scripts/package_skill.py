@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 Skill Packager - Creates a distributable zip file of a skill folder
 

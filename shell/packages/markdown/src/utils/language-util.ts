@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 const FILE_NAME_TO_LANG: Record<string, string> = {
   dockerfile: "dockerfile",
   makefile: "makefile",

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 export/export_node.py —— 把 doc / database / web 节点导出成文件。
 

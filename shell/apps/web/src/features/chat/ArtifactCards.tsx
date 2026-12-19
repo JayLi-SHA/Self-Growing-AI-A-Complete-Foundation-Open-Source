@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createContext, memo, useContext } from "react";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import { KIND_GLYPH, KIND_LABEL, benchKind, formatSize } from "../workbench";

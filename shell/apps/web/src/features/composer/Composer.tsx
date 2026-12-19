@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowUp, type LucideIcon } from "@/shared/icons/lucide";
 import { ModelRuntimeContext, ModelSelector, type ModelOption } from "../models/ModelSelector";

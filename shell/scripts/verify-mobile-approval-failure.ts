@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Failed approvals (20261117-mobile.md §2.4, §9.36).
  *

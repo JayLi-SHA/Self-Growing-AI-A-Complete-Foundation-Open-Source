@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 专家 (experts) wire types — 20261116-pii W2.1–W2.3.
  *

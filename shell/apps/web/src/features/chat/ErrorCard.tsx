@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { describeError } from "@openbuddy/chat-core/error-format";
 import { copyText } from "@openbuddy/platform/clipboard";

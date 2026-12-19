@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Page Edit Flow
 
 Edit flow for an already-hosted Page (imported into or published on the WorkBuddy Page platform): pull the artifact through the Page Agent transaction protocol, modify the downloaded files, upload only the changed files, and commit a new version.

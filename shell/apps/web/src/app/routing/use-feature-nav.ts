@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo } from "react";
 import { useCapabilitiesStore, useCapabilitySnapshot } from "../state/capabilities-store";
 import { FEATURES } from "./features";

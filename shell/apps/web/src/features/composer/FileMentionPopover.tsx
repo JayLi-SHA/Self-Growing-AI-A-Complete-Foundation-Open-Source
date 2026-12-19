@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { artifactsList, filesSearch, type ArtifactInfo } from "@openbuddy/client/agent-client";
 import { insertFileMention, mentionToken } from "@openbuddy/chat-core/content-blocks";

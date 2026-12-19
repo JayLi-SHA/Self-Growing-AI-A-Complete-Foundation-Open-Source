@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Page workbench: HTML + private JS backend
 
 Use this flow when a library Page needs server-side business logic, cross-table processing, or an existing Page already calls `__SMART_PAGE__.workbench`. Simple page CRUD can keep using the existing frontend Database SDK; do not add a backend just to wrap every existing call. Execute `../mutation.md` alongside this flow.

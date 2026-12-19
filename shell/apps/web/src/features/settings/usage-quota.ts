@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 本地用量统计与配额 —— weixinpay 计费的本地可移植替代。
  *

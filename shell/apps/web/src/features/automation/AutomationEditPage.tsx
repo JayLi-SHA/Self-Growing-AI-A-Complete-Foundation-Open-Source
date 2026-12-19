@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AutomationEditPage — 添加 / 编辑自动化任务（全页表单，截图 2 复刻）。
  *

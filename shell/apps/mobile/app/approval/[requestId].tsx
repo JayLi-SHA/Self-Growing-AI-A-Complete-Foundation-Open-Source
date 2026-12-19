@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Approval detail (20261115-mobile.md §4.2 P0 / 20261117-mobile.md 阶段 B).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Shared path/text helpers for WorkBuddy package parsing (kept small; no runtime state). */
 
 export const text = (value: unknown, max: number): string | undefined => {

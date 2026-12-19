@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // `memory` module (20261116-pii W5.1–W5.3): memory_list / get / save / delete / rewrite.
 // `memory_flush` stays deferred (pii §3.3: not planned — memory is written straight to files).
 import type { MemoryEntry } from "@openbuddy/protocol/dto";

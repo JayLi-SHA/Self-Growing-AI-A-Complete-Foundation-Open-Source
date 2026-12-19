@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Last path segment of a working directory, used as a 空间 node label. */
 export function basename(p: string): string {
   if (!p) return "默认空间";

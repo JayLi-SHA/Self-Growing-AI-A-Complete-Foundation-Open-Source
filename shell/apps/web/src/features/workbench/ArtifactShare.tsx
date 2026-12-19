@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 分享前态 (B3d / G3-4): local-only export plus a read-only visibility row. Cloud links arrive with
  * the C2 collaboration service, so the entry is present but disabled instead of silently missing or

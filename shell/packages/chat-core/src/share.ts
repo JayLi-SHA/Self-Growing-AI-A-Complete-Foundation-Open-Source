@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 分享 / 导出链接模式 —— 对齐 WorkBuddy `share:*`(share a conversation/artifact
  * via link or downloadable file)。可移植部分:生成可分享的载荷(markdown / 自包含

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * A tiny sliding-window rate limiter with bounded memory.
  *

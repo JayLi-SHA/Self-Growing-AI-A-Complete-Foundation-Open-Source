@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { execFile } from "node:child_process";
 import { access, realpath } from "node:fs/promises";
 import { join } from "node:path";

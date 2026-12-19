@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * schedule-utils — 自动化调度模型的构建 / 描述 / 校验。
  *

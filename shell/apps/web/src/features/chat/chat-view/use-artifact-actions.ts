@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo } from "react";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import { readTextFile, saveTextAs } from "@openbuddy/client/agent-client";

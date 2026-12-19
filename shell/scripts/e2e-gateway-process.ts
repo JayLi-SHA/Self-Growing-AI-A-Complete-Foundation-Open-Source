@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The gateway half of the desktop-bridge end-to-end check.
  *

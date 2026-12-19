@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The waiting row's wording (20261115-mobile.md §4.3).
  *

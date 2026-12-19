@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Storage · Manage Runtime Files
 
 Use this reference for the **WorkBuddy Storage management page** of the current Application:

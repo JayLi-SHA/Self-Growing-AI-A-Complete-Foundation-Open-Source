@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { LinkifyIt } from "linkify-it";
 import type { Root, Parents, PhrasingContent } from "mdast";
 

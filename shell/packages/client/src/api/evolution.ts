@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // `evolution` module (20261130-buddy B3-1 / B3-2): signals and the user profile.
 import type { EvolutionSignal, EvolutionSignalInput, MemoryProfile } from "@openbuddy/protocol/evolution";
 import type { MemoryImportApplyInput, MemoryImportPromptResult, MemoryImportResult, MemoryImportSource } from "@openbuddy/protocol/memory-import";

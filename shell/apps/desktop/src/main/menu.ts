@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { app, Menu, type MenuItemConstructorOptions } from 'electron';
 
 /** Application menu: standard edit roles everywhere; reload/devtools only in development. */

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 运行中 (pii W4.5): tasks_list maps live slots to automation / subagent / bash / task rows.
 import { describe, expect, it } from "vitest";

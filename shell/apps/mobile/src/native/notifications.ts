@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Push registration and deep links (20261115-mobile.md §5.8).
  *

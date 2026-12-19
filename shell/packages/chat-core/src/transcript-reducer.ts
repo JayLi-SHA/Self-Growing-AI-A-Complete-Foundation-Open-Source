@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Pure transcript updates: engine history and streamed engine events → SessionTranscript.
  * Moved verbatim from apps/web/src/features/chat/state/session-store.ts (20261115-md R7);

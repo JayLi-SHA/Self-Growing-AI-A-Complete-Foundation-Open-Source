@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { connectorsIcon } from "@openbuddy/client/agent-client";
 import { LetterAvatar } from "@openbuddy/ui/LetterAvatar";

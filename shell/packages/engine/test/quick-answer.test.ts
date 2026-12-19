@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // G1-31 快速问答: the answer runs in a throwaway session; the task keeps its context.
 import { afterEach, describe, expect, it } from "vitest";

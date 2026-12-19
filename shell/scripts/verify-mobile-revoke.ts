@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Device revocation (20261117-mobile.md §2.1, §9.33).
  *

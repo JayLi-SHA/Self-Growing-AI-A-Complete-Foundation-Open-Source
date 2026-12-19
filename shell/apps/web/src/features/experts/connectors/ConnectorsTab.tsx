@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { open as openDialog } from "@openbuddy/client/ipc";
 import {

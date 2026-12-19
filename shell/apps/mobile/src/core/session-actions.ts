@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Managing sessions from the phone (20261115-mobile.md §4.2 P0 "会话管理").
  *

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """学生稿结构整理（markdown 工作面）：导出 / 分类 diff / 按 diff 调 MCP。
 

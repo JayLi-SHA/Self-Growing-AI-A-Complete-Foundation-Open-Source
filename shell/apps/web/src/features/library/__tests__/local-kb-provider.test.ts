@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect, beforeEach } from "vitest";
 import { Buffer } from "node:buffer";
 import { deflateRawSync } from "node:zlib";

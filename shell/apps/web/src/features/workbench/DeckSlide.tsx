@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { CSSProperties, ReactNode } from "react";
 import {
   BADGE_H, BADGE_W, badgeFill, BODY_W, CARD_PAD, CARD_TITLE_PT, COLOR, COVER_METRIC_TOP, COVER_METRIC_W, COVER_METRIC_X, DIVIDER_H, FOOTER_H, FOOTER_Y, GAP, KICKER_H, KICKER_Y, lineHeight, MARGIN, PAGE_NO_W,

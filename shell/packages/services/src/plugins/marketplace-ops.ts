@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import type { MarketplaceScanResult } from "@openbuddy/protocol/dto";

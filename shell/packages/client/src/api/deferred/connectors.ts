@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Deferred (20261115-md Appendix B, 连接器): CLI-type connector authorization only.
 // The marketplace catalog (`connectors_default_root/list_roots/load/read_mcp_config/icon`) is now
 // implemented by `api/mcp.ts` (pii W2.4 P2).

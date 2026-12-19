@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # mutation flow
 
 Every remote mutation first resolves a clear write target. The user's original explicit request authorizes the mutation when the target and scope are already clear — do not pause for a second authorization based on space type.

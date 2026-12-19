@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { render, screen, fireEvent, act } from "@testing-library/react";
 import { VoiceInputButton } from "../VoiceInputButton";

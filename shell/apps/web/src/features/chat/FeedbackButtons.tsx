@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { FeedbackDialog } from "./FeedbackDialog";
 import { useFeedbackStore, type FeedbackRating } from "@/features/chat/state/feedback-store";

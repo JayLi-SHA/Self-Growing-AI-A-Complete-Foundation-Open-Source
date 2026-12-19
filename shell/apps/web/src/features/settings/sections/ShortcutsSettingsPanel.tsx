@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { keyLabel } from "@/shared/lib/shortcuts";
 import { ShortcutList } from "../../../app/palette/ShortcutsPanel";
 import { useLocale } from "@/shared/i18n";

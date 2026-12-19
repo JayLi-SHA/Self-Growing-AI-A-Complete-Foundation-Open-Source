@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { loadSkills, parseFrontmatter, type Skill } from "@earendil-works/pi-coding-agent";
 import { readFileSync } from "node:fs";
 import { mkdir, readFile, readdir, realpath, rm, stat, writeFile } from "node:fs/promises";

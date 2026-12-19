@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useState } from "react";
 import { PluginsIcon } from "@openbuddy/ui/icon/icons/index";
 import { pluginsAction, pluginsInspect, type PluginScanFinding } from "@openbuddy/client/agent-client";

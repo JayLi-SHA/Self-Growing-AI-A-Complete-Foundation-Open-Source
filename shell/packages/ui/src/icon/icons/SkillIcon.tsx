@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Sparkles } from "lucide-react";
 import { createIcon } from "../Icon";
 

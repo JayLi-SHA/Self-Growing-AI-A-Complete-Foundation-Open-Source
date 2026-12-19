@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * OpenBuddy 示例 Pi 扩展 (B1a JS 扩展试点).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Skill patch 内容与紧凑 diff（从 creator.ts 拆出，控制单文件行数，20261130-buddy B0-5）。
  * 纯函数、无副作用，供 PluginCreator 的 patch / propose 复用。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Desktop wiring (20261115-mobile.md §2): connects the Pi engine's host
  * handlers and event stream to the gateway through lumos' `agentCore` client.

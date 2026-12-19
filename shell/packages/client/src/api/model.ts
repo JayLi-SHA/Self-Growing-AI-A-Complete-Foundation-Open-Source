@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `model` module: agent_set_model, agent_get_model_state, agent_set_thinking_level, agents_defaults_get, agents_defaults_save,
 // settings_agent_get / settings_agent_set, agent_cycle_model (20261116-pii W0.4 / W1.6).
 import type { AgentDefaults, ModelState } from "@openbuddy/protocol/dto";

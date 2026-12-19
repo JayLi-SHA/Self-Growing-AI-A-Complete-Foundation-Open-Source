@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/remap_database_ids.py —— HTML 内 databaseId 全局重映射（纯本地，无网络 / 无 token）
 

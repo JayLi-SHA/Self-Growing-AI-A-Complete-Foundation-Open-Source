@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Doc script API
 
 When to read: unsure about CLI params, the actions schema, dry-run, or the stdout protocol. Action decisions are in `action_decision.md`; field and Mark contracts in `content_contract.md`; component syntax in `doc_references.md`.

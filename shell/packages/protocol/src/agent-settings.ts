@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Agent behaviour settings (20261116-pii W0.4 / W1.5 / W1.6).
  *

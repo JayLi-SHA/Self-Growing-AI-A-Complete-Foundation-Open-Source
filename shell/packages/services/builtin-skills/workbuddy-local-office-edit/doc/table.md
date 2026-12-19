@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # DOC 表格操作选型指南
 
 > 工具参数以 `tools/list` schema 为准，本文件只讲选型策略和字段语义，不重复抄录 schema。

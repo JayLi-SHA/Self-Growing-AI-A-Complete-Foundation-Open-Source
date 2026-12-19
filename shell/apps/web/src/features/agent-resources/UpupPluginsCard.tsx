@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { upupPluginsGet, upupPluginsSet, type UpupPluginsState } from "@openbuddy/client/api/files";
 

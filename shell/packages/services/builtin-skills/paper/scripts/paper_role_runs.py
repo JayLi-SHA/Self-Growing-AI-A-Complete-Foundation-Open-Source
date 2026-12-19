@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """论文 roles json 的段落 / 表格 / run 分层（库，无独立 CLI）。
 

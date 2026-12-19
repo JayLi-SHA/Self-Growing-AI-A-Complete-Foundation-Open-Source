@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, join, resolve, sep } from "node:path";
 import { MAX_DRAFT_FILE_BYTES, MAX_DRAFT_TOTAL_BYTES, PluginCreator, type DraftValidation } from "./creator.js";

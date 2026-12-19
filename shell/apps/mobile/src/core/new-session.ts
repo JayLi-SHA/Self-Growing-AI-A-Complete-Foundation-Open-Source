@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Starting a session from the phone (20261115-mobile.md §4.2 P0).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { ShieldCheck } from "@/shared/icons/lucide";
 import type { ExtensionPackagePreview } from "@openbuddy/protocol/extensions";
 import { describeAppInstallError } from "@openbuddy/protocol/apps";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import type { TerminalRow } from "@openbuddy/chat-core/terminal-rows";
 

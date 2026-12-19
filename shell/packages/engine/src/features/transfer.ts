@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, statSync } from "node:fs";
 import { isAbsolute } from "node:path";
 import { SessionManager } from "@earendil-works/pi-coding-agent";

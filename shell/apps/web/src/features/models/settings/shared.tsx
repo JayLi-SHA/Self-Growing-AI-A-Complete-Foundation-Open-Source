@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef } from "react";
 import { Check, X } from "@/shared/icons/lucide";
 import { friendlyError, rawErrorText } from "@openbuddy/chat-core/error-format";

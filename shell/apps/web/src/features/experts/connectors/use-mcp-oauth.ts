@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * MCP 授权尝试 (B3a): owns the per-connector sign-in queue, the attempt id and close=cancel.
  * Several MCP servers from one connector authorize in order; each step waits for the host's

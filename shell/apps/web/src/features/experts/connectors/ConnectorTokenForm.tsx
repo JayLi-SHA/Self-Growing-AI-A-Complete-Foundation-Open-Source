@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Token-authorization form — shown when connecting a `auth_mode: "token"`
  * connector (天眼查 / Bugly / 携程问道 etc.). Renders the connector's

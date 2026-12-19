@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/platform
 
 平台能力：平台探测、剪贴板等（后续扩展为 PlatformAdapter）。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { formatSummary, groupParts, type ActivityGroup } from "../activity-group";
 import type { MessagePart, ToolCallView } from "../transcript";

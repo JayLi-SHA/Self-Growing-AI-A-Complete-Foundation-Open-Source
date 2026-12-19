@@ -6,6 +6,7 @@ user-invocable: false
 author: Tencent Docs
 version: "0.0.1"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 论文生成、修改与排版
 

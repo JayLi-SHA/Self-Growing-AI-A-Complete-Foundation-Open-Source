@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Markdown sharing (20261117-mobile.md E1/E2).
  *

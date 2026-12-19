@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { _electron as electron } from 'playwright-core';
 import { mkdtemp, mkdir, writeFile, readFile, readdir, realpath } from 'node:fs/promises';
 import { tmpdir } from 'node:os';

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from "node:path";
 import { SessionManager, type ExtensionFactory, type ToolDefinition } from "@earendil-works/pi-coding-agent";
 import { PLUGIN_TEMPLATES, PluginCreator, materializeCreatorSkills, type DraftValidation, type PluginTemplate } from "@openbuddy/services/plugins/creator";

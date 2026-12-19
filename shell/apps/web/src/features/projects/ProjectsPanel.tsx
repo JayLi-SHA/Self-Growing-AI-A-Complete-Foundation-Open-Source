@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 项目面板 — 对齐 WorkBuddy 项目列表页 + 新建项目弹窗。
  *

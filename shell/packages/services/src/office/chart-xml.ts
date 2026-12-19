@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * D-8: native radar and scatter chart parts. officegen 0.6.5 only ships bar / line / pie / area / doughnut
  * templates, so for these two types we hand officegen a chart object whose `toXML()` returns the chart part

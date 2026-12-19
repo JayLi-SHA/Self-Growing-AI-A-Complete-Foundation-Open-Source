@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { PLAN_TOOL, type PlanItem, type PlanItemStatus, type TodoAction, type TodoDetails } from "@openbuddy/protocol/plan";
 import type { BranchReader } from "./session-state.js";
 

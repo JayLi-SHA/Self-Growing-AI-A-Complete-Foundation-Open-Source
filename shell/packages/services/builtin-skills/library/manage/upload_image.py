@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 manage/upload_image.py —— 把本地图片上传到资料库图床，返回可直接内嵌 <img> 的公网直链。
 

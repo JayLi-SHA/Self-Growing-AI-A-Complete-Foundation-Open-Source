@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
 
 /** A callback whose identity never changes but always runs the latest closure (keeps memoized rows still). */

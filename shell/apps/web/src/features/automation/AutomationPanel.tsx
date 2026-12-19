@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 自动化面板 — 1:1 复刻 WorkBuddy automation-panel/index.tsx。
  *

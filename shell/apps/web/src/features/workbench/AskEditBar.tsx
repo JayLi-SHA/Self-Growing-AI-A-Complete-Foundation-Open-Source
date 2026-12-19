@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { describeAskEditTarget, type AskEditRequest, type AskEditTarget } from "./ask-edit";
 import "./ask-edit.css";

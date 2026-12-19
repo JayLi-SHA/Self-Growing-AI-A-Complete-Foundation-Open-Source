@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { randomUUID } from "node:crypto";
 import type { BashRunOptions, BashRunResult } from "@openbuddy/protocol/bash";
 import { USER_BASH_REQUEST_PREFIX } from "@openbuddy/protocol/bash";

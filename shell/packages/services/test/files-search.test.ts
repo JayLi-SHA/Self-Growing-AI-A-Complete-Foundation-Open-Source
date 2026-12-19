@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 20261116-pii W1.3: workspace file search for `@` mentions.
 import { afterEach, beforeEach, describe, expect, it } from "vitest";

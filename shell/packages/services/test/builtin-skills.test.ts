@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useState } from "react";
 import { open as openDialog, getPathForFile } from "@openbuddy/client/ipc";
 import { collectDroppedPaths } from "@/shared/lib/files/drop-utils";

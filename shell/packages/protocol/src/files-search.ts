@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * `@` file mention (20261116-pii W1.3): `files_search(cwd, query)` lists workspace files with the
  * same ignore rules as Pi's `find` tool (.gitignore, never node_modules / .git), fuzzy ranked.

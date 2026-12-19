@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Live session status for the gateway's push watcher
  * (20261115-mobile.md §5.8, loop closure).

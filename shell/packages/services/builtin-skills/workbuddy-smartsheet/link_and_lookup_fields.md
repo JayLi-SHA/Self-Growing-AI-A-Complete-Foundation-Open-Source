@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 关联列与查找引用列
 
 本文档定义用 `wb_smartsheet.add_fields` 创建**关联列**（type: `link`）和**查找引用列**（type: `lookup`）时的 `property` 构建规范。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 专家链接导入 (B3b): preview an https URL or a local package path, then import it once.
  * Re-opening the same source + content shows 已导入 and goes straight to the existing expert.

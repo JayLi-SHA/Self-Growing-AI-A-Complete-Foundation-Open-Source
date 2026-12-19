@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useCallback, useEffect, useState, type ReactNode } from "react";
 import { useMarkdownHost } from "./host";
 import { Check, Copy, WrapText } from "lucide-react";

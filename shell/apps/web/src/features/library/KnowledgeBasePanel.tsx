@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 知识库面板 —— 对齐 WorkBuddy `knowledge-base-panel`(可插拔知识源)。
  *

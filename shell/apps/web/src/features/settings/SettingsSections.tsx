@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Settings 面板的各个真实分区。
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The grouped settings list every detail screen uses (20261117-mobile.md §9.26).
  *

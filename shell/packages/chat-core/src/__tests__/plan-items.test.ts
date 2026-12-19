@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import type { PlanItem, TodoDetails } from "@openbuddy/protocol/plan";
 import { planProgress } from "@openbuddy/protocol/plan";

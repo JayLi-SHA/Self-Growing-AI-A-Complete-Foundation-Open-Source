@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { Check, Image as ImageIcon, Palette, X } from "@/shared/icons/lucide";
 import {

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { friendlyError } from "@openbuddy/chat-core/error-format";
 /**
  * 对话页 TopBar 右侧操作菜单 — 对齐 WorkBuddy 的更多操作：

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { appConfirm } from "../../../shared/ui/AppDialog";
 import { ChevronLeftIcon } from "@openbuddy/ui/icon/icons/index";

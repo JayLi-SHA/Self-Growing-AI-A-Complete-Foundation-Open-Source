@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 20261202-plugin-dev — 对标 lumos 的插件能力，补齐 OpenBuddy「插件开发者面板」
 
 > **日期**：2026-12-02

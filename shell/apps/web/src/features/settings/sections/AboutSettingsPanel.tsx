@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Download, ExternalLink, FolderOpen, Github, RefreshCw } from "@/shared/icons/lucide";
 import { useState } from "react";
 import { APP_VERSION } from "@/app/app-version";

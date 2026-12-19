@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useState } from "react";
 import { evolutionSignalsList, memoryRememberUndo } from "@openbuddy/client/agent-client";
 import type { ChatMessage } from "@openbuddy/chat-core/transcript";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * UpUp 作为 Pi 插件的实测 (20261126-upup UP-0)。

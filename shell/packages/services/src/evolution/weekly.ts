@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { readFile, readdir, stat } from "node:fs/promises";
 import { join } from "node:path";
 import type { EvolutionSignal } from "@openbuddy/protocol/evolution";

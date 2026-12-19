@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import type {
   ExtensionPackage,

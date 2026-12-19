@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `host` module: host_capabilities (20261115-md R1/R4, pii W0.1).
 import type { HostCapabilities } from "@openbuddy/protocol/host";
 import { invoke } from "../ipc";

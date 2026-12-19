@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { spawn } from 'node:child_process';
 const pnpm = process.platform === 'win32' ? 'pnpm.cmd' : 'pnpm';
 const children = new Set();

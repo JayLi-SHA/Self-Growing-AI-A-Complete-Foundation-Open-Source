@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Composer } from "../composer/Composer";
 import { StartupSuggestions, STARTUP_SUGGESTION_LIMIT } from "./StartupSuggestions";

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 只打两种产物：macOS `.dmg` 安装包 + UpUp 应用插件 `.obapp`。
  *

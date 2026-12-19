@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # link — webpage link clip
 
 `kind=link` nodes store a webpage URL; the backend fetches the page body asynchronously and converts it to Markdown.

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { collectTerminalRows, MAX_TERMINAL_ROWS, tailOutput } from "../terminal-rows";
 import type { ChatMessage } from "../transcript";

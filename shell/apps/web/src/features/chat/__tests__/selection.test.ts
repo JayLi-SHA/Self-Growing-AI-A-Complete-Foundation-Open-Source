@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it, afterEach } from "vitest";
 import { quoteLines } from "../chat-view/annotation";
 import { appendDraft, answerSelection, quotedAnswerBlock } from "../chat-view/selection";

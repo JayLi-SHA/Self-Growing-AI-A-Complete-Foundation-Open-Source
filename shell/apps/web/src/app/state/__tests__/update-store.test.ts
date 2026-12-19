@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { isUpdateNoticeVisible, useUpdateStore, AUTO_CHECK_INTERVAL_MS } from "../update-store";
 

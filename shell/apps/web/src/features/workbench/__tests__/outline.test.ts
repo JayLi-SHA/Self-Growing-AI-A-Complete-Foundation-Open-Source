@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { buildOutline, buildTurns } from "../outline";
 import type { ChatMessage } from "@openbuddy/chat-core/transcript";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 会话导出为 Markdown — 从 session-store 的 messages 构建一份可读的
  * Markdown 文档（用户问题 / 助手回答 / 思考过程 / 工具调用摘要）。

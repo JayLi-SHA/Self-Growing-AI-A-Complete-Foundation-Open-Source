@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { isAbsolute } from "node:path";
 import type { EngineContext } from "../engine-context.js";
 

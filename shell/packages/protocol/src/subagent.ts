@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 子代理 (pii W3.4) wire types. Kept out of `dto.ts` so that file stays under its size ceiling.
  */

@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 """Smart Money Concepts (ICT) 信号引擎。
 
 基于 smartmoneyconcepts 库实现机构交易学派的核心分析：

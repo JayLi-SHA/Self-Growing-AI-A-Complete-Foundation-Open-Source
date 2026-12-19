@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AutomationPermissionConfirmDialog — 完全访问权限的风险确认弹窗。
  *

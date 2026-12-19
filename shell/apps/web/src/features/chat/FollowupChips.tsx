@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { FollowUpSuggestion } from "@openbuddy/chat-core/follow-up-suggestions";
 import "./followup-chips.css";
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { formatDuration } from "@openbuddy/chat-core/tool-summary";
 import { detectToolRenderer } from "@openbuddy/chat-core/tool-renderers";
 import "./streaming-status.css";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Main-process build (20261115-md M0): esbuild bundles apps/desktop/src/main/index.ts and every internal
 // workspace module into dist-electron/main.js. npm dependencies stay external, so the
 // packaged app still loads Pi, its WASM and dynamic resources from node_modules.

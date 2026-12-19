@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, test } from 'bun:test'
 
 import { createPushDispatcher } from '../src/push/dispatcher.js'

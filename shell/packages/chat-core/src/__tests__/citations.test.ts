@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { citationIndexFromHref, collectCitations, linkCitations } from "../citations";
 import type { ToolCallView } from "../transcript";

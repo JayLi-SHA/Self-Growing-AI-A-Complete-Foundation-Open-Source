@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect, vi, afterEach } from "vitest";
 
 // platform.ts 在模块顶层计算 IS_MACOS，因此需要动态 import + mock navigator。

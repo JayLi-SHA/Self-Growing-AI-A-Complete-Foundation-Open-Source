@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Connection banner: one quiet line, only when there is something to say. */
 
 import { Pressable, Text, View, useColorScheme } from 'react-native'

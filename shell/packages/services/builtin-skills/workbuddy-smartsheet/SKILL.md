@@ -7,6 +7,7 @@ license: Internal
 allowed-tools:
 disable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WorkBuddy 智能表
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 数据管理 (A2): full export / restore + automatic snapshots.
 import { invoke } from "../ipc";
 

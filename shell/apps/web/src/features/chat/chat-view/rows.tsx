@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useState } from "react";
 import type { ChatMessage } from "@/features/chat/state/session-store";
 import { Markdown } from "@openbuddy/markdown";

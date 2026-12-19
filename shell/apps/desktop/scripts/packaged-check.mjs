@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { _electron as electron } from 'playwright-core';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync, statSync, writeFileSync } from 'node:fs';

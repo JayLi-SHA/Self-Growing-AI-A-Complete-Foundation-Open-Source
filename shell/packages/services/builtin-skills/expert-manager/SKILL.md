@@ -6,6 +6,7 @@ description: |
 description_en: |
   Manage the full lifecycle of WorkBuddy Expert packages: create or convert an Expert from an open-source repository or local project, edit existing Experts, run compliance checks, apply batch updates, and review quality. Use for requests to create, import, modify, inspect, or maintain an Expert or Expert Team package.
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WorkBuddy 专家包管理器
 

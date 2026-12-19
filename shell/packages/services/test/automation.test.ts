@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W4.1: frequency math, persistence and the tick loop.
 import { afterEach, describe, expect, it, vi } from "vitest";

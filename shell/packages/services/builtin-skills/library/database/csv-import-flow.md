@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # database · CSV import flow
 
 Field-type semantics and config structures live in `params-reference.md` §PropertyConfig; write-value structure in §PropertyValue. This file describes path decision and execution only.

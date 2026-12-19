@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Comment revision flows
 
 When to read: `tasks/revision.md` has confirmed a comment-driven revision and you need to handle comment types, anchors, or multi-comment merging. The minimal text-selection flow lives in the task entry and is not repeated here.

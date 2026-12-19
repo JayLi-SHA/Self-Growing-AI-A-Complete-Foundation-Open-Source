@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `artifacts` module: artifacts_list, checkpoint_list / read / restore, turn_revert, artifact_save.
 import { invoke } from "../ipc";
 

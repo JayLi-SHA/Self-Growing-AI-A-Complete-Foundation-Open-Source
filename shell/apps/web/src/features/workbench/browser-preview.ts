@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 浏览器预览 —— 对齐 WorkBuddy `context-viewer-components/browser-preview`
  * (嵌入式网页预览框)。

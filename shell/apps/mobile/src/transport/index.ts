@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The phone's connection to one desktop (20261115-mobile.md §4.2, §5.3).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { MAKE_PLUGIN_ID, recommendAll } from "../src/apps/recommend-all.js";
 

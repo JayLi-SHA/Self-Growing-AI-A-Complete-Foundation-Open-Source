@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from "node:path";
 import { JsonStore, text, type Settings } from "../settings/settings.js";
 import type { Automation, AutomationRunRecord, AutomationSchedule, AutomationSnapshot, AutomationStatus } from "@openbuddy/protocol/dto";

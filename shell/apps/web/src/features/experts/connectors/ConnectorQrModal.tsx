@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * CLI-connector authorization modal — mirrors workbuddy's
  * `ConnectorQrModalHost`. While `connectors_cli_auth` runs, the backend

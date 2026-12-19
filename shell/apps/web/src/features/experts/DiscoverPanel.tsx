@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 发现面板（一键启动器）- 对标 WorkBuddy discover-panel 的 launch wizard
  *

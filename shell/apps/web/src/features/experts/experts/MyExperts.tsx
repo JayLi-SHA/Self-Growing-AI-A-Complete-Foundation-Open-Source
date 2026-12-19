@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExpertCategoryInfo, ExpertEntry } from "@openbuddy/protocol/experts";
 import { ChevronLeftIcon, DeleteIcon, EditToolIcon } from "@openbuddy/ui/icon/icons/index";
 import { ExpertAvatar } from "./ExpertAvatar";

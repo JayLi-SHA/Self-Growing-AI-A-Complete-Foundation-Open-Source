@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 运行日志读取 (O1): read-only access for the in-app log viewer.
  *

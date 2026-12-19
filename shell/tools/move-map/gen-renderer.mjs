@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Generates the renderer move maps M7–M10 (20261115-md §6.2) from explicit rules.
 // Every file under src/ gets a destination; nothing is deleted. Tests follow the module they
 // test (`<subject dir>/__tests__/`), inferred from the test's name or its first internal import.

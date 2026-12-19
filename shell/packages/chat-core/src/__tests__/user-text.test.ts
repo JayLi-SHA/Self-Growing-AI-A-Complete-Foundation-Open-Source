@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { EXPERT_PERSONA_BEGIN, EXPERT_PERSONA_END, baseName, parseUserText, withModeInstruction } from "../user-text";
 

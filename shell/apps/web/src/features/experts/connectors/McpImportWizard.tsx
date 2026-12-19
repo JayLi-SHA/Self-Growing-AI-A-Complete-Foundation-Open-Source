@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { mcpImportApply, mcpImportScan } from "@openbuddy/client/agent-client";
 import type { McpImportCandidate, McpImportResult, McpImportScan } from "@openbuddy/protocol/dto";

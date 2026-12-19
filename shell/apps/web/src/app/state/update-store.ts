@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import { updateCheck, type UpdateChannel, type UpdateResult } from "@openbuddy/client/api/update";
 

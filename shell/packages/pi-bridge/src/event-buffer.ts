@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Event ring buffer with a monotonic sequence (20261115-mobile.md §3.2).
  *

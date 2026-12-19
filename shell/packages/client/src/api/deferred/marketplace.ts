@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 市场 / 插件 (20261130-buddy B1-4): plugins_list / action, marketplace_list / action — served by the host `plugins` module; no session needed.
 import { invoke } from "../../ipc";
 import type {

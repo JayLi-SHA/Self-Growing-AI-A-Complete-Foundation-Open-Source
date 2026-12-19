@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """改字工作面写回 live 文档：按校验产出的计划，在精确区间内做最小改动。
 
 属于 ``paper_fill_md`` 这一组模块，也被整体改写工作面（``paper_restructure_md``）写复杂表格格内文字时复用：

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExpertCategoryInfo, ExpertDraft, ExpertSceneInfo } from "@openbuddy/protocol/experts";
 import { WORK_SEEDS } from "./seeds-work.js";
 import { KNOWLEDGE_SEEDS } from "./seeds-knowledge.js";

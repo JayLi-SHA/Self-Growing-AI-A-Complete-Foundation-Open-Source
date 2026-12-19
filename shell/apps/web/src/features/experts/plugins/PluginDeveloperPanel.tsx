@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 插件开发者面板（20261202-plugin-dev，对标 lumos 的 PluginDeveloperPanel + NewPluginDialog）。
  *

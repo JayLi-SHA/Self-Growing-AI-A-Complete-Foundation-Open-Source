@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // UI token gate (B3e): the design layer must use the shared radius / control / numeric scale,
 // and no stylesheet may add bare `px` values beyond the recorded baseline.
 //   node tools/check-ui-tokens.mjs           # check (CI / verify)

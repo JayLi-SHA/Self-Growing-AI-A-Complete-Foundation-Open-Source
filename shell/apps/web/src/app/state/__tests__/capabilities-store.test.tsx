@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, render, screen, waitFor } from "@testing-library/react";
 import type { OpenBuddyBridge } from "@openbuddy/client/ipc";

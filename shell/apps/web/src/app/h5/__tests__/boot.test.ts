@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { invoke, listen, setBridgeFallback } from "@openbuddy/client/ipc";

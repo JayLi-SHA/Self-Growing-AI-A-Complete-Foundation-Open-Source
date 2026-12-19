@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, rm, stat, writeFile } from "node:fs/promises";
 import { join } from "node:path";

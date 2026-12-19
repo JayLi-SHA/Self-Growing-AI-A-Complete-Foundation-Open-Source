@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useState } from "react";
 import { save } from "@openbuddy/client/ipc";
 import { artifactSave } from "@openbuddy/client/agent-client";

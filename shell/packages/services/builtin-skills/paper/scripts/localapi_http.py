@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """editor_sdk HTTP 单一入口：/localapi/* 直连 POST + /mcp JSON-RPC（库，无独立 CLI）。
 
 行为：所有脚本的 editor_sdk 请求都应经由此模块（localapi_post / mcp_call），

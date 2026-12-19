@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { BrowserWindow } from 'electron';
 import type { FileAccess } from '@openbuddy/host/security/file-access';
 import type { MobileGateway } from '../main/mobile-gateway.js';

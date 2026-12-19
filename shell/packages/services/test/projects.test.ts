@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W5.4: projects persist in projects.json; import is idempotent; instructions follow the cwd.
 import { afterEach, describe, expect, it } from "vitest";

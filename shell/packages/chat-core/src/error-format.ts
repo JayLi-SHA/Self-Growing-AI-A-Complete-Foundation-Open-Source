@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { parseProtocolError, stripErrorWrappers, type ProtocolErrorCode } from "@openbuddy/protocol/errors";
 
 interface PromptUsage {

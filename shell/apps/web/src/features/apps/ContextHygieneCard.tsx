@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { Clock } from "@/shared/icons/lucide";
 import type { IdleApp } from "@openbuddy/client/api/files";

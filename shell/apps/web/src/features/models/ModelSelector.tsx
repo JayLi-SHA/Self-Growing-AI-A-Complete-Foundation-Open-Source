@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { friendlyError } from "@openbuddy/chat-core/error-format";
 import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { ChevronDown, Check, Lightbulb, LightbulbOff, Search, Star } from "@/shared/icons/lucide";

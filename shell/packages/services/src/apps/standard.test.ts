@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { DEFAULT_APP_SOURCE, isStandardApp, validateAppEntry } from "./standard";
 import { builtinApp } from "./builtin";

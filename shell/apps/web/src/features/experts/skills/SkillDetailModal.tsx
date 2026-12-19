@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Skill detail view — shown when clicking a skill card, mirrors WorkBuddy's
  * SkillDetailView: a header (icon + name + description + install/try buttons),

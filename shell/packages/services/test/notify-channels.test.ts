@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 通知渠道 (pii W4.6): configuration in the settings, sending from the host.
 import { afterEach, describe, expect, it, vi } from "vitest";

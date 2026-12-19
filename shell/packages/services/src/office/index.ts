@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /// <reference path="./officegen.d.ts" />
 import fs from "node:fs";
 import { mkdtemp, rm } from "node:fs/promises";

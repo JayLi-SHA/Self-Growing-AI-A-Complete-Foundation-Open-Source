@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Barrel: the per-command wrappers live in api/<module>.ts, grouped by the §5.3 host modules (20261115-md R5).
 // Kept so every `@openbuddy/client/agent-client` importer and vi.mock path keeps working unchanged.
 export type { ModelState } from "@openbuddy/protocol/dto";

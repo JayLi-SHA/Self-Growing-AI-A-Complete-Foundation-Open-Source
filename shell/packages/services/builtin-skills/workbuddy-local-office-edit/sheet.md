@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # sheet（本地 Excel 类）编辑接口
 
 上级：[SKILL.md](./SKILL.md)。工具名带 `sheet_` 前缀。

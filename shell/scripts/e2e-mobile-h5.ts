@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * H5 end-to-end verification (20261115-mobile.md Phase 3.5).
  *

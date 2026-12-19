@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useRef, useState } from "react";
 import { MoreHorizontal, ExternalLink, Pencil, Save } from "@/shared/icons/lucide";
 import { invoke, save as saveDialog } from "@openbuddy/client/ipc";

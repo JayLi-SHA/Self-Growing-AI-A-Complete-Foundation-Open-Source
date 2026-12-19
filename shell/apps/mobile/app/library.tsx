@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 资料库 (20261117-mobile.md D1).
  *

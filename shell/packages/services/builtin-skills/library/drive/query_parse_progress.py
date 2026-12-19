@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 drive/query_parse_progress.py —— 按节点 ID 查询内容解析进度与语音原文
 

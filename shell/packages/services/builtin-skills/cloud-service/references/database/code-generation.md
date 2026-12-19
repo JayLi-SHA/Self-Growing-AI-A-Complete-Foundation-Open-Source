@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Database · Write App Code
 
 Integrate the cloud service database into a **published** app and produce runnable business code

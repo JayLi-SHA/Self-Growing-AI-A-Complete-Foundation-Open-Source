@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 attachment/attachment.py —— 节点附件的上传与下载（单脚本双子命令：upload / download）。
 

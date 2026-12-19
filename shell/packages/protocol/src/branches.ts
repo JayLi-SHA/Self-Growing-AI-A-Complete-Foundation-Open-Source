@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Branch switcher ‹1/2› (20261116-pii W1.1, Pi S1): `agent_tree` / `agent_navigate`.
  * Regenerating or editing a prompt leaves the old answer on its own branch of the session tree;

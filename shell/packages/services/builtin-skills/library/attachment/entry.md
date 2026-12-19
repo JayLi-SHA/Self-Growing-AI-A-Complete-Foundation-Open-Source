@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # attachment — Node attachments
 
 An attachment hangs off an existing node (doc / page / database) and follows that node — it never gets its own slot in the directory tree. A file that should stand on its own, open directly, or be shared independently belongs in `../drive/entry.md`.

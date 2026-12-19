@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Native diagram layout shared by the PPTX exporter (index.ts) and the workbench deck preview (D-3):
  * mermaid parsing (flowchart chains / branched graphs, sankey-beta, timeline) and the box / line plans the

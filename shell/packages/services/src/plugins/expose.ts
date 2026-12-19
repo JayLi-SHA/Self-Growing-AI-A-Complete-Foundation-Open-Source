@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import type { PluginRecord } from "./registry.js";

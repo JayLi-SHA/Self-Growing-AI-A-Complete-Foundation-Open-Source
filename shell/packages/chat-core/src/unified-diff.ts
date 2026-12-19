@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Unified diff 算法 — 基于 Myers diff 的行级 diff。
  *

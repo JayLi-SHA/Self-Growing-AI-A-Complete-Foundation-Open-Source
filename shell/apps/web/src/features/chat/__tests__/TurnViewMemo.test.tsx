@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it, vi } from "vitest";
 import { render } from "@testing-library/react";
 import type { ChatMessage } from "@/features/chat/state/session-store";

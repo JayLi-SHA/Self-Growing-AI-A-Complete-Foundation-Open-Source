@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Export failure paths: the host refuses or truncates. The phone must explain,
 // never share a half file, never show raw protocol English.
 import playwright from 'playwright-core'

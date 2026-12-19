@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Mini-Program Cloud Request Diagnostics
 
 Use the existing SDK's `wx` injection option to make failed cloud requests visible in the phone's

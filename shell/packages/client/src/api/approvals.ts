@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `approvals` module: agent_resolve_permission, agent_resolve_ui, agent_resolve_question, permission_list, permission_save,
 // permission_mode_get, permission_mode_set, folder_trust_respond.
 import type { PermissionRule } from "@openbuddy/protocol/dto";

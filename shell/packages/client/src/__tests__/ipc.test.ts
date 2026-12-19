@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { flattenModels, subscribeAgentEvents } from "../agent-client";
 import { createDesktopDirectoryReader } from "../../../../apps/web/src/features/library/desktop-kb-reader";

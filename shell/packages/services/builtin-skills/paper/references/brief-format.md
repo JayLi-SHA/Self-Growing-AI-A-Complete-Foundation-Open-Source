@@ -1,6 +1,7 @@
 ---
 description: "规范侧阅读面契约：定义 template_brief.txt 的阅读规则。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 规范阅读材料格式
 

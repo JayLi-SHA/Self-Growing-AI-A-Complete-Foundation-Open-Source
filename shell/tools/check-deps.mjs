@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // A5: offline dependency-policy gate over pnpm-lock.yaml.
 //
 // Usage: node tools/check-deps.mjs

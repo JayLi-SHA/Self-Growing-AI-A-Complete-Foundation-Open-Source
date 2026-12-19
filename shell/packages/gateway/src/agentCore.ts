@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The desktop-side agent, with no runtime-specific assumptions.
  *

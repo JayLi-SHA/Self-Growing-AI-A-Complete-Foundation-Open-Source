@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Pairing gate for the browser build (20261115-mobile.md Phase 3.5).
  *

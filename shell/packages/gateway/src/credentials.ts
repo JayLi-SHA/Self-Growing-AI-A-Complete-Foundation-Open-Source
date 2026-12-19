@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Credential material the gateway generates for itself.
  *

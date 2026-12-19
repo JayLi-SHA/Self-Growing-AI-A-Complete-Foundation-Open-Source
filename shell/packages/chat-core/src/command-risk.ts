@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 命令风险检测 — 对齐 WorkBuddy `cb-chat-ui/chat-input/command-risk.ts`。
  *

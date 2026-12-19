@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /** 插件草稿卡数据 (20261130-buddy B2-4)：ob_plugin_validate / ob_plugin_try 的 details.draft。 */
 import { describe, expect, it } from "vitest";

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 校验 `vendor/upup` 与 UpUp 源码是否一致（计划 20261130-cy §7 P0-1）。
  *

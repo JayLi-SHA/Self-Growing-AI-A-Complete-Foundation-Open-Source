@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 加密衍生品（crypto-derivatives）
 
 > **何时参考**：仅在用户**明确要求**加密相关分析时使用——主 SKILL 默认不召唤 crypto。用户问"BTC / ETH / 永续合约 / 资金费率 / 链上数据 / DeFi 收益 / 稳定币流向 / 爆仓热力图"时参考。

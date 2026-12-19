@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # page-quality-check — pre-import quality gate for 0-1 generated HTML
 
 Trigger: user does 0-1 HTML page generation. Run pre-import quality check covering errors / performance / security / experience, plus data-integrity rules when the page binds a database. This is the second quality gate after `BEAUTIFY_OK`.

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createHash } from "node:crypto";
 import { createWriteStream, mkdirSync, renameSync, rmSync, statSync } from "node:fs";
 import { basename, join } from "node:path";

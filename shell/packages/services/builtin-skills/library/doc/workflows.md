@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Workflow examples (library doc)
 
 When to read: the rules are settled and you only need copyable commands, action templates, or the example index.

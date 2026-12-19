@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { discoverAndLoadExtensions, type PackageSource, type ResolvedPaths } from "@earendil-works/pi-coding-agent";
 import type { ExtensionPackageFilters } from "@openbuddy/protocol/extensions";
 import { EXTENSION_RESOURCE_KINDS } from "@openbuddy/protocol/extensions";

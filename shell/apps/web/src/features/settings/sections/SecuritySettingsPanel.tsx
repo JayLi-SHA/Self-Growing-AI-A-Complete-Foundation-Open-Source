@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Lock, Plus, RotateCcw, Shield, ShieldAlert, Trash2 } from "@/shared/icons/lucide";
 import {

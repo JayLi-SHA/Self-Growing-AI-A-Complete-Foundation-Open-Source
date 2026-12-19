@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Read-only 技能 / 我的指令 lists (20261117-mobile.md §4 「技能/命令/提示词」P2).
  *

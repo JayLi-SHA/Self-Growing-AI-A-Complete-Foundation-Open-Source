@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExtensionFactory, ToolDefinition } from "@earendil-works/pi-coding-agent";
 import type { Recommendation } from "@openbuddy/protocol/discover";
 import { appEnabled } from "@openbuddy/services/apps/catalog";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** What the artifact panel can do with a file, by extension. */
 export type BenchKind =
   | "markdown" | "html" | "image" | "pdf" | "docx" | "pptx" | "sheet"

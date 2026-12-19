@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { MarkdownConfig, PathType } from "./types";
 import { detectPath, truncatePathDisplay } from "./utils/path-detector";

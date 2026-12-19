@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 体验指标日采样 (20261130-buddy B5-2 / §10.3)。
  *

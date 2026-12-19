@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo, useState } from "react";
 import { ShieldAlertIcon, ShieldCheckIcon } from "@openbuddy/ui/icon/icons/index";
 import type { PluginScanFinding } from "@openbuddy/client/agent-client";

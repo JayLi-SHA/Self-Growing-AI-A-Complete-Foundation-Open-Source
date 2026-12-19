@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Chat (20261115-mobile.md §4.2 P0, §4.3, §5.4).
  *

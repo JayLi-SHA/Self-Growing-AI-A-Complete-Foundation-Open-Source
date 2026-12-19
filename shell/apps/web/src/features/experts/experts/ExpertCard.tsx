@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExpertCategoryInfo, ExpertEntry } from "@openbuddy/protocol/experts";
 import { ExpertAvatar } from "./ExpertAvatar";
 import { subtitle } from "./expert-model";

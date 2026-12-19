@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 运行日志 (O1): the host lists and reads the structured JSONL files the main process writes.
  * The renderer never supplies a path — only a file name that matches the logger's own naming.

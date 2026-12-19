@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 手机接入 (20261115-mobile.md §4.4).
  *

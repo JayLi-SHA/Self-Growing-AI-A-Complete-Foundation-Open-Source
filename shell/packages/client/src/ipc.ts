@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** The renderer's only access to the Electron preload bridge. */
 export type UnlistenFn = () => void;
 export interface DialogFilter { name: string; extensions: string[] }

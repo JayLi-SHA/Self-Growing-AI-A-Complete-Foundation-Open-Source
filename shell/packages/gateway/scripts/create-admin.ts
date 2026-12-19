@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Creates or promotes an administrator from a shell.
  *

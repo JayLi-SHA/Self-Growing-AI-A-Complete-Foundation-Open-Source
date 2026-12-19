@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { afterEach, expect, it, vi } from 'vitest';
 import { mkdtemp, writeFile, rm, truncate, unlink, symlink } from 'node:fs/promises';

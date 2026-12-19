@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { ArtifactCards, useArtifacts } from "./ArtifactCards";
 import "./turn.css";
 import "./citation.css";

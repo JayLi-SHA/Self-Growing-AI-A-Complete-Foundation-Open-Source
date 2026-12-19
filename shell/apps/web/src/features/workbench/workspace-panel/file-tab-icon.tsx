@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 文件类型 → emoji 图标选择（workspace-panel 标签 / 文件树共用）。
  *

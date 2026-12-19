@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/download_page_artifacts.py —— 拉取已托管 Page 的产物到本地目录
 

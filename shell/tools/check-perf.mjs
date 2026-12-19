@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // A4 性能预算门禁: static bundle budgets + lazy-loaded heavy chunks.
 //
 // Usage: node tools/check-perf.mjs [--dist dist] [--budget tools/perf-budget.json]

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """任务二第二步：把 Markdown 工作面写回学生副本，并重建任务三的阅读面。
 
 顺序：

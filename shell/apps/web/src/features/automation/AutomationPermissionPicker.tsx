@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AutomationPermissionPicker — 执行权限选择（完全访问权限 / 默认权限）。
  *

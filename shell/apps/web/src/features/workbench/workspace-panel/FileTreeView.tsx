@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 文件树视图 —— 对齐 WorkBuddy `context-viewer-components/DetailPanel/FileTree`。
  *

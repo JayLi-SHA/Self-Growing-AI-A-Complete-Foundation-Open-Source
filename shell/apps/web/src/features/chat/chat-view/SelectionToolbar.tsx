@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Copy, MessageCircleQuestion, Quote, Zap } from "@/shared/icons/lucide";
 import type { AnswerSelection } from "./selection";
 

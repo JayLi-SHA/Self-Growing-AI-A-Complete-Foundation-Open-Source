@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AI2UI 静态回退（20261128-ui §8.6）：渲染失败、版本不认识、导出 Markdown/PDF 时，
  * 把 surface 退化成可读的 Markdown。纯函数，不依赖 DOM。

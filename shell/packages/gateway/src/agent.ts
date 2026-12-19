@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * CLI entry for the desktop-side agent. Run next to the desktop server:
  *

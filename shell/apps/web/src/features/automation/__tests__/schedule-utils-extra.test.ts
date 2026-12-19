@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * schedule-utils 补充测试：覆盖 automation-schedule.test.ts 未涉及的函数。
  */

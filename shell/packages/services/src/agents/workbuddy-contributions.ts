@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { parseFrontmatter } from "@earendil-works/pi-coding-agent";
 import { basename } from "node:path";
 import type { WorkBuddySkippedContribution } from "@openbuddy/protocol/experts";

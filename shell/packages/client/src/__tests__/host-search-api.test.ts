@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { hostCapabilities, sessionSearch } from "../agent-client";
 import type { OpenBuddyBridge } from "../ipc";

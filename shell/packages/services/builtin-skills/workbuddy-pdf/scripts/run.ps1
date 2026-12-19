@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 # Runs the workbuddy-pdf CLI for this skill and passes every argument through,
 # so the caller sees the CLI's own output and exit code.
 #

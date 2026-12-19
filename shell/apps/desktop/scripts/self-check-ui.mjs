@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 启动自检真机走查 (20261127-upup §1.18)：真实 Electron + 打包形态的渲染页 + 内置 UpUp + 真实模型。
 //
 //   pnpm build && node apps/desktop/scripts/build-electron.mjs

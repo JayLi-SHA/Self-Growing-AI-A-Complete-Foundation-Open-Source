@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { collectTerminalRows, type TerminalRow } from "@openbuddy/chat-core/terminal-rows";
 import { useTerminalStore } from "@/app/state/terminal-store";
 import { useSessionStore } from "./session-store";

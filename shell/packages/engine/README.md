@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/engine
 
 Pi 引擎：会话池、事件管线、权限、扩展 UI 桥、检查点、产物。不依赖 electron。

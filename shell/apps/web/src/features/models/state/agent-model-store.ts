@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import type { SessionModelState as ModelState } from "@openbuddy/protocol/agent-settings";
 

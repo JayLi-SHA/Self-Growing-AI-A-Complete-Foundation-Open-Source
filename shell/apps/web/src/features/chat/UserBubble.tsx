@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { openLightbox } from "@openbuddy/ui/ImageLightbox";
 import type { ChatMessage } from "@/features/chat/state/session-store";

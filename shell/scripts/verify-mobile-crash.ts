@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Desktop-crash recovery (20261117-mobile.md §2.5, §9.32).
  *

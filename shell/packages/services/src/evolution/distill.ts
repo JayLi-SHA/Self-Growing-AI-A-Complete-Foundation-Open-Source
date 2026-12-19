@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { EvolutionSignal } from "@openbuddy/protocol/evolution";

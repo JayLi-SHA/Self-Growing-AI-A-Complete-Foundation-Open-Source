@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Context, Hono } from 'hono'
 
 import {

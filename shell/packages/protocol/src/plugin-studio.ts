@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 插件工作室 (20261130-buddy §7.2 入口 C, B2-6) wire types and payload rules.
  *

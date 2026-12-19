@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { EngineContext } from "../engine-context.js";
 import type { Slot, TreeMove } from "../types.js";
 import { followExpert } from "./expert.js";

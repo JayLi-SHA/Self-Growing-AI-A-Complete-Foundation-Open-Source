@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import ts from 'typescript';
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';

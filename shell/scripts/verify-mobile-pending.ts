@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Recovering an approval card the phone missed (20261117-mobile.md §2.4 path 3, §9.37).
  *

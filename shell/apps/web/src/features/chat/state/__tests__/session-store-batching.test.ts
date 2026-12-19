@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { useSessionStore } from "@/features/chat/state/session-store";
 

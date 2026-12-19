@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Automation } from "@openbuddy/protocol/dto";
 
 /**

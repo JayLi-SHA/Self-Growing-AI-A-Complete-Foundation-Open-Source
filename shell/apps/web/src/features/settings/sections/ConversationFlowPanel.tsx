@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 对话流设置 —— 对齐 WorkBuddy `settings.conversation.toolDisplay`。
  *

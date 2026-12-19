@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect } from "vitest";
 import { describeError, errorCode, formatAgentError, friendlyError } from "../error-format";
 import { ProtocolError } from "@openbuddy/protocol/errors";

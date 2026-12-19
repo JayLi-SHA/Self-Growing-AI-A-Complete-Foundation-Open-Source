@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** evolution 域文案（zh-CN 默认，en-US 覆盖）：进化中心、记忆与进化设置、对话内「已记住 / 用到经验」(20261130-buddy B3-5 / B3-9)。 */
 export const evolutionZh: Record<string, string> = {
   "nav.进化中心": "进化中心",

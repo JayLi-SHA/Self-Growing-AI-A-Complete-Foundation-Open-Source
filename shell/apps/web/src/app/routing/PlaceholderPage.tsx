@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { AgentToolIcon } from "@openbuddy/ui/icon/icons/index";
 import { useCapabilitySnapshot } from "../state/capabilities-store";
 import { FEATURES, type FeatureRouteProps } from "./features";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Camera → desktop attachment pipeline (20261115-mobile.md §5.6).
  *

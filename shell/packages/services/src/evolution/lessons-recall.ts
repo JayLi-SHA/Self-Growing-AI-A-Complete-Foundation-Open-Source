@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 

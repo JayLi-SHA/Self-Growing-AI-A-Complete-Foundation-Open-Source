@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # modify-branch — Retrofit branch · existing HTML (parse → create table → retrofit → upload)
 
 Entry conditions and pre-dispatch gate: see `data-page-flow.md`. §1.x references in this doc refer to sections of `canonical-schema.md`; upload always goes through `import-flow.md`.

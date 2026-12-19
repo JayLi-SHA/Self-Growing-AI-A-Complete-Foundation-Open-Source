@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Weak-network verification (20261115-mobile.md §9.2, Phase 4).
  *

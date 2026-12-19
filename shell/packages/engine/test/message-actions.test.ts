@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // G1-27 消息级操作: 删除该消息（Pi 的 context_edit）/ 继续生成（回答被截断时）。
 import { afterEach, describe, expect, it } from "vitest";

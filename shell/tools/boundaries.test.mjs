@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // P3.1 (20261115-md): module boundaries are a blocking test. A category count may only shrink;
 // after fixing violations run `node tools/check-boundaries.mjs --update-baseline`.

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { mkdirSync, readFileSync, renameSync } from "node:fs";
 import { join, dirname } from "node:path";
 import type { SafeStorage } from "@openbuddy/kernel";

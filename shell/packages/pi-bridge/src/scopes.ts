@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Which IPC commands a phone may reach, and how each maps onto the gateway's
  * device scopes (20261115-mobile.md §3.1).

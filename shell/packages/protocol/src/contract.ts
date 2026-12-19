@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // The IPC contract, split by concern (20261115-md R1); importers keep using this module.
 export * from './commands.js';
 export * from './events.js';

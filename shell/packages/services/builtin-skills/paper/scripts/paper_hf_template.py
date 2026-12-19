@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """spec section 没写 ``header_footer`` 时，按它采样的模板节推出页眉页脚。
 

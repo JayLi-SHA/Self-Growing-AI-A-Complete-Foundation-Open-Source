@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 本地文件预览(Context Viewer 可移植部分)—— 对齐 WorkBuddy
  * `context-viewer-components/media-preview`。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Deferred (20261115-md Appendix B, 子代理): subagents_config_* are not in the protocol COMMANDS list yet.
 import { invoke } from "../../ipc";
 

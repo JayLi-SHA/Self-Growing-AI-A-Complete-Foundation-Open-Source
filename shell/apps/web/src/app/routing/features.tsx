@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Bot, Brain, Cpu, HardDrive, HelpCircle, Info, Keyboard, Mail, MessagesSquare, Palette, Settings2, Shield, SlidersHorizontal, Smartphone, Sparkles } from "@/shared/icons/lucide";
 import {
   LibraryIcon, MoreMenuImaKnowledgeIcon, MoreMenuInspirationIcon, MoreMenuTencentDocsIcon, MoreMenuTencentLexiangIcon, MyFilesIconV2,

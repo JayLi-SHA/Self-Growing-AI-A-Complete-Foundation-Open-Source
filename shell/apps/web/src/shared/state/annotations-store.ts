@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 
 /** One pending annotation on a file quote, waiting for the next prompt (pii W1.9). */

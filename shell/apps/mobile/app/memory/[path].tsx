@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * One memory note (20261115-mobile.md §4.2 P1).
  *

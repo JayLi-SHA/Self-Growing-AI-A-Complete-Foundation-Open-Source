@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 分享 / 导出菜单 —— 对齐 WorkBuddy `share:*`(导出对话 / 分享链接)。
  *

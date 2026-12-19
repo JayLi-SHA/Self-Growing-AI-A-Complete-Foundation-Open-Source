@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // B3-1: the engine turnId must equal the renderer TurnView turn key `t<user.meta.timestamp>`.
 import { describe, expect, it } from "vitest";

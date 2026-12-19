@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 工具内容注入审查 (G2-7)：工具输出在回灌给模型之前被扫描，命中则替换内容并通知界面。
 import { afterEach, describe, expect, it } from "vitest";

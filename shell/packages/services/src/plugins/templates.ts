@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 插件模板骨架 (§7.2)：PluginCreator 与官方内置市场 (B4-3) 共用。纯函数、不依赖 service / creator，
  * 让 builtin-marketplace → templates 与 creator → templates 都是单向依赖。

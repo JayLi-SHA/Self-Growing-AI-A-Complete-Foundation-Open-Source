@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { recommendKey, type Recommendation, type RecommendKind } from "@openbuddy/protocol/discover";
 import type { AppRecommendation } from "./recommend.js";
 

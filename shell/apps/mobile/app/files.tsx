@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Read-only file browser (20261115-mobile.md §1.4 gap list, §4.2 P1).
  *

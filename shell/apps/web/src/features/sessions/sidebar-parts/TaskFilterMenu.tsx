@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { SessionSummary, SessionStatus } from "@openbuddy/protocol/dto";
 
 // ---------- Task filter (对齐 WorkBuddy TaskFilterMenu) ----------

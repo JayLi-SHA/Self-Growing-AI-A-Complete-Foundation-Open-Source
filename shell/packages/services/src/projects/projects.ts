@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from "node:path";
 import { JsonStore, type Settings } from "../settings/settings.js";
 import type { ProjectRecord } from "@openbuddy/protocol/projects";

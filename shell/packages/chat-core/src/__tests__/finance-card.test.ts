@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { detectFinanceCard, financeCardKind, financeCardMarkdown, financeCardsOf, provenanceOf, FINANCE_DISCLAIMER } from "../finance-card";
 import type { ToolCallView } from "../transcript";

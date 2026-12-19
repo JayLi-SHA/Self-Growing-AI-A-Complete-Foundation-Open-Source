@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Fan-out from one decision to every registered device.
  *

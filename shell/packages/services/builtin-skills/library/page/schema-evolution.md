@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # schema-evolution — Field Linkage & Image Pipeline (post-delivery evolution)
 
 > Covers post-delivery field add/remove/edit sync for dynamic data pages, and the image-field pipeline for pages showing images.

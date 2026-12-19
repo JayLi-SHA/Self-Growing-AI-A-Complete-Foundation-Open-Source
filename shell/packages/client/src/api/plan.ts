@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Task plan (20261116-pii W3.1–W3.3): the engine's `agent://plan` event, the plan of a session's
 // current branch as recorded by the built-in `ob_todo` tool. No command: the engine re-sends the
 // plan whenever a session is opened, focused or navigated.

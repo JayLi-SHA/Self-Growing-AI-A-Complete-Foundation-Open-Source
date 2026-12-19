@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 """分钟级数据分析工具。
 
 通过 OKX API 获取分钟 K 线，计算 VWAP/TWAP/成交量分布等日内指标。

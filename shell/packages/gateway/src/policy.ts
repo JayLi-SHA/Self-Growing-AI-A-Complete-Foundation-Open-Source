@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Scope } from './scope.js'
 
 /**

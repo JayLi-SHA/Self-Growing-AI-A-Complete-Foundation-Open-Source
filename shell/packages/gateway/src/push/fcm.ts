@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Firebase Cloud Messaging (HTTP v1).
  *

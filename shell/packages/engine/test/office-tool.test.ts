@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // B2b: ob_xlsx is a normal Pi tool — permission gate, checkpoint snapshot, file on disk.
 import { existsSync, readFileSync, realpathSync, statSync } from "node:fs";

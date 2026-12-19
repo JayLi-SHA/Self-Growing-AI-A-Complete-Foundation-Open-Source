@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { PermissionRequest } from "@openbuddy/protocol/dto";

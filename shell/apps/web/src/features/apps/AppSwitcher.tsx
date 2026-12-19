@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Blocks, ChevronLeft, Search } from "@/shared/icons/lucide";
 import logoMarkUrl from "@/assets/openbuddy-logo.png";

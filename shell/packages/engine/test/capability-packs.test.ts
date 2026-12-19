@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // B1a: an imported capability pack is persisted, switchable per contribution, and removable.
 import { mkdirSync, writeFileSync } from "node:fs";

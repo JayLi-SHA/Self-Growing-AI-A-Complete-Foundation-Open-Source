@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """向 Database 批量添加 1–100 条记录。"""
 
 from __future__ import annotations

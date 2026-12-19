@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 项目 (20261116-pii W5.4 / md-R9): host-persisted projects + project instructions.
 import { invoke } from "../ipc";
 import type { ProjectRecord } from "@openbuddy/protocol/projects";

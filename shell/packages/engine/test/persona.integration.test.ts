@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 专家人设 (20261116-pii W2.2) against the real Pi SDK and a local OpenAI-protocol fixture:

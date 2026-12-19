@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 
 /** Per-device display preferences (not synced, not part of the engine config). */

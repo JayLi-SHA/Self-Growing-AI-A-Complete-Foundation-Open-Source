@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 """谐波形态（Harmonic Patterns）信号引擎。
 
 基于 Fibonacci 几何学派，识别 Gartley/Bat/Butterfly/Crab 等 XABCD 五点形态，

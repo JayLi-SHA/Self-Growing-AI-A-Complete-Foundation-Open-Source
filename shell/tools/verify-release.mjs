@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // 发布前置校验（release preflight）。镜像 .github/workflows/release.yml 的 verify 作业，
 // 并可对已打出的 DMG 做产物级校验（存在性、版本、架构、签名/公证状态、体积、sha256）。
 //

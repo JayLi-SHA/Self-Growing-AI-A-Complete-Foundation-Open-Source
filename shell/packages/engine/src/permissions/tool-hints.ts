@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 工具注解进权限 (20261130-buddy B1-9 §7.1.5)：MCP 工具的 `readOnlyHint` / `destructiveHint`
  * 由服务器作者声明、未经核实。插件运行时扩展在会话开始和每回合开始时从 `pi.getAllTools()`

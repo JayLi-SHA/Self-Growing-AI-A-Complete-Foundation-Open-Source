@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """流水线公共件（库，无 CLI）。
 
 `scripts/` 下分两类文件：

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 代码块就地运行 (20261128-ui §10.2): language classification and the rules for
  * when an html/svg fence may show a live preview instead of its source.

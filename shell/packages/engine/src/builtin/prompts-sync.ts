@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { parseFrontmatter } from "@earendil-works/pi-coding-agent";

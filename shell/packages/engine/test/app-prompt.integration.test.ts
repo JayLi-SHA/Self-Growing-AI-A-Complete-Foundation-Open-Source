@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 应用级根 prompt (20261127-upup U4) against the real Pi SDK and a local

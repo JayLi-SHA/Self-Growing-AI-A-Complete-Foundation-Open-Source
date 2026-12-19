@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it, vi } from "vitest";
 import { handoff } from "../src/features/handoff";
 import type { EngineContext } from "../src/engine-context";

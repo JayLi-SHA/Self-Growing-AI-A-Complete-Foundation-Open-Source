@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // B5: docs gate — required user docs exist, relative links resolve, tables are well formed.
 //
 // Usage: node tools/check-docs.mjs

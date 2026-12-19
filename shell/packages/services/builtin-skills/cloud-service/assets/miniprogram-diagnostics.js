@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 function diagnosticObject(value) {
     if (typeof value === 'string') {
         try {

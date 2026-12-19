@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createHash, randomUUID } from "node:crypto";
 import { mkdir, readFile, readdir, rm, stat, writeFile, utimes } from "node:fs/promises";
 import { dirname, isAbsolute, join, resolve } from "node:path";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { DefaultPackageManager } from "@earendil-works/pi-coding-agent";
 import { realpath } from "node:fs/promises";
 import { resolve } from "node:path";

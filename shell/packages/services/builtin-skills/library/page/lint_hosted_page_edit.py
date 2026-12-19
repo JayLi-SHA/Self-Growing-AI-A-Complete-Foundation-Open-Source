@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """已有 Page 编辑专用检查：基线范围、Database SDK 与增量图片。"""
 
 from __future__ import annotations

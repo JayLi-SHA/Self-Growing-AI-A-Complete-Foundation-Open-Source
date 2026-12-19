@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # table_plan 格式规范
 
 > 本文档定义 `wb_smartsheet.create_table_from_plan` 的 `table_plan` 参数的文本格式。

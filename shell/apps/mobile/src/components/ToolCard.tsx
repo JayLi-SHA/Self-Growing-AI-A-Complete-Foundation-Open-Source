@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * A tool call, the way the desktop draws one (20261115-mobile.md §4.3).
  *

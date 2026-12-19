@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createIcon } from "../Icon";
 
 /** WorkBuddy more-menu icon (asset URL from agent-ui). */

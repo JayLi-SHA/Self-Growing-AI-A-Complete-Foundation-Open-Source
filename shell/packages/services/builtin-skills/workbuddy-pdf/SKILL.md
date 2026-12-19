@@ -5,6 +5,7 @@ description_zh: 阅读理解 PDF，提取文字、表格和图片，结合原页
 description_en: Read and understand PDFs with the local workbuddy-pdf CLI, with page-image checks when needed. Reading only — creating or editing PDFs is not supported.
 version: "0.2.0"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # PDF 阅读理解
 

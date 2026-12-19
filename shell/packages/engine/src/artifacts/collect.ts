@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { stat } from "node:fs/promises";
 import { isAbsolute, resolve } from "node:path";
 import type { CheckpointRecord } from "../checkpoints/store.js";

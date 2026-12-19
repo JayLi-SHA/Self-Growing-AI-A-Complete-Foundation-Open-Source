@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * WsBridgeTransport (20261115-mobile.md §3.2, phase 2.4): the same `Transport`
  * contract over one multiplexed WebSocket (`openbuddy/bridge/1`).

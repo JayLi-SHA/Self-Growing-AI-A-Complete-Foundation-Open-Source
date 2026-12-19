@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { providersModule } from "./providers";

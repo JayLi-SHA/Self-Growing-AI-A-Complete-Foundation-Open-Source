@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { bool, text } from "@openbuddy/services/settings/settings";
 import { validateThinkingLevel } from "@openbuddy/engine/pi-engine";
 import type { Handler, HostContext, HostModule } from "../module.js";

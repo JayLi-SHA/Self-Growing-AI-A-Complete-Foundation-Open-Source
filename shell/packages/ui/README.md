@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/ui
 
 UI 基础件：Icon、Toast、ImageLightbox、ThemeProvider、设计 token。

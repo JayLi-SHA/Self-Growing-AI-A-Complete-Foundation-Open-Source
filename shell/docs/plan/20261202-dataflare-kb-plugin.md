@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 20261202-dataflare-kb-plugin — 把 Dataflare 知识库接入为 OpenBuddy 内置插件
 
 > **日期**：2026-12-02

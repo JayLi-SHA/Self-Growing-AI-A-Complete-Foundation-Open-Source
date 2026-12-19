@@ -7,6 +7,7 @@ version: "0.1.0"
 disable-model-invocation: true
 user-invocable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WeCom forwarded-chat online resources
 

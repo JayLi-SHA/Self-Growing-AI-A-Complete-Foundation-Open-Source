@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # database · Parameter Reference
 
 Field-value / filter / sort structure reference for the `database` module. Consult when building table-creation configs, writing properties, or querying with filter/sorts. Table size limits are in §Limits. Routing, capability contracts, and per-database QPS live in `entry.md`.

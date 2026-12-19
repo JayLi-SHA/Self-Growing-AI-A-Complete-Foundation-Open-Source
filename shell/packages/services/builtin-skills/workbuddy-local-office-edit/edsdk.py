@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """edsdk.py —— 本地 editor_sdk MCP 服务的轻封装（直连 POST /mcp，Agent 会话通过 IPC 登记备份）。
 
     python3 edsdk.py list [doc|sheet|slide|mind|common]   # 列工具（名 + 一句话描述）

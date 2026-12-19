@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Check, Folder, FolderOpen } from "@/shared/icons/lucide";
 import { open as openDialog } from "@openbuddy/client/ipc";

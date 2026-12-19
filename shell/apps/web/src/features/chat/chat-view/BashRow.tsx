@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useState } from "react";
 import { agentBashAbort } from "@openbuddy/client/agent-client";
 import { copyText } from "@openbuddy/platform/clipboard";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Component, useEffect, useMemo, useRef, useState, type ErrorInfo, type ReactNode } from "react";
 import { Markdown } from "@openbuddy/markdown";
 import type { Ai2uiAction, Ai2uiComponent, Ai2uiSurface } from "@openbuddy/protocol/ai2ui";

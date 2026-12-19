@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { visit } from "unist-util-visit";
 import type { Root, Code } from "mdast";
 import { LanguageUtil } from "../utils/language-util";

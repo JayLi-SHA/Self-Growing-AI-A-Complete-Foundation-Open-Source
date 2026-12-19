@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """改字工作面校验：模型改完的工作面 vs 导出事实（``fill_src.json``），同时算出写回计划。
 
 属于 ``paper_fill_md`` 这一组模块。只做校验和计划，不碰 Word：

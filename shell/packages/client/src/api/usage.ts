@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 用量统计 (pii W5.6): the host aggregates per-session tokens / cost by day, model and expert.
 // compute use: 权威余额（上游网关）与预算（宿主侧限额）也走同一条 invoke 通道。
 import type { ProviderQuotaResponse, UsageBudget, UsageSnapshot } from "@openbuddy/protocol/usage";

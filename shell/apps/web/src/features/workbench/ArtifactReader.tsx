@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 产物独立阅读 (B3d): a focused, full-window reader for one artifact. It shares the workbench's
  * version counter, so an `agent://artifacts` refresh updates both places to the same bytes.

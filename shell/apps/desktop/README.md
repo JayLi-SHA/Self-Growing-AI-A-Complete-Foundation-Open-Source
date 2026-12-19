@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/desktop
 
 Electron 宿主：主进程入口、preload、IPC 注册与原生能力、桌面构建脚本。

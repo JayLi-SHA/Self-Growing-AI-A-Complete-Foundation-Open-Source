@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { open as openDialog } from "@openbuddy/client/ipc";
 import { FolderOpenIcon } from "@openbuddy/ui/icon/icons/index";

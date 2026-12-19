@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { parseSidebarLayout, useSessionsStore } from "../sessions-store";
 

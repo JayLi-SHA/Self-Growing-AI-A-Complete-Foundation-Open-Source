@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """把 role_spec.json（旧名 role_format.json）的格式字段盖到模板采样上（库，无独立 CLI）。
 

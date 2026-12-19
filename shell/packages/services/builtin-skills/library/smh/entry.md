@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # smh — legacy smart-media-library files
 
 Earlier library versions used a separate storage for files, leaving behind a batch of `kind=smh` nodes. These nodes only support download; new files go through the `library_upload` tool; do not initiate SMH uploads.

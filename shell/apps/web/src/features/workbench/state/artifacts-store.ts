@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import { artifactsList, type ArtifactInfo } from "@openbuddy/client/agent-client";
 

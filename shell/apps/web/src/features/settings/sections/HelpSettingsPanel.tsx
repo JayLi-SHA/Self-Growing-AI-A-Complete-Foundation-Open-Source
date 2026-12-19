@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { ActivitySquare, ClipboardCopy, Download, ExternalLink, FolderOpen, RefreshCw, ScrollText, Stethoscope } from "@/shared/icons/lucide";
 import { agentDiagnose, agentSelfCheck, exportTextFile, saveFileDialog, type SelfCheckResponse } from "@openbuddy/client/agent-client";

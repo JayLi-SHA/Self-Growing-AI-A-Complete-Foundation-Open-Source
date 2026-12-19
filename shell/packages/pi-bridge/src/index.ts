@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The Pi Bridge's public surface (20261115-mobile.md §3.1).
  *

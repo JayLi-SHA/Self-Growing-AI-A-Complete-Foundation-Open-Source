@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { ProtocolError } from "@openbuddy/protocol/errors";
 import { modelKey } from "@openbuddy/services/providers/providers";
 import type { EngineContext } from "../engine-context.js";

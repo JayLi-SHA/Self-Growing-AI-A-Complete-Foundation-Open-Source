@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 """一目均衡表（Ichimoku Kinko Hyo）信号引擎。
 
 五线系统：转换线/基准线交叉触发，云带位置+方向三重过滤。

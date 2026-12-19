@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { turnRevert, type ArtifactInfo } from "@openbuddy/client/agent-client";
 import { friendlyError } from "@openbuddy/chat-core/error-format";
 import { appConfirm } from "../../shared/ui/AppDialog";

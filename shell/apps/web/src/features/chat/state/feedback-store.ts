@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 消息反馈 store —— 对齐 WorkBuddy `cb-chat-ui/message-feedback`。
  *

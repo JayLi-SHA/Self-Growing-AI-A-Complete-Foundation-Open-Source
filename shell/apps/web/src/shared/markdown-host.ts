@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The web app's Markdown host (20261115-md R6), installed once in app/main.tsx.
  * These are the calls packages/markdown used to make itself (markdown-host.ts and

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 export const EVENTS = [
   'agent://update', 'agent://tool', 'agent://complete', 'agent://queue', 'agent://compaction',
   'agent://retry', 'agent://session-info', 'agent://permission', 'agent://error',

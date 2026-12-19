@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Split streamed Markdown into top-level chunks that render independently, so
  * finished chunks keep their parsed output and only the tail is re-parsed.

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # mind（本地脑图/思维导图类）编辑接口
 
 上级：[SKILL.md](./SKILL.md)。工具名带 `mind_` 前缀，作用于本机 `.xmind` 文件。

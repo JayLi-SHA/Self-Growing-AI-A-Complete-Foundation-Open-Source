@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Command payload validators, moved verbatim from services/settings/settings.ts (R2); that module re-exports them.
 export function object(value: unknown): Record<string, unknown> {
   if (!value || typeof value !== "object" || Array.isArray(value))

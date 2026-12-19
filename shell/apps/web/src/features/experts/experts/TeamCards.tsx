@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { ChevronRightIcon, CheckIcon, SparklesIcon } from "@openbuddy/ui/icon/icons/index";
 import { teamsInstall, teamsList } from "@openbuddy/client/agent-client";

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # error handling
 
 When to read: an action returns `{"error": ...}`. Read this file and follow the rules. Do not read for normal calls.

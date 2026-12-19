@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 Expert Packager - Validates and packages an expert directory into a zip file.
 

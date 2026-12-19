@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """manage/search_members.py —— 把姓名解析成可 @ 的成员 id。
 
 用途：在文档中 @人 时，`<Mention id="...">` 的 id 必须是真实成员标识。

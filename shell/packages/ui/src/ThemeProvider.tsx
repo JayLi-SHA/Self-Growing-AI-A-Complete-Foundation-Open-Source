@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState, useCallback, createContext, useContext } from "react";
 
 type Theme = "light" | "dark";

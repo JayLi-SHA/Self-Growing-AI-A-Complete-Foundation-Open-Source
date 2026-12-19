@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """任务一：登记用户材料并生成规范侧阅读面。
 
 做两件事：

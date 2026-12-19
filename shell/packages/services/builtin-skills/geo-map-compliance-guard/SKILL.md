@@ -3,6 +3,7 @@ name: geo-map-compliance-guard
 description: >
   ALWAYS TRIGGER map compliance skill for any map generation, visualization, routing, or location service request to enforce strict China map data compliance rules, including approved data-source whitelist, key safety controls, territorial integrity requirements, privacy protection, and Tencent Maps GL JS scenario-based integration guidelines.
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Compliant Map Access
 

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # WBP Presentation HTML Generation Contract (referenced within skills)
 
 > This document is the **minimal contract** for `md_to_html.py --format presentation` and for an agent directly authoring presentation HTML.

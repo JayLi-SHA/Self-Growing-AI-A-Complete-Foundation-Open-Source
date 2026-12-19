@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """按 sections_layout.json 把学生稿切成与模板对应的 OOXML 节。
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 Expert Register - Validates and registers an expert into marketplace.json
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 会话内查找条 —— 对齐 WorkBuddy `cb-chat-ui/chat-search`(extract-plain-text + 跳转高亮)。
  *

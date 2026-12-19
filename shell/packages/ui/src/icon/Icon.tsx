@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Icon — clean port of WorkBuddy's foundation/components/Icon/Icon.tsx.
  *

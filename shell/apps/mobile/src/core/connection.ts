@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Connection wording and outbox rules (20261115-mobile.md §4.6).
  *

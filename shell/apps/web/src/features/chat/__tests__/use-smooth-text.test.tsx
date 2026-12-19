@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, renderHook } from "@testing-library/react";
 import { useSmoothText } from "../use-smooth-text";

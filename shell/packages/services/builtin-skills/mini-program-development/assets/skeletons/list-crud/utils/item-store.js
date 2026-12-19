@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 本文件是静态版本地实现：用于在小程序本地快速联调列表增删改。
 // 数据上云时，只需把页面里的 store 替换为 cloud-service 的
 // miniprogram-data-access.js 中 createTableAccess(cloud, { table, columns }) 返回对象，

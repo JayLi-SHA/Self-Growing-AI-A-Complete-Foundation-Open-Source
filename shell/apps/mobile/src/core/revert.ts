@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Undoing one tool call (20261117-mobile.md D5).
  *

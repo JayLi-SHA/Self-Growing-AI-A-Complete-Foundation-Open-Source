@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect, beforeEach, vi } from "vitest";
 
 const record = vi.hoisted(() => vi.fn(async (signal: unknown) => signal));

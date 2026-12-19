@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { text } from "@openbuddy/services/settings/settings";
 import { trustedImages, promptText, queueItems } from "../util.js";
 import type { Handler, HostContext, HostModule } from "../module.js";

@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* §8 M2-7：AI2UI ob: 适配层新增控件（FileRef / EmailDraft）。颜色只走主题 token。 */
 .ob-file-ref,
 .ob-email-draft { display: flex; flex-direction: column; gap: 8px; }

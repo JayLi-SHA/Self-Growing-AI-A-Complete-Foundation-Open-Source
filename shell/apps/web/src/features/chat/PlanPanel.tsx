@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useRef, useState } from "react";
 import { usePlan } from "@/features/chat/state/plan-store";
 import { planProgress, type PlanItem } from "@openbuddy/client/api/plan";

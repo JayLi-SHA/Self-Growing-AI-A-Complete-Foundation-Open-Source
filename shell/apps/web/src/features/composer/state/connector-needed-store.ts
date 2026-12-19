@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 
 /** An MCP server the running turn could not use because it is not authorized (pii W2.5). */

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect, vi } from "vitest";
 import { render, act } from "@testing-library/react";
 import { SandboxFrame, parseSandboxMessage, sandboxPickerCommand } from "../SandboxFrame";

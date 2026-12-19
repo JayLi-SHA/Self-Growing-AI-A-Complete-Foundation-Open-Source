@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState, useMemo } from "react";
 import { keyLabel } from "@/shared/lib/shortcuts";
 import { useUnseenStore } from "@/app/state/unseen-store";

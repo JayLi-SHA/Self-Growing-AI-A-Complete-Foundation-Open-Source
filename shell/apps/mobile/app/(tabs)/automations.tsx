@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Scheduled tasks (20261115-mobile.md §1.4 gap list, §4.2 P1).
  *

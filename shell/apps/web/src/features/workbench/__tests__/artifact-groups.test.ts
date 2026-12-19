@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import { groupArtifactsByTurn, messageIdForArtifact, versionCount } from "../artifact-groups";

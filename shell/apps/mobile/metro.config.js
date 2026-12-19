@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Metro config (20261115-mobile.md Phase 3.5 preview).
 //
 // `expo-sqlite` on web loads a WASM worker; Metro only bundles `.wasm` when it

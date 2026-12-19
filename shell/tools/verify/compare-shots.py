@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """Before/after screenshot comparison for the mv-first refactor (20261115-md §13).
 
 For every PNG present in both dirs: writes a side-by-side image (before | after | diff mask)

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { AgentSession } from "@earendil-works/pi-coding-agent";
 import type { AgentSettings, AgentSettingsPatch, ModelCycleResult, SessionCost, SessionModelState } from "@openbuddy/protocol/agent-settings";
 import type { ProtocolError, ProtocolErrorCode } from "@openbuddy/protocol/errors";

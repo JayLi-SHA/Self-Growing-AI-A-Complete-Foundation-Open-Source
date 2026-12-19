@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Capability gating, for real (20261117-mobile.md §1.3, §9.31).
  *

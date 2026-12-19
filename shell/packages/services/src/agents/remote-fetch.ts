@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 远程专家包下载 (B3b). One small, auditable HTTP client: https only, no credentials in the
  * URL, bounded redirects / bytes / time, and a pinned DNS lookup so a rebinding answer cannot

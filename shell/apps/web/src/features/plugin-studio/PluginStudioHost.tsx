@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { lazy, Suspense, useEffect, useState } from "react";
 import { PLUGIN_STUDIO_EVENT, type PluginStudioOpenDetail } from "./open";
 

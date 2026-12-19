@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ReactNode } from "react";
 import type { MarkdownConfig } from "@openbuddy/markdown";
 import type { ActivityStep } from "@openbuddy/chat-core/activity-group";

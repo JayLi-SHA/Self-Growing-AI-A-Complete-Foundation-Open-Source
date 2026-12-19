@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 专家团 (pii W3.5) wire types. A team is a preset pipeline: a list of experts in execution order.
  * It is installed as a 我的指令 prompt template and executed by the model with `ob_subagent`

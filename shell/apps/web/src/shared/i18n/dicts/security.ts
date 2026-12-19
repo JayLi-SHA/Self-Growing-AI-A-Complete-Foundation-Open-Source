@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** security 域文案（zh-CN 默认，en-US 覆盖）。 */
 export const securityZh: Record<string, string> = {
   "security.title": "安全中心",

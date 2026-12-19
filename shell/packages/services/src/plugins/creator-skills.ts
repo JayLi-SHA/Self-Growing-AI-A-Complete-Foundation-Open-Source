@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 内置创建技能 (20261130-buddy §7.3，B2-1)：plugin-creator、skill-creator、expert-creator。
  *

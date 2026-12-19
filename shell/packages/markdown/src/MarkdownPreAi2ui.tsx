@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useMemo } from "react";
 import { validateAi2uiSurface } from "@openbuddy/protocol/ai2ui-validate";
 import { ai2uiToMarkdown } from "@openbuddy/protocol/ai2ui-markdown";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 从文件安装应用包 (.obapp，20261130-upup-dynamic)，真实宿主 + 真实 Pi 包管理器：

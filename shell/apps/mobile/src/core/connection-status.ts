@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Tunnel state copy for the Me screen (20261117-mobile.md §2.5 重连).
  *

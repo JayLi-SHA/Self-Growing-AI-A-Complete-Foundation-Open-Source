@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve, sep } from "node:path";
 import { MAX_VERSIONS, hashTree } from "./registry.js";

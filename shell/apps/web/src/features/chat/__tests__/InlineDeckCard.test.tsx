@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen } from "@testing-library/react";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";

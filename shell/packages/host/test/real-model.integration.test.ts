@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * Real-model smoke (opt-in): uses the provider from ANTHROPIC_BASE_URL / ANTHROPIC_API_KEY /

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 渲染前整理 mermaid 源码，让工作台预览与 PPTX 导出（packages/services/src/office）读出同一组数。
  *

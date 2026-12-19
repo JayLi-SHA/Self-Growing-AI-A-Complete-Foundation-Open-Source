@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * URL 预览卡 (20261128-ui §7.5): a link that sits on its own line becomes a
  * preview card instead of a bare link. Detecting "on its own line" from the raw

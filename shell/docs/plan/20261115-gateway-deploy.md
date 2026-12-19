@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 自托管 OpenBuddy 网关
 
 > 对应 `docs/plan/20261115-mobile.md` Phase 1.6：网关的 Docker 镜像与部署说明。

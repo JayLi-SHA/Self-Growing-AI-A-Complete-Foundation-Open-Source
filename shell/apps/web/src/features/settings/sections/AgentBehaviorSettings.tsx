@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Layers, ListOrdered, Puzzle, RotateCcw, Star, Zap } from "@/shared/icons/lucide";
 import { settingsAgentGet, settingsAgentSet } from "@openbuddy/client/api/model";

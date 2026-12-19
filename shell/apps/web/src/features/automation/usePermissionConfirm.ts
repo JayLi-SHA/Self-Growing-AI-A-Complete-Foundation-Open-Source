@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * usePermissionConfirm — 复刻 WorkBuddy use-permission-confirm.ts。
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, readdirSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import type { PluginEntry } from "@openbuddy/protocol/dto";

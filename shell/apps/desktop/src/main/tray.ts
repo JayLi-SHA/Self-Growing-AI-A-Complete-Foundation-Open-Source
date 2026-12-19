@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { app, Menu, nativeImage, Tray } from 'electron';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

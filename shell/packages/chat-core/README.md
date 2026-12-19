@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/chat-core
 
 无 UI 的会话逻辑：回合分组、工具摘要、diff、导出、错误文案等纯函数。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { McpIcon, RefreshCwIcon, CheckIcon, CloseIcon } from "@openbuddy/ui/icon/icons/index";
 import { mcpAuthTrigger, mcpDeferredGet, mcpDeferredSet, mcpList, mcpTest, mcpToggle, permissionList, permissionSave } from "@openbuddy/client/agent-client";

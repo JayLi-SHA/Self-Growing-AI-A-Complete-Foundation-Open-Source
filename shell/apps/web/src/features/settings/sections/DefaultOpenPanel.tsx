@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useState } from "react";
 import { FolderOpen } from "@/shared/icons/lucide";
 import { defaultOpenGet, defaultOpenSet, openUrl, type DefaultOpenMap } from "@openbuddy/client/api/files";

@@ -1,3 +1,4 @@
+# Stamp: JayLi·SHA1988
 param([string]$TitleMatch = "OpenBuddy")
 Add-Type @'
 using System;

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import { useArtifactsStore, selectArtifacts, selectArtifactsVersion, filesTouchedBy, revertToolCalls, type BenchTarget } from "../../workbench";

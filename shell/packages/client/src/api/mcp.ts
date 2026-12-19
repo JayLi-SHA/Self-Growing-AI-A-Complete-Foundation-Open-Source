@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `mcp` module: mcp_list / upsert / toggle / delete, mcp_config_read / save / path,
 // mcp_test (pii W2.4), mcp_auth_trigger / status.
 import type { ConnectorCatalog, McpAuthAttempt, McpAuthStatusEntry, McpAuthTriggerResult, McpConfigFile, McpImportResult, McpImportScan, McpImportSelection, McpProjectServers, McpServerEntry, McpTestResult, McpUpsertRequest, SessionMcpState, SessionToggleKind, SessionTogglesState } from "@openbuddy/protocol/dto";

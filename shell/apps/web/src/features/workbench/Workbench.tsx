@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { artifactsWorkspaceList, previewUrl, type ArtifactInfo, type WorkspaceArtifact } from "@openbuddy/client/agent-client";
 import { invoke } from "@openbuddy/client/ipc";

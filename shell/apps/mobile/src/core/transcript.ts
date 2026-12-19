@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Turning `SessionUpdate` events into a phone-sized transcript
  * (20261115-mobile.md §4.2, §5.4).

@@ -7,6 +7,7 @@ license: Internal
 allowed-tools:
 disable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WorkBuddy PPT（生成 / 理解 / 编辑）
 

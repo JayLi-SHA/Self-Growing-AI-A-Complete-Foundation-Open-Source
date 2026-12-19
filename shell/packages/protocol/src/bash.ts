@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * `!command` in the composer (20261116-pii W1.2, Pi S2): `agent_bash` / `agent_bash_abort`.
  * `!cmd` puts the output into the model's context; `!!cmd` keeps it out (`excludeFromContext`).

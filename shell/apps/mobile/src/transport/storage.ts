@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Credential storage across platforms (20261115-mobile.md §5.9).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 本地 token 估算 —— 对齐 WorkBuddy `credit-prediction` / `credit-estimate`
  * 的「发送前成本预估」意图,但不依赖计费后端(OpenBuddy 是 BYOK,无计费通道)。

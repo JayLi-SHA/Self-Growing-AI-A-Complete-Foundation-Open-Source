@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 任务概览 (pii W3.3) lives in the top bar, the workbench and transcript in ChatView: picking an
  * artifact or a turn in the popover is handed over with one window event.

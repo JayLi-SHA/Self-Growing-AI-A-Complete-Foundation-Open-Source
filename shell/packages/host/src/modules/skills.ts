@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { bool, text } from "@openbuddy/services/settings/settings";
 import { buildSkillList, claudeSkillRoots, importClaudeSkills, setPreferredSkill } from "@openbuddy/services/plugins/skills";
 import { join } from "node:path";

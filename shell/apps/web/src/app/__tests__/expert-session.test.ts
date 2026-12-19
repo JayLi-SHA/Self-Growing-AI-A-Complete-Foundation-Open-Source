@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { bindPendingExpert, clearSessionExpert, selectExpert, showLoadedExpert, showSessionExpert } from "../expert-session";
 import { usePendingExpertStore } from "../../features/experts";

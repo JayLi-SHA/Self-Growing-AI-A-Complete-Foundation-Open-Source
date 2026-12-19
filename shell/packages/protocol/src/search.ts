@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * `session_search` (pii W1.4): full-text search over every saved session's messages.
  * The engine indexes `SessionManager.listAll()` message text and refreshes changed files by mtime.

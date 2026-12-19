@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 从消息提取纯文本 / 关键词高亮分词 —— 对齐 WorkBuddy `cb-chat-ui/chat-search`
  * (extract-plain-text + highlight-text-nodes)。

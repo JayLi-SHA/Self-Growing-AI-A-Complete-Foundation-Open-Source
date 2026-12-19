@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * A small Markdown subset for phone transcripts
  * (20261115-mobile.md §4.3, §5.5).

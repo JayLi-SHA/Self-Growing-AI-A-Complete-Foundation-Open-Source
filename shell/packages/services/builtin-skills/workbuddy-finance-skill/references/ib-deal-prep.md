@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 投行交易准备（ib-deal-prep）
 
 > **何时参考**：用户问"尽调清单 / 投委会备忘录 / 数据包 / pitch deck / 路演材料 / NDA / 信息备忘录 / 融资摘要 / teaser / 流程函"。

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Mini Program Responsibility Boundary
 
 This reference does not route mini-program development or maintain any WeChat IDE, DevTools,

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 用量台账（compute use）：增量事件流、归日口径、按厂商花费与老文件兼容。

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W2.4: 测试连接 opens a real connection, lists the tools and reports the duration; a broken
 // server reports the error instead of throwing, and neither path needs an open task.

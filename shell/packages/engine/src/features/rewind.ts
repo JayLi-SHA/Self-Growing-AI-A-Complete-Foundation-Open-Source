@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { EngineContext } from "../engine-context.js";
 import { deriveTitle, messageText } from "../titles.js";
 import type { Slot } from "../types.js";

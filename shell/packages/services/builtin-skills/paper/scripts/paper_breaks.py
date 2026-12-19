@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """空分页段识别 + Stage 3 空节清扫（库，无独立 CLI）。
 

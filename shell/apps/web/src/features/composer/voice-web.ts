@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 默认语音 provider 装配 —— 把浏览器 Web Speech API 注册进 provider-agnostic 契约。
  *

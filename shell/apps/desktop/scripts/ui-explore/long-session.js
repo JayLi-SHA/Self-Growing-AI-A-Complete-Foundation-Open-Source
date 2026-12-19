@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 20261115-ui U0.8 — long-session open time. Body of an async fn(ctx, page, app); run with:
 //   T=600 bash apps/desktop/scripts/ui-explore/ev.sh - < apps/desktop/scripts/ui-explore/long-session.js
 // Builds a 200-turn session through the real engine with the local fixture model (markdown

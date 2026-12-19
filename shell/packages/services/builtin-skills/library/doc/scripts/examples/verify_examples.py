@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 verify_examples.py —— 批量把 scripts/examples/ 下所有 JSON 示例
 过一遍 `submit_review_edit.py --dry-run` 本地校验，作为"活文档"看门人。

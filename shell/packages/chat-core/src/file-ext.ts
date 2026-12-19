@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Moved verbatim from apps/web/src/shared/lib/files/drop-utils.ts (20261115-md R7); drop-utils re-exports it.
 
 /** 取后缀(小写,含点)。无后缀返回空串。 */

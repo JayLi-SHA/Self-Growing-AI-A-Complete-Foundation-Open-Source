@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { SessionManager } from "@earendil-works/pi-coding-agent";
 import { existsSync } from "node:fs";
 import type { EngineContext } from "../engine-context.js";

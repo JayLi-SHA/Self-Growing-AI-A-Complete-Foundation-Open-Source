@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Content fields and Mark contracts
 
 When to read: building `submit_review_edit.py` / `submit_doc_edit.py` actions and needing to confirm `old_content`, `content`, `new_content`, Marks, or comment anchors.

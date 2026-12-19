@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 自动化 (pii W4.2): a `permissionMode: "fullAccess"` run grants the background session every tool,
 // but explicit deny rules still win; revoking restores the normal ask path.

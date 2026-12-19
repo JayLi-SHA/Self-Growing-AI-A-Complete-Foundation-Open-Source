@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * U5 真实链路 (20261127-upup：UP-5.1/5.2/5.3 + UP-6.1/6.2/6.4)，真实 Pi SDK + 本地 OpenAI 协议 fixture：

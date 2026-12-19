@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 
 /** Stable 10-color palette (WorkBuddy-style) used for letter fallbacks. */

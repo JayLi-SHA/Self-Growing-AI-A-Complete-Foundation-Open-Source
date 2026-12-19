@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 20261116-pii W1.1–W1.3 payload validation: agent_tree / agent_navigate, agent_bash / agent_bash_abort, files_search.
 import { describe, expect, it } from "vitest";

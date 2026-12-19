@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { dialog, type OpenDialogOptions, type SaveDialogOptions } from 'electron';
 import type { CommandHandlers, Payload } from '@openbuddy/protocol/contract';
 import type { NativeContext } from './context.js';

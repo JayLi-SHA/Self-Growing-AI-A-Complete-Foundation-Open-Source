@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 期权策略（options-strategies）
 
 > **何时参考**：用户问"期权策略 / 50ETF 期权 / 300ETF 期权 / 隐含波动率 / Delta / Gamma / 牛市价差 / 跨式 / 铁秃鹫 / 期权对冲"。

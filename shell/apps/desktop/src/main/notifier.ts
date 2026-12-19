@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { app, Notification, type BrowserWindow } from 'electron';
 
 /**

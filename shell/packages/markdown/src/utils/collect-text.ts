@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Children, isValidElement, type ReactNode } from "react";
 
 /** Recursively collect plain text from a React node tree. */

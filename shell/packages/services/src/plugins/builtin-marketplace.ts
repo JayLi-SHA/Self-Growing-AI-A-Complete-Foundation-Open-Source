@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { pluginTemplateFiles, type PluginTemplate } from "./templates.js";

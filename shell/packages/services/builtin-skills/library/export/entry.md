@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # export — export a doc, database, or page as a file
 
 Exports the current content of one library node into a file the user can keep. This is a read: do not run `mutation.md`. One node per run.

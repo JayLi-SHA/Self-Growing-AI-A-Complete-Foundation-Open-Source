@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Search, X, Clock, FileText } from "@/shared/icons/lucide";
 import { useSessionsStore } from "@/features/sessions/state/sessions-store";

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Action and review-card decisions
 
 When to read: the write mode is chosen per `entry.md` and the latest content is in hand; you need to decide actions, `card_op`, the summary, pending-card reuse, or `update_title`.

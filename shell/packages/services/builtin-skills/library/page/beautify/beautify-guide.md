@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Document Beautification Spec (Visual Baseline for HTML View Generation)
 
 Scope: this file is the design spec for turning content into magazine-quality HTML, covering only visual design methodology: role, narrative, theme routing, typography, visual techniques, anti-AI red lines, section semantics, content re-layout.

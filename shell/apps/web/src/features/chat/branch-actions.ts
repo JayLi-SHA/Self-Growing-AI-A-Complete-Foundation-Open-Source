@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { agentNavigate } from "@openbuddy/client/agent-client";
 import { friendlyError } from "@openbuddy/chat-core/error-format";
 import type { BranchTurn, NavigateResult } from "@openbuddy/protocol/branches";

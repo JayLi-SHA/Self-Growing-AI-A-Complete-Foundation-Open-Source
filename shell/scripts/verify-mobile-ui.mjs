@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Verifies every Expo screen against a running preview build
  * (20261115-mobile.md §9.1 "UI 全量验证").

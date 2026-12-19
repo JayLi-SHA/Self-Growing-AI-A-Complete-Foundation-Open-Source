@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { SessionEntry } from "@earendil-works/pi-coding-agent";
 import type { EngineContext } from "../engine-context.js";
 

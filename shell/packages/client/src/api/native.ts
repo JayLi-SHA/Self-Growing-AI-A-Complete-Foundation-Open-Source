@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `native` module (desktop only): export_text_file, clipboard_save_image, and thin
 // invoke-based dialog wrappers so feature code never reaches the preload bridge directly.
 import { invoke } from "../ipc";

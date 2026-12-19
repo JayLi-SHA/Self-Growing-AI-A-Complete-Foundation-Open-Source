@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * MCP 测试连接 (pii W2.4). Kept out of `dto.ts` so that file stays within its size ceiling; the
  * type is re-exported from `dto.ts` for existing importers.

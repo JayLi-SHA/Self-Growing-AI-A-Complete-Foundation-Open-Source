@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # LLM API · Inspect Models
 
 Look up the available model list. Usage, quota, and billing are not exposed by the SDK.

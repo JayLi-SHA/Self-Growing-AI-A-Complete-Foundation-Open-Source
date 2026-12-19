@@ -1,6 +1,7 @@
 ---
 description: "任务一：判别用户材料，提取模板与规范，并编译与学生稿无关的 paper_spec.json。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 准备规范
 

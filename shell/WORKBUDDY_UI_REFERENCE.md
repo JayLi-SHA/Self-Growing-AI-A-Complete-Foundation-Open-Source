@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # WorkBuddy UI 组件参考
 
 本文档整理了 WorkBuddy 的界面组件结构，用于指导 OpenBuddy 的界面完善工作。

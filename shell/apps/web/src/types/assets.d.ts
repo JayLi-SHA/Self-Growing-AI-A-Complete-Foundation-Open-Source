@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Module declarations for static asset imports. */
 declare module "*.png" {
   const src: string;

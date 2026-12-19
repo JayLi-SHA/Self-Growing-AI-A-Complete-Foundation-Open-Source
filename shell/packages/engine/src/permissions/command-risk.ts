@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Main-process risk reading of a shell command (`!cmd` strong confirmation, the agent's `bash`
  * card). The renderer has its own badge classifier (chat-core `command-risk.ts`) and sends its

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 通知渠道 (pii W4.6): DTO shared by the host channel service, the settings config and the UI.
 
 export type NotifyLevel = "info" | "warn" | "error";

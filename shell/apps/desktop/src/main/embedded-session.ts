@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 内嵌知识库「发现」页的宿主响应头处理（20261201-kb，移植自 lumos 的
  * `embeddedSessionCookies.ts`）。

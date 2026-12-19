@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `session` module: agent_init, agent_new_session, agent_load_session, agent_list_sessions, agent_list_workspaces,
 // agent_delete_session, agent_rename_session, agent_set_session_pinned/archived, agent_session_info/usage, agent_fork_session,
 // tasks_list, task_kill, rewind_points, rewind_execute, agent_regenerate, agent_compact, agent_export_html, agent_set_mode,

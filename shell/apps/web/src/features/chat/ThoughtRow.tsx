@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { Markdown, type MarkdownConfig } from "@openbuddy/markdown";
 import { useTheme } from "@openbuddy/ui/ThemeProvider";

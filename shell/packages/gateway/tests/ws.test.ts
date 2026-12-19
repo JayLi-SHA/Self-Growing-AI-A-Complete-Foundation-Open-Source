@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, test } from 'bun:test'
 
 import { ADMIN_TOKEN, authHeader, collect, pairDevice, startGateway, waitForClose, waitForOpen, type Harness } from './helpers.js'

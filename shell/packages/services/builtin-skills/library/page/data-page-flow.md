@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # data-page-flow — Pre-Dispatch Gate & Branch Routing for Data Pages
 
 Covers the pre-dispatch gate for database needs (parse_html invocation, level routing, prompt copy, reply recognition) and branch entry routing. The execution manuals for the two build branches (retrofit / create) and their shared schema rules live in separate files, read on demand per branch. Uploads always go through `import-flow.md`.

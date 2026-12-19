@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * One transcript row (20261115-mobile.md §4.3, §5.4).
  *

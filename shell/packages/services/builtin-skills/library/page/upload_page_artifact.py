@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/upload_page_artifact.py —— 把本地改动文件上传到 Page 事务工作区
 

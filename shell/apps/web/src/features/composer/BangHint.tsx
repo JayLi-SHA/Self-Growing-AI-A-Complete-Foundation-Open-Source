@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { riskLabel, type CommandRiskResult } from "@openbuddy/chat-core/command-risk";
 import type { BangCommand } from "./useBangCommand";
 

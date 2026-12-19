@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Relative time for lists (sessions, notifications).
  *

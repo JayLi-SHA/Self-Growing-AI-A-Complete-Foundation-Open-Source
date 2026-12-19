@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * controls — 自动化面板的基础控件，1:1 复刻 WorkBuddy automation-panel 的
  * DOM 结构与 class 命名（atm-tabs / atm-custom-select / atm-time-picker /

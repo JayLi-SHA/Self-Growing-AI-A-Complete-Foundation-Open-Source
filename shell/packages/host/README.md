@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/host
 
 宿主命令路由：命令处理器装配、文件/工作区授权。与传输无关，不依赖 electron。

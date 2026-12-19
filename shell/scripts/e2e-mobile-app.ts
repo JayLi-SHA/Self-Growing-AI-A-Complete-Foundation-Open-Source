@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * End-to-end verification of the Expo app's logic layer
  * (20261115-mobile.md §9.1 "端到端（无 LLM）" + §9.2).

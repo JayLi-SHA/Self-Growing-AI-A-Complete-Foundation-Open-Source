@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Phone-side view models (20261115-mobile.md §4.2).
  *

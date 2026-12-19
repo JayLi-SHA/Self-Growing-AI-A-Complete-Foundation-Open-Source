@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/kernel
 
 端口接口与参数校验工具（`docs/plan/20261115-md.md` R2）。纯 TS，只允许依赖 `@openbuddy/protocol`；不依赖 electron、DOM、react。

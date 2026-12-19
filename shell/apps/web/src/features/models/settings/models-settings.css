@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* 设置 · 模型 (models-settings). Tokens only, so dark mode follows the theme. */
 .ms { display: flex; flex-direction: column; gap: 16px; padding: 0 4px 24px 0; color: var(--wb-text-strong); overflow-x: hidden; }
 .ms__head { display: flex; flex-direction: column; gap: 4px; }

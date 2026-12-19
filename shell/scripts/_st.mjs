@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import playwright from 'playwright-core'
 const [webUrl, gw] = process.argv.slice(2)
 const b = await playwright.chromium.launch({ channel:'chrome' })

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 专家链接 (B3b): a source is an https URL or a local package path. The same source + same bytes
  * imports once; the registry records the digest so a second open can go straight to the detail.

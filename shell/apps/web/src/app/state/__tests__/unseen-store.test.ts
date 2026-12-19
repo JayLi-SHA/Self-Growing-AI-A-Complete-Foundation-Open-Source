@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, expect, it } from "vitest";
 import { act } from "@testing-library/react";
 import { useSessionStore } from "../../../features/chat/state/session-store";

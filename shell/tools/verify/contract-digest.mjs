@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Location-free digest of release/contract-matrix.json (produced by `pnpm audit:ipc`).
 // File moves change handler/caller locations but must not change which commands are
 // whitelisted, handled, called from the UI, or their status (20261115-md §7.1 gate).

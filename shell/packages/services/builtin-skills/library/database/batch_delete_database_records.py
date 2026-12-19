@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """从 Database 批量删除 1–100 条记录。"""
 
 from __future__ import annotations

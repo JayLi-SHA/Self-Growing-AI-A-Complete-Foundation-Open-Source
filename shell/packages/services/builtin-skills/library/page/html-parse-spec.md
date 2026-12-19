@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # HTML Parsing Strategies and Field-Type Inference Rules
 
 `parse_html.py` extracts a data-table structure (schema) from an HTML file. This document describes the parsing strategies and inference rules.

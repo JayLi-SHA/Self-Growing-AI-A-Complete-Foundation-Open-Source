@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # filing — Creation-time Routing
 
 Routes every create / import / upload / store that names no explicit target node. An explicit target always wins and skips this flow. It decides only where new content lands; `../../mutation.md` still governs authorization.

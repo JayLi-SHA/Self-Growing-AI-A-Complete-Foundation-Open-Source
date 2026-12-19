@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 页面骨架
 
 骨架位于 `assets/skeletons/`，每个骨架由 `pages/<page>/` 页面文件和必要的 `utils/` 文件组成，不含 `app.json`、`project.config.json`。

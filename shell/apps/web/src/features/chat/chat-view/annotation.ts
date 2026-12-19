@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Quote helpers shared by 批注 and 改这段 (pii W1.9). */
 export function quoteLines(selected: string): string {
   return selected.trim().split("\n").slice(0, 40).map((line) => `> ${line}`).join("\n");

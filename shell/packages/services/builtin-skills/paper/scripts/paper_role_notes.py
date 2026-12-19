@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """脚注 / 尾注 role：snapshot 顶层 footnotes[] / endnotes[]，不进正文 blocks[]。
 

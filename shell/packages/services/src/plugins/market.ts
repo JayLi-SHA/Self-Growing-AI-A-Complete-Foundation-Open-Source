@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import type { MarketplacePluginEntry, MarketplaceScanResult } from "@openbuddy/protocol/dto";

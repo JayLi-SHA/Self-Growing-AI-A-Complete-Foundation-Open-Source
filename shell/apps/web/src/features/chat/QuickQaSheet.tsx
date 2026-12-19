@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState } from "react";
 import { agentQuickAnswer } from "@openbuddy/client/agent-client";
 import { useSessionStore } from "./state/session-store";

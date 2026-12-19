@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { SessionEntry } from "@earendil-works/pi-coding-agent";
 /**
  * Per-session state for built-in extensions (20261116-pii §5, S7). State lives in custom

@@ -6,6 +6,7 @@ license: Internal
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Skill, ToolSearch, DeferExecuteTool, AskUserQuestion, workbuddy_miniprogram_scaffold, workbuddy_cloud_service, workbuddy_sites_deploy, workbuddy_sites_unpublish
 disable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # WorkBuddy 小程序开发
 

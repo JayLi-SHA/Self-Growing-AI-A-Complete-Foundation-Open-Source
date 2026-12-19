@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createPortal } from "react-dom";
 import type { ArtifactInfo } from "@openbuddy/client/agent-client";
 import { Workbench, type BenchTarget } from "../../workbench";

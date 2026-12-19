@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { SessionManager, type SessionInfo } from "@earendil-works/pi-coding-agent";
 import { realpath, unlink } from "node:fs/promises";
 import { isAbsolute, relative, sep } from "node:path";

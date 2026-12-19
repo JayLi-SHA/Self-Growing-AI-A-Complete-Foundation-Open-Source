@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * "Me" (20261115-mobile.md §4.2 P1, §4.3).
  *

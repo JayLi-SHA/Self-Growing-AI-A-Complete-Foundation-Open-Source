@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { KNOWLEDGE_BASE_ORIGIN, KNOWLEDGE_BASE_URL } from "@openbuddy/protocol/knowledge-base";

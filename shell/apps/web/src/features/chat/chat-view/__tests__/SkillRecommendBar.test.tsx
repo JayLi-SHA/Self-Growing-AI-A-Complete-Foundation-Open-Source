@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import type { SkillInfo } from "@openbuddy/protocol/skills";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExtensionFactory } from "@earendil-works/pi-coding-agent";
 import type { PersonalizationSettings, ReplyStyle } from "@openbuddy/protocol/agent-settings";
 import type { EngineContext } from "../engine-context.js";

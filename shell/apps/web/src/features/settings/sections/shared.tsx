@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ReactNode } from "react";
 import { Switch } from "@/shared/ui/Switch";
 import "./setting-rows.css";

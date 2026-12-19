@@ -1,3 +1,4 @@
+REM Stamp: JayLi·SHA1988
 @echo off
 REM Records the primary desktop for N seconds, then crops to the OpenBuddy
 REM window region and produces a size-optimized GIF for the README.

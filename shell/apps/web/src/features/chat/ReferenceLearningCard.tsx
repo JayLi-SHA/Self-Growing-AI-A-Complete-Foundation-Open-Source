@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo, useState } from "react";
 import { useFileContent } from "../workbench";
 import "./inline-artifact.css";

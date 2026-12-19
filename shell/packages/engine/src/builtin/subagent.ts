@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { SessionManager, type ExtensionFactory, type ToolDefinition } from "@earendil-works/pi-coding-agent";
 import type { EngineContext } from "../engine-context.js";
 import type { Slot } from "../types.js";

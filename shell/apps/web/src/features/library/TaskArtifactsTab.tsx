@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { openPath, revealInFolder } from "@openbuddy/client/api/files";
 import { artifactsWorkspaceList, type WorkspaceArtifact } from "@openbuddy/client/api/artifacts";

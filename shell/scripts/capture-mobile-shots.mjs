@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Full-page capture for UI review (20261117-mobile.md §9.26).
  *

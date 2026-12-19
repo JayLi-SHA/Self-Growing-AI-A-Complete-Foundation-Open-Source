@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { mkdir, open, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
 import type { StabilityLog } from './stability.js';

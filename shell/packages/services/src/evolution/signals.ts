@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { appendFile, mkdir, readFile, readdir, rm } from "node:fs/promises";
 import { join } from "node:path";
 import {

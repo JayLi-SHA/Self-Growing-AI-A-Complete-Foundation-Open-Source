@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * How the client reaches a host (20261115-md R5, §9). `ElectronTransport` rides the preload bridge through ipc.ts;
  * `MemoryTransport` is an in-process fake host for tests; a `WsTransport` follows in P4 against the same contract

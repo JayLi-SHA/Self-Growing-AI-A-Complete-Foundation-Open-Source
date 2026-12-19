@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W3.4: ob_subagent runs real child sessions in the pool, reports them with agent://subagent,
 // keeps them out of the sidebar, and stops them when the parent is stopped.

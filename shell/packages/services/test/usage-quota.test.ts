@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 余额读数（compute use）：Vercel AI Gateway 的 `GET /v1/credits` 解析与错误分类。

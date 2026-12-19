@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState, type ReactNode } from "react";
 import { Ai2uiSurfaceView } from "./Ai2uiSurfaceView";
 import { AI2UI_GALLERY_SAMPLES, ALL_GALLERY_TYPES } from "./gallery-samples";

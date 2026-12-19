@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState, useEffect } from "react";
 import { editCommand } from "@openbuddy/platform/clipboard";
 import { win as windowControls } from "@openbuddy/client/ipc";

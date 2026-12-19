@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCapabilitySnapshot } from "../state/capabilities-store";
 import { capabilityFeature, type CapabilityFeatureId } from "./capability-features";
 import { isAvailable } from "./registry";

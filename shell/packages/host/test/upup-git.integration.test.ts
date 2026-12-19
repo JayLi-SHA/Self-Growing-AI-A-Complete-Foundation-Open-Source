@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * UpUp 通过 Git 源安装的实测 (2026-11-27)。

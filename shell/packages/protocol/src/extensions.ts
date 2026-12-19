@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Pi 扩展包 (20261116-pii W2.6 P2 / S14): npm / git packages installed through Pi's
  * `DefaultPackageManager`. Sources look like `npm:@scope/pkg`, `git:https://…` or

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { randomUUID } from "node:crypto";
 import { readFile, stat } from "node:fs/promises";
 import type { ExtensionAPI, ToolDefinition } from "@earendil-works/pi-coding-agent";

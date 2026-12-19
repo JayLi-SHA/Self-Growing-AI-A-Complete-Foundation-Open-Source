@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Text-selection and comment revision
 
 Scope: edit a doc based on selected text, a named comment, or whole-doc comments. This task takes priority over table and complex-component routing.

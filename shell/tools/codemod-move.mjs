@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // mv-first codemod (20261115-md §7.1).
 //
 //   node tools/codemod-move.mjs tools/move-map/M3-services.json [--dry]

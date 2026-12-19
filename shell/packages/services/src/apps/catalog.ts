@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { BUILTIN_APP_ID, builtinApp } from "./builtin.js";
 import { readAppEntry, type AppEntry } from "./manifest.js";
 

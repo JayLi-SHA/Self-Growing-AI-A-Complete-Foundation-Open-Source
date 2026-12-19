@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """改字工作面的数据模型：snapshot 块 → 段落 / 表格 / 文本框条目。
 
 属于 ``paper_fill_md`` 这一组模块（模型 → 渲染解析 → 校验 → 导出写回），本模块不依赖其余几个：

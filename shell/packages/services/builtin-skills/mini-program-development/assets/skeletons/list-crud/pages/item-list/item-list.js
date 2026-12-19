@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 const { createLocalItemStore } = require('../../utils/item-store');
 
 const store = createLocalItemStore({

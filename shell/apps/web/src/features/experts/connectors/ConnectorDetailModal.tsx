@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Connector detail modal — shown when clicking a connector card.
  * Shows the icon, name, description, example prompts, the bundled mcp.json

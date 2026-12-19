@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 database/update_database_field.py —— 修改 Database 单列（名称或类型）
 

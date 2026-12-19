@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * How a message from the phone enters a turn (20261117-mobile.md §2.3).
  *

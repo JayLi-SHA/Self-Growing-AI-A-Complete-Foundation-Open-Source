@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """论文脚本共用的 editor_sdk 打开逻辑（库，无独立 CLI）。
 

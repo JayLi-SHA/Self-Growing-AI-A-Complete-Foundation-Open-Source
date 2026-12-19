@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 启动自检 (20261127-upup §1.18)：真实宿主上跑 agent_self_check。

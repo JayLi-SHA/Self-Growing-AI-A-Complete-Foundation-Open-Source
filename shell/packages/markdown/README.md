@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/markdown
 
 Markdown 渲染：react-markdown 管线、remark/rehype 插件、代码块、mermaid/katex。

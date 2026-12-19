@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 交接到新任务 (20261116-pii W1.7 / Pi `handoff` 模式).
  *

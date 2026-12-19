@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 数据 schema 版本与顺序迁移 (A2).
  *

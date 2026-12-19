@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Agent MD 规范
 
 ## Frontmatter

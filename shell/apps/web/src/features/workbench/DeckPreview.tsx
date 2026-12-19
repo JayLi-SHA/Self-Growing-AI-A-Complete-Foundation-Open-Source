@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useState } from "react";
 import type { PptxBlock, PptxChartType, PptxLayout, PptxSlideSpec, PptxSpec, PptxTheme } from "@openbuddy/services/office/index";
 import { COLOR } from "@openbuddy/services/office/layout";

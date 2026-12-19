@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Settings } from "@openbuddy/services/settings/settings";
 
 /**

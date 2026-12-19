@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { text } from "@openbuddy/services/settings/settings";
 import { modelKey } from "@openbuddy/services/providers/providers";
 import { DEFAULT_LOCAL_MODEL_CONFIG, LOCAL_MODEL_PROVIDER_ID, type LocalModelConfig, type LocalModelState } from "@openbuddy/protocol/local-model";

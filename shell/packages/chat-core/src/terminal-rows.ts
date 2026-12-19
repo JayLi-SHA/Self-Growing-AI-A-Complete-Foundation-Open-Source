@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 后台命令的终端输出 (WorkBuddy terminal module parity, 20261119 §10.2.3).
  *

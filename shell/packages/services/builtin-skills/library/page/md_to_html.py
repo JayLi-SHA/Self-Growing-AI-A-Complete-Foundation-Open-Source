@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/md_to_html.py —— 把 md 母本转换为自包含 html 的确定性基线生成器
 

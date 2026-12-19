@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * OpenAI-compatible translations for third-party clients.
  *

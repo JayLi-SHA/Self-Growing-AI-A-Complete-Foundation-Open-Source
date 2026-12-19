@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { buildNodes } from "@openbuddy/chat-core/turns";
 
 /** Pixels from the bottom within which the transcript keeps following new content. */

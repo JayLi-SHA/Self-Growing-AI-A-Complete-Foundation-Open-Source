@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExpertEntry, ExpertSceneInfo } from "@openbuddy/protocol/experts";
 import { ScrollRow } from "../shared/ui";
 import { ExpertAvatar } from "./ExpertAvatar";

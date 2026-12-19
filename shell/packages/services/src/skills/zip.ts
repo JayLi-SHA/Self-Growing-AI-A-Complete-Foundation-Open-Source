@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { deflateRawSync } from "node:zlib";
 
 /**

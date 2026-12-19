@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W3.5: preset expert pipelines install as normal 我的指令 prompt templates.
 import { afterEach, describe, expect, it } from "vitest";

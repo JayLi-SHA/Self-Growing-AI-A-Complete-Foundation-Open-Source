@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Read-only view of the desktop's permission rules (20261117-mobile.md §4:
  * 「权限模式 / 规则查看」P1). The phone never edits rules — that stays in the

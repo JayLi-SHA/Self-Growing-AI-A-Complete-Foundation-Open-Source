@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Long tool output on a phone (20261117-mobile.md §4.3 tool card).
  *

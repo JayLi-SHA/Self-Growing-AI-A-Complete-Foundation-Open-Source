@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Layout convention schema (v1)
 
 Contract for `~/.workbuddy/library-layouts/layout-<spaceId>.json` — the directory convention consumed by `layout_route.py` (creation-time routing). The interface is defined here by the reader (library skill); the writer (`organize.md`) must comply and validate on every write.

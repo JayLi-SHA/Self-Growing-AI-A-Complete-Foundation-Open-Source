@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { expect, it, vi } from "vitest";
 
 it("keeps unsent drafts across a restart (U4.8)", async () => {

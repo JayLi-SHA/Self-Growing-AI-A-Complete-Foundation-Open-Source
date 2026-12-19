@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 import type { Plan, PlanEntry, PlanEntryPriority, PlanEntryStatus } from "@openbuddy/protocol/dto";
 import type { PlanItem, TodoDetails } from "@openbuddy/protocol/plan";

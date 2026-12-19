@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { AppSettings } from "../settings/settings.js";
 import type { PluginService } from "./service.js";
 

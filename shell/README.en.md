@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 <p align="center">
   <img src="openbuddy-logo.png" alt="OpenBuddy Logo" width="168">
 </p>

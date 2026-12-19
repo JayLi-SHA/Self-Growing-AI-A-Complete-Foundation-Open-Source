@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 语音输入按钮 —— 把 Composer 接到 `voice-contract` 的 ASR provider。
  *

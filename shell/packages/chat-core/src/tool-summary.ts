@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ToolCallView } from "./transcript";
 import type { DiffLine } from "./unified-diff";
 import { todoCallSummary } from "./plan-utils";

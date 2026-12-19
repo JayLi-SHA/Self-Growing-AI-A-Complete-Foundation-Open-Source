@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * One pending decision (20261117-mobile.md 阶段 B).
  *

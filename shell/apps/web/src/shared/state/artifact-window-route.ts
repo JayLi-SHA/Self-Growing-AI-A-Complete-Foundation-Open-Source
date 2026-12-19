@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 产物独立窗口 (G3-3)：主进程打开 `#/artifact/<sessionId>?path=<path>`，
  * 渲染进程启动后把该产物直接挂到右侧工作台。

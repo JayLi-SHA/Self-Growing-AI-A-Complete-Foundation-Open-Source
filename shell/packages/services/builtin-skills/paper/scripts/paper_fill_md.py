@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """任务二 copy 区改字写回：导出只含复制区的改字工作面 → 校验 → 写回学生副本。
 
 第一轮写回（``apply_restructure.py``）把模板区域整块复制进学生副本后，复制区里还是

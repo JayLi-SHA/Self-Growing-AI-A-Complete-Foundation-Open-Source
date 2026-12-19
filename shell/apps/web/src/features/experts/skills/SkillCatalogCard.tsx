@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { SkillItem } from "@openbuddy/protocol/dto";
 import { AddIcon, CheckIcon, SparklesIcon } from "@openbuddy/ui/icon/icons/index";
 import { ConnectorIcon } from "../shared/ConnectorIcon";

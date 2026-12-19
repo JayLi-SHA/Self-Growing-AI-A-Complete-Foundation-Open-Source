@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 20261116-pii W1.2: `!command` / `!!command` through the real AgentSession.executeBash.
 import { afterEach, describe, expect, it, vi } from "vitest";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { bool, text } from "@openbuddy/services/settings/settings";
 import { ConnectorCatalogService } from "@openbuddy/services/mcp/catalog";
 import { applyImports, scanImports, syncManualConnectors, type ImportEnv, type ImportSelection } from "@openbuddy/services/plugins/connectors";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useEffect, useRef, useState, type ReactNode } from "react";
 import type { ToolCallView } from "@/features/chat/state/session-store";
 import type { DiffContent, CommandOutputContent, ImageToolContent } from "@openbuddy/protocol/dto";

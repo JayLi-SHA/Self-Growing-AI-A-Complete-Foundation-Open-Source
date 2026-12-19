@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // platform 是桥接层（与 client 并列），只允许依赖 protocol，因此直接调用 preload 暴露的
 // window.openbuddy.invoke，而不是经由 @openbuddy/client/ipc。
 interface InvokeBridge { invoke(command: string, payload?: unknown): Promise<unknown> }

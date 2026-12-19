@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Real-Electron end-to-end verification + screenshots (20261115-md §13).
 //
 // Starts the existing ui-explore driver (real Electron + the built dist-electron/main.js,

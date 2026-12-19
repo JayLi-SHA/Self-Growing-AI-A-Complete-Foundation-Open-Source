@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 
 const DRAFTS_KEY = "openbuddy.drafts";

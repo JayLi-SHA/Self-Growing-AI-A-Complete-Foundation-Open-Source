@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W2.5: an MCP tool that fails for lack of authorization asks the composer for a 连接 card.
 import { describe, expect, it } from "vitest";

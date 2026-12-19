@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* 20261130-buddy §8.2 / B0-2：SettingGroup / SettingRow，对齐 WorkBuddy 设置行实测值（§3）。
    组件样式先于全局样式表注入，选择器重复类名以压过 polish.css / grok.css 的 .pref-card / .pref-row。
    旧页面仍在用的 .pref-card / .pref-row / .settings-row 一并收口到同一组数值。 */

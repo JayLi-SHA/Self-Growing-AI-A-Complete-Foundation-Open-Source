@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Privacy Manifest (`.<applicationId>.privacy.json`)
 
 A WeChat mini program that touches user personal information cannot ship without a

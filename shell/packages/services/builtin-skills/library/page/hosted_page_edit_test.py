@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """P1 已有 Page 编辑聚合脚本纯函数测试。"""
 
 from __future__ import annotations

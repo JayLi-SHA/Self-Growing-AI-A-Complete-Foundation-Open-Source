@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 记忆导入与撤销 (20261130-buddy B3-8 / B3-9) wire types and payload rules.
  *

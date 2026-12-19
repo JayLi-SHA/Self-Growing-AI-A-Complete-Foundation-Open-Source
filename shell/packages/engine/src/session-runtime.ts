@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { AgentSession } from "@earendil-works/pi-coding-agent";
 import type { EngineContext } from "./engine-context.js";
 import type { PromptImages, QueueItem, SessionRunStatus, Slot } from "./types.js";

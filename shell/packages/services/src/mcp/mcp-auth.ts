@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createHash, randomUUID } from "node:crypto";
 import {
   startMcpSignIn,

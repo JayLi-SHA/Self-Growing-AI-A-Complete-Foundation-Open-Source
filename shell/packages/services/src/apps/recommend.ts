@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { BUILTIN_APP_ID } from "./builtin.js";
 import type { AppEntry } from "./manifest.js";
 

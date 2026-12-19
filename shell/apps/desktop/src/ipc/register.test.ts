@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 const mocks = vi.hoisted(() => ({ handle: vi.fn(), removeHandler: vi.fn(), save: vi.fn(), write: vi.fn() }));

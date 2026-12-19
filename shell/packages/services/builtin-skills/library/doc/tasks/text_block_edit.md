@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Plain text-block editing
 
 Scope: add / edit / move / delete plain `Paragraph`, `Heading`, list, and Todo blocks in an existing doc, direct appends, and batch text replace or delete.

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** models 域文案（zh-CN 默认，en-US 覆盖）。zh 与原中文逐字一致，键在 i18n/index.tsx 合并后全局唯一。 */
 export const modelsZh: Record<string, string> = {
   // 面板

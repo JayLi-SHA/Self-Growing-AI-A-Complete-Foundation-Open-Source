@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Sources behind a web tool (20261117-mobile.md F4).
  *

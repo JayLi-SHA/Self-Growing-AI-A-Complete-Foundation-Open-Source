@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Multiplexes HTTP and WebSocket traffic over the outbound WebSockets that
  * desktop agents keep open to the gateway. This is what lets a desktop behind

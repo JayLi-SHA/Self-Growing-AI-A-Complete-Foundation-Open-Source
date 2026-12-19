@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { parseFrontmatter } from "@earendil-works/pi-coding-agent";
 import { EXPERT_LIMITS, isExpertId, type ExpertDraft } from "@openbuddy/protocol/experts";
 import { ProtocolError } from "@openbuddy/protocol/errors";

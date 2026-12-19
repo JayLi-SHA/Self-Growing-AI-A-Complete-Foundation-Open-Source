@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Runs the desktop-bridge end-to-end check (scripts/e2e-desktop-bridge.ts).
  *

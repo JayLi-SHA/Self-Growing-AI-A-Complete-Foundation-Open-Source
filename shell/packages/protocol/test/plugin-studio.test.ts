@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import { PLUGIN_STUDIO_TEMPLATES, pluginStudioPayload } from "../src/plugin-studio";
 

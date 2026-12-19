@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Project grouping for the session list (20261117-mobile.md C5).
  *

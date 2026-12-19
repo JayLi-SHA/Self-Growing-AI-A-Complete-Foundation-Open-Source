@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 技术架构与验证
 
 > 本文从 README 下沉而来，面向想理解实现、参与共建或排查边界问题的读者。产品定位见 [根目录 README](../README.md)，功能可用性见 [功能状态总表](FEATURE-STATUS.md)。

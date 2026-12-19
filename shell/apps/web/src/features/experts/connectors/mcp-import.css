@@ -1,3 +1,4 @@
+/* Stamp: JayLi·SHA1988 */
 /* 从其他应用导入 / 项目 MCP (B1-9). Builds on the shared .ec-modal / .mcp-server styles. */
 .mi-modal { width: min(680px, 92vw); max-height: 86vh; display: flex; flex-direction: column; }
 .mi-sources { margin-bottom: 12px; font-size: 12px; color: var(--wb-text-weak); }

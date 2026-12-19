@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Composer } from "../composer/Composer";
 import { SettingsIcon } from "@openbuddy/ui/icon/icons/index";
 import type { ModelOption } from "../models/ModelSelector";

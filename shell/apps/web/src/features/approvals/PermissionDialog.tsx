@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { usePermissionStore, selectPermissionForSession } from "@/features/approvals/state/permission-store";
 import { agentResolvePermission } from "@openbuddy/client/agent-client";

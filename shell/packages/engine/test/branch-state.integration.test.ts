@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * Per-branch session state across moves inside the conversation tree (20261116-pii §5, W0.5,

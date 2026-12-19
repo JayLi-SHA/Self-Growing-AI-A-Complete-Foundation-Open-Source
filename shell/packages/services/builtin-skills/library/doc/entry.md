@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # doc — online doc task entry
 
 Handles reading, creating, editing, and revising library online docs (`kind=doc`). `kind=web/page`, `database`, `smh/drive` do not route here.

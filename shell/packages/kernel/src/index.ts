@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @openbuddy/kernel public API (20261115-md R2): ports the host implements, plus payload validators.
 export type { Emit, EventSink } from "./ports/events.js";
 export type { HostShell } from "./ports/shell.js";

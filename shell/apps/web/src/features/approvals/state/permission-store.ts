@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import type { PermissionRequest } from "@openbuddy/protocol/dto";
 

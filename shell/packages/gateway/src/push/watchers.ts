@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * One session watcher per computer that has somewhere to deliver.
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { copyText } from "@openbuddy/platform/clipboard";
 import { openLightbox } from "@openbuddy/ui/ImageLightbox";

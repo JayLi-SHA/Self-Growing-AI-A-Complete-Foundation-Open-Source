@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """@人授权/通知链路的纯函数单测：不访问网络，HTTP 全部打桩。
 
 覆盖四块判定逻辑：

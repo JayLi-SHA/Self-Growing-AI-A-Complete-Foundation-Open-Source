@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 export type ThinkingLevel = 'off' | 'minimal' | 'low' | 'medium' | 'high' | 'xhigh' | 'max';
 export interface ModelIdentity { providerId: string; modelId: string; modelKey: string }
 export interface ModelState extends ModelIdentity { sessionId: string; thinkingLevel: ThinkingLevel; availableThinkingLevels: ThinkingLevel[] }

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # WeChat Mini Program · Virtual Payment Guard & SDK Contract
 
 Use this reference only when the request is about WeChat virtual payment (xpay) capabilities in a

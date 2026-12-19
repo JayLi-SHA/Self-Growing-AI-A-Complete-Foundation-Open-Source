@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // The only memory command still deferred (pii §3.3: memory_flush is not planned — memory is
 // plain files on disk, nothing to flush). Kept so existing importers keep compiling.
 import { invoke } from "../../ipc";

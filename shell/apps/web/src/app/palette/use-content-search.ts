@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useRef, useState } from "react";
 import { sessionSearch } from "@openbuddy/client/api/session";
 import type { SessionSearchHit } from "@openbuddy/protocol/search";

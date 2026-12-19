@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** Host shell port (moved from services/files `DesktopShell`, R2). Desktop: Electron's `shell`. */
 export interface HostShell {
   openPath(path: string): Promise<string>;

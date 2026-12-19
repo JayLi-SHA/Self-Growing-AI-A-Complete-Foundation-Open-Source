@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """List drive-file history versions by node ID with marker pagination."""
 
 from __future__ import annotations

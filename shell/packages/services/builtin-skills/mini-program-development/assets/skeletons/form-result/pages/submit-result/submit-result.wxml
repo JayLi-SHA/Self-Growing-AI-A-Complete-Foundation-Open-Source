@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 <view class="page">
     <view class="result-card">
         <view class="result-icon {{status === 'success' ? 'result-icon-success' : 'result-icon-fail'}}">

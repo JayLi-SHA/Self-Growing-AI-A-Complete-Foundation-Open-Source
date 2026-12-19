@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Design tokens for the phone (20261115-mobile.md §4.3).
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { parseSessionEntries, type SessionInfo } from "@earendil-works/pi-coding-agent";
 import { readdir, readFile, stat } from "node:fs/promises";
 import { join } from "node:path";

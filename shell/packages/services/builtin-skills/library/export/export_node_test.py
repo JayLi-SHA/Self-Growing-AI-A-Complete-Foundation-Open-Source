@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """export_node 纯函数单测：类型映射、文件名、落盘路径、轮询终态、下载目的地校验。不访问网络。"""
 
 from __future__ import annotations

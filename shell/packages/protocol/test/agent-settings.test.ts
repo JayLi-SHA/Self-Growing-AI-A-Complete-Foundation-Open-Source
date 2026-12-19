@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { validateCommandPayload } from "../src/contract";

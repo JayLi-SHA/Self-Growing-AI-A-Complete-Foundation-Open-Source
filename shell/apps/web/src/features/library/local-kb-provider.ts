@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 import type { KbEntry, KbProvider } from "./knowledge-base";
 import { readZip } from "../../shared/lib/files/zip-reader";

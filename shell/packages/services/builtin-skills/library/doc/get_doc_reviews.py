@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 doc/get_doc_reviews.py —— 读取资料库在线文档为带审阅摘要的 content。
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 端到端冒烟测试:模拟用户从 Sidebar 进入知识库,并搜索 docx/pptx/xlsx 笔记的完整路径。
  *

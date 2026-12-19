@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * In-chat find highlighting (U3.5) with the CSS Custom Highlight API: the matches inside the
  * current hit's message are painted without touching the Markdown DOM, and the first one is

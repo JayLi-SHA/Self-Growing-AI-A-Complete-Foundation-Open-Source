@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { Ref } from "react";
 import type { MarkdownConfig } from "@openbuddy/markdown";
 import type { ChatNode } from "@openbuddy/chat-core/turns";

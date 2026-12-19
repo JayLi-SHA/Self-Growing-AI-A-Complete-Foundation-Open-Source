@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { TrustedExtensionsPanel } from "./TrustedExtensionsPanel";
 import { CapabilityPacksPanel } from "./CapabilityPacksPanel";
 import { useCallback, useEffect, useState } from "react";

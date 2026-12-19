@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Builds the push providers a gateway actually has credentials for.
  *

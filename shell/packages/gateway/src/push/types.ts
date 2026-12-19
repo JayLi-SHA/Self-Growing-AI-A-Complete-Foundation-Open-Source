@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Push notifications, as a protocol the rest of the gateway speaks.
  *

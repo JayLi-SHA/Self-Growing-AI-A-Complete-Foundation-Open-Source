@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { text } from "@openbuddy/services/settings/settings";
 import type { MemoryScope } from "@openbuddy/services/memory/memory";
 import { importPrompt } from "@openbuddy/services/memory/memory-import";

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 估值与定价（valuation-pricing）
 
 > **何时参考**：用户问"贵不贵 / PE 多少 / 估值 / 是否高估 / 重估空间 / 杀估值风险 / DCF / PEG / PB / 同行估值对比"。

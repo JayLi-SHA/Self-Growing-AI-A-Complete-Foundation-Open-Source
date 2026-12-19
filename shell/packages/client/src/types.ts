@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Client-side wire types that are not in @openbuddy/protocol/dto yet.
 // QuestionRequest / UiDismissReason are the agent://ui-request and agent://ui-dismiss payloads; they used to live in
 // apps/web/src/features/approvals/state/question-store.ts, which made the client import the web layer.

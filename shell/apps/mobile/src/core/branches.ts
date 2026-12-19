@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Branches and checkpoints, phone side (20261115-mobile.md §4.2 P2).
  *

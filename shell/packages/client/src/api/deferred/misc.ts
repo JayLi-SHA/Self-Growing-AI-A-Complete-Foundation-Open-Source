@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Deferred (20261115-md Appendix B, 其他): session_fork, prompt_history, toggle_plan_mode, internal_reload,
 // inspiration_generate, web_search_config_get / save. Not in the protocol COMMANDS list.
 // session_search is implemented (pii W1.4); its wrapper moved to ../session.ts with the same name and arguments.

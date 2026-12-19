@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # filing — Organize flow
 
 Runs when the user asks to organize / tidy / archive a space (整理目录、归档散落文件、清理根目录). It builds a clean directory tree and writes the convention file that creation-time routing (`entry.md`) reads — this flow is its single writer; every other chain is read-only.

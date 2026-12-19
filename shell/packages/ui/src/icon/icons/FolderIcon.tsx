@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Folder } from "lucide-react";
 import { createIcon } from "../Icon";
 

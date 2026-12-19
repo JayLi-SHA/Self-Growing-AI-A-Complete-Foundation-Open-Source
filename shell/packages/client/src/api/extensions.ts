@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `extensions` module: agent_extensions_list / inspect / add / remove / set_enabled.
 // 扩展中心 (pii W2.6): `list` also reports what each path registers and where it failed to load.
 import type {

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Event subscription: agent://… and app://… events from the host, fanned out to typed handlers.
 import type { ConnectorNeededEvent, McpAuthAttempt, PermissionRequest, PromptComplete, SessionSummaryEvent, SessionUpdate, TurnErrorEvent } from "@openbuddy/protocol/dto";
 import type { SessionModelState } from "@openbuddy/protocol/agent-settings";

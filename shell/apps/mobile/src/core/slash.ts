@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Slash commands (20261117-mobile.md D4).
  *

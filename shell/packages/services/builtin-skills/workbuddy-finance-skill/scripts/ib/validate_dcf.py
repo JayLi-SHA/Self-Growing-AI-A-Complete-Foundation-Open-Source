@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """
 DCF Model Validation Script
 Validates Excel DCF models for formula errors and common DCF mistakes

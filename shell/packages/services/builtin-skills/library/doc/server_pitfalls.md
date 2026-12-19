@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Submission boundaries
 
 When to read: a component passed local validation but the real submission fails to parse, a container block degenerates to plain text, or a submission times out (524) / lands partially.

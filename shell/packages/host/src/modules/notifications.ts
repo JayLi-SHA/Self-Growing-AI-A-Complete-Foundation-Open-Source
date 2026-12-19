@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { text } from "@openbuddy/services/settings/settings";
 import { NotifyChannelsService } from "@openbuddy/services/notifications/channels";
 import type { NotifyChannelDraft } from "@openbuddy/protocol/notifications";

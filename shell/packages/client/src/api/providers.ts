@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `providers` module: providers_*, agent_auth_status, account_get_api_key / account_set_api_key.
 import { invoke } from "../ipc";
 import type { AuthStatus } from "./session";

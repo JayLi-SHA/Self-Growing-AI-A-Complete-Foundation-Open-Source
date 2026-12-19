@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // OpenBuddy UI exploration driver (adapted from apps/desktop/scripts/electron-ui-check.mjs).
 // - launches real Electron 45 + dist-electron/main.js via a temp bootstrap with an isolated userData profile
 // - runs a local OpenAI-compatible SSE fixture (no real keys)

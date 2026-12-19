@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 安装来源记录与回滚的真实链路 (2026-11-27 U6)。

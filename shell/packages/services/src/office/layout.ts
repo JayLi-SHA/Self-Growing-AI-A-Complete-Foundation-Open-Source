@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Slide geometry, theme palettes and text-fit estimates shared by the PPTX exporter (index.ts) and the
  * workbench deck preview (D-3: the preview measures with the same numbers the export uses).

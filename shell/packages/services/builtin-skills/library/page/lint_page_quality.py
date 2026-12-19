@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """mindx-page skill：lint HTML 产物质量（报错 / 性能 / 安全 / 体验）。
 
 用法：

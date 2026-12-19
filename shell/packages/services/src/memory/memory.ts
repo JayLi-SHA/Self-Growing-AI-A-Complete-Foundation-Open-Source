@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { appendFile, mkdir, readFile, readdir, rename, rm, stat, writeFile } from "node:fs/promises";
 import type { Dirent } from "node:fs";
 import { dirname, join, relative, sep } from "node:path";

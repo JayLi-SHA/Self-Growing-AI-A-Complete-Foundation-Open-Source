@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Pi compatibility matrix gate (B1a): the record must match the SDK actually installed,
 // and every entry must state how it was verified (or why it is market-only).
 import { readFileSync } from "node:fs";

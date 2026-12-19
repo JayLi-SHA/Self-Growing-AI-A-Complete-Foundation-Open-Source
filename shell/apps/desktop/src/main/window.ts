@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { dialog, shell, type BrowserWindow } from 'electron';
 
 export function external(url: string): void {

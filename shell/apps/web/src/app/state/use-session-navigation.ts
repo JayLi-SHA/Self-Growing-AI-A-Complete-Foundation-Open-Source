@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { parseArtifactRoute } from "@/shared/state/artifact-window-route";
 import { useSessionsStore } from "@/features/sessions/state/sessions-store";

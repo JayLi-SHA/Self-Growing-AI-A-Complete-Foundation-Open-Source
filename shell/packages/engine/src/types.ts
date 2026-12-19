@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { AgentSession } from "@earendil-works/pi-coding-agent";
 
 /** 做一做 / 想一想 / 问一问 (20261115-ui §5.8): plan and ask only get read-only tools. */

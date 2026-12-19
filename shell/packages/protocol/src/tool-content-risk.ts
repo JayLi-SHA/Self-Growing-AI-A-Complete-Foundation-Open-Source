@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 工具内容注入审查 (G2-7)：`agent://tool-content-risk` 的载荷。
  *

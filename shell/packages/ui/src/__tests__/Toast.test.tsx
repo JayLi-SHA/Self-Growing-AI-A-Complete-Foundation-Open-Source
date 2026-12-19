@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, it, expect } from "vitest";
 import { render, screen } from "@testing-library/react";
 import { Toast } from "../Toast";

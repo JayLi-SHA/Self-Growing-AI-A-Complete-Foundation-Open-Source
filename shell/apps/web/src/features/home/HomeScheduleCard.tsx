@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { automationsSetStatus, automationsSnapshot } from "@openbuddy/client/api/automations";
 import type { Automation } from "@openbuddy/protocol/dto";

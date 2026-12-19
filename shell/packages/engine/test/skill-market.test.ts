@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // B1c: market skills install into <pi>/skills, export a ZIP, toggle and roll back through IPC.
 import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";

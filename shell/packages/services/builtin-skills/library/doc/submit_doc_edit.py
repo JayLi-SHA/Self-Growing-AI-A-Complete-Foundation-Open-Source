@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 doc/submit_doc_edit.py —— 直接编辑资料库在线文档（不走审阅/修订模式）。
 

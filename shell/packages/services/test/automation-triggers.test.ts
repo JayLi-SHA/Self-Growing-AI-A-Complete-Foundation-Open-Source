@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 文件触发 (pii W4.7): the watcher finds file changes (debounced) and injects the content.
 import { afterEach, describe, expect, it, vi } from "vitest";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 自我进化 (20261130-buddy §6.3 / §6.4) wire types and payload rules.
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState, type ComponentProps, type ReactNode } from "react";
 import type { FinanceCard, FinanceCardKind, FinanceTone } from "@openbuddy/chat-core/finance-card";
 import type { ExtensionPackagePreview } from "@openbuddy/protocol/extensions";

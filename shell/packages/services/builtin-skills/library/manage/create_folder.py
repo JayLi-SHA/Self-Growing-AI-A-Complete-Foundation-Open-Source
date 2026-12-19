@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """manage/create_folder.py —— 在资料库中创建一个空文件夹（纯容器目录节点）。
 
 

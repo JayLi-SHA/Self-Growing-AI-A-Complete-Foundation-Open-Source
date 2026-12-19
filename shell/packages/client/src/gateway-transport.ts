@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * GatewayTransport (20261115-mobile.md §4.2): the `Transport` contract over a
  * gateway HTTPS/SSE link, for phone-shaped hosts that have no Electron bridge.

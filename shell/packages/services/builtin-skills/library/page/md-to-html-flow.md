@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # One-Click Beautify: Non-HTML Node → HTML Node (Mounted Under the Source Node)
 
 > **Responsibility**: turn a **non-html node** in the library into a single visual html page, mounted as a **child node of the source node**. Routed by the source node's `kind`:

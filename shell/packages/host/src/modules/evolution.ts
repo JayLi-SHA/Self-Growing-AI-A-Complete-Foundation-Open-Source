@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { dirname } from "node:path";
 import type { EvolutionCandidateKind, EvolutionCandidateStatus, EvolutionSignalInput } from "@openbuddy/protocol/evolution";
 import { signalStore } from "@openbuddy/services/evolution/signals";

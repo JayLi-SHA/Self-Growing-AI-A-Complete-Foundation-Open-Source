@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 
 import { useEffect, useState } from "react";
 import { ShieldCheckIcon, ShieldAlertIcon } from "@openbuddy/ui/icon/icons/index";

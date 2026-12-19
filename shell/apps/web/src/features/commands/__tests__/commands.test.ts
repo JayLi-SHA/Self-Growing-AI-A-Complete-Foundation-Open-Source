@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it, vi } from "vitest";
 import { buildCommands, filterCommands, type CommandContext } from "../commands";
 import { SHORTCUTS } from "@/shared/lib/shortcuts";

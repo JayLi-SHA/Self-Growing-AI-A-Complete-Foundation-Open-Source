@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Chat launchers for the app shell: expert pick, Discover wizard, project entry and
 // in-project conversation. Extracted from App.tsx (B0-5) so the shell stays within budget.
 // All stores are module singletons; the few shell-local values arrive via deps.

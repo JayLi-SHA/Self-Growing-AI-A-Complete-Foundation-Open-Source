@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { createReadStream } from 'node:fs';
 import { realpath, stat } from 'node:fs/promises';
 import { extname, isAbsolute, relative } from 'node:path';

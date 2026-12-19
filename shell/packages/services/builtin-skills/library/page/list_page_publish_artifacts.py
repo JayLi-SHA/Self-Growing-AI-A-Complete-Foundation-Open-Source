@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 page/list_page_publish_artifacts.py —— 查询已发布 Page 的发布态产物列表
 

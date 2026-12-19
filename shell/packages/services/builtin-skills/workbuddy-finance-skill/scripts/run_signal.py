@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """Unified CLI for workbuddy-finance-skill signal scripts.
 
 Examples:

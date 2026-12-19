@@ -2,6 +2,7 @@
 name: buddy-multimodal-generation
 description: Generate 3D models or apply template-based image-to-video effects. Use ImageGen for image generation and VideoGen for general video generation.
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Multimodal Creation and Processing
 

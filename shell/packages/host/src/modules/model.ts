@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { object, text, unsupported } from "@openbuddy/services/settings/settings";
 import { validateThinkingLevel } from "@openbuddy/engine/pi-engine";
 import { modelKey } from "@openbuddy/services/providers/providers";

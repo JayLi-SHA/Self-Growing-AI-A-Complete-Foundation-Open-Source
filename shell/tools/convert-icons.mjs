@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * Convert WorkBuddy decompiled Icon components to clean TypeScript/React.
  *

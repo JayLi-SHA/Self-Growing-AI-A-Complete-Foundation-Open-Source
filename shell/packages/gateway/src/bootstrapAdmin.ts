@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Creating the first administrator.
  *

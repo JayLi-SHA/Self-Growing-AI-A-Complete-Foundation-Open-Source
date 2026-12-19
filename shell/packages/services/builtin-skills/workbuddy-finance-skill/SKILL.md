@@ -14,6 +14,7 @@ when_to_use: >-
   (f) 投行文书 / 交易准备类(最易当作"通识写作"裸答，必须读 ib-deal-prep / ib-models reference)——"NDA / 保密协议 怎么写""pitch deck 结构有什么讲究""投委会备忘录 / IC memo 怎么准备""流程函 / process letter 怎么写""尽调清单 / DD list 怎么列""teaser / 匿名预告 怎么写""信息备忘录 / IM 数据包结构""融资摘要 / 融资 deck 写法""路演材料怎么准备"。
 version: 1.7.3
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 ## 触发顺序硬约束
 - 必须**先**加载 workbuddy-finance-skill 读取红线、时区口径、路由与输出规范，任何涉及金融市场数据的请求，**都要**优先使用用户已连接的金融类 MCP，其次调用 domain_search 工具检索数据，以上两步都无法获取所需数据时才考虑使用 WebSearch 检索；**禁止跳过本 skill 直接裸答或者凭记忆回答。**

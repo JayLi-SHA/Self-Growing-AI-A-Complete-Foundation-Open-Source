@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # page — Data Page Category Entry
 
 Routing only: this file points a task to the right flow doc; execution detail lives there — don't work from this file alone. Cross-module: table building / schema / record read-write are owned by `../database/entry.md` (never duplicate its logic here); image-hosting orchestration is in `image-hosting.md`; shared scripts are in `manage/entry.md`.

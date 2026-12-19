@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 结构化日志 (O1): JSONL by day, size rotation, 7-day retention, and redaction before anything
  * touches disk. The main process owns one instance; renderer logs arrive through console-message.

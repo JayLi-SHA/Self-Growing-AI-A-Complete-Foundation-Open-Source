@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * A folded reasoning block (20261115-mobile.md §4.3).
  *

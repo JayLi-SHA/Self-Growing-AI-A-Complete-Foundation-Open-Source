@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # image-hosting — Image Hosting (mandatory precondition for online HTML delivery)
 
 > **Scope**: HTML entering the platform through `import-flow.md`, plus image references added or replaced by an `edit-flow.md` transaction. A new import has no trusted baseline, so its complete final HTML is checked. An existing Page edit has a transaction baseline, so only image-reference deltas introduced by this round are checked and hosted.

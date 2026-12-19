@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Electron + Pi 发布前检查
 
 以下为待验证事项，不表示已经发布或完成公证。当前路线图见 `docs/plan/20261130-buddy.md`（B0–B5）。

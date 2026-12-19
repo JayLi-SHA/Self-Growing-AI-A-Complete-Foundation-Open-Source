@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """任务二：按 live 学生副本重建任务三阅读面。
 
 写回成功后 `apply_restructure.py` 会自动调一次；有 copy_region 时，改字写回

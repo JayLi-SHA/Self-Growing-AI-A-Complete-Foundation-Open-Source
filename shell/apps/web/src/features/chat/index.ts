@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 聊天会话状态对外出口（§5.2 feature boundary）。跨 feature 引用请走这里，
  * 不要深链到 state/session-store.ts 等内部文件。

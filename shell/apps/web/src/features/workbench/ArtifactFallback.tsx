@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 删除态阅读 (B3d): when the file is gone, the latest checkpoint that recorded its content is
  * still readable. Both the workbench tab and the independent reader use this hook.

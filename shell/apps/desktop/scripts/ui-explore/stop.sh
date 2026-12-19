@@ -1,4 +1,5 @@
 #!/bin/bash
+# Stamp: JayLi·SHA1988
 RUN_DIR=${RUN_DIR:-${TMPDIR:-/tmp}/openbuddy-ui-explore}
 PORT=${CONTROL_PORT:-47123}
 curl -s --max-time 20 -X POST --data-binary 'await app?.close().catch(()=>{}); setTimeout(()=>process.exit(0),200); return "bye"' http://127.0.0.1:$PORT/ ; echo

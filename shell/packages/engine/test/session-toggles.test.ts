@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 通用会话开关表 (20261130-buddy B1-11)：本会话关掉技能/插件，下一回合即不可用，其他会话不受影响。
 import { afterEach, describe, expect, it } from "vitest";

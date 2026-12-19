@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState, type RefObject } from "react";
 import { copyText } from "@openbuddy/platform/clipboard";
 import { useStableCallback } from "./hooks";

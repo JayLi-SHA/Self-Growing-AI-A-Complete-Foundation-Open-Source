@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/services
 
 Node 业务服务：settings / providers / mcp(+oauth) / skills / files / preview。不依赖 electron。

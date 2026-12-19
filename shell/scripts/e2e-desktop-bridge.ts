@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * End-to-end check of the desktop's own PiBridge (20261115-mobile.md Phase 2.6).
  *

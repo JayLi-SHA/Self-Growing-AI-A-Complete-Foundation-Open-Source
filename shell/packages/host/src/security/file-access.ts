@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { constants, type Stats } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { open, realpath, stat } from 'node:fs/promises';

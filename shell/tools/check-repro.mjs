@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // A5: reproducible-build check — hash dist/ + dist-electron/, rebuild, compare.
 //
 // Usage: node tools/check-repro.mjs [--no-build]

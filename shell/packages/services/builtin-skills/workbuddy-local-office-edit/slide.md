@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # slide（本地 PPT 类）编辑接口
 
 上级：[SKILL.md](./SKILL.md)。工具名带 `slide_` 前缀。

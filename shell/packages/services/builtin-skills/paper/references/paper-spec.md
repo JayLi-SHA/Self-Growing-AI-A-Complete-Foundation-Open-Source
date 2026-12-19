@@ -1,6 +1,7 @@
 ---
 description: "paper_spec.json 骨架：定义论文规范、组成部分、角色、模板绑定与版面要求的归属。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # paper_spec.json
 

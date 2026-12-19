@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** mail 域文案（zh-CN 默认，en-US 覆盖）。 */
 export const mailZh: Record<string, string> = {
   "mail.title": "智能体邮箱（通知中心）",

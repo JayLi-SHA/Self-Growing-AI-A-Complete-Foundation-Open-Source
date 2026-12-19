@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """paper_spec.json 校验器。
 
 这是任务一「准备规范」的硬性退出门禁：三个任务通常跑在同一个会话里，

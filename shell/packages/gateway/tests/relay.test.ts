@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { afterEach, describe, expect, test } from 'bun:test'
 
 import { createDeviceRelay, isRelayablePath } from '../src/relay/deviceRelay.js'

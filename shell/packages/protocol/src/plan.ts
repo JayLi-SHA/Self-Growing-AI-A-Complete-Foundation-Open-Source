@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Task plan (20261116-pii W3.1–W3.3). The model records the steps of a task with the built-in
  * `ob_todo` tool; the full list is stored in each tool result's `details`, so the plan of any

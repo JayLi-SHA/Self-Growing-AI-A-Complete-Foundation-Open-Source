@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Several desktops on one phone (20261117-mobile.md E3).
  *

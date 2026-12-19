@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { McpIcon, CloseIcon } from "@openbuddy/ui/icon/icons/index";
 import { agentSend, mcpAuthTrigger } from "@openbuddy/client/agent-client";

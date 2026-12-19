@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { MarkdownConfig, PathType } from "./types";
 // Host capabilities (open, stat, files, dialogs) are injected by the app (20261115-md R6).
 import { getMarkdownHost } from "./host";

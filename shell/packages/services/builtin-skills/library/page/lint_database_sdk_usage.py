@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """mindx-page skill：lint HTML database SDK usage（用法与输出协议见 data-page-flow.md 第二道）。"""
 
 from __future__ import annotations

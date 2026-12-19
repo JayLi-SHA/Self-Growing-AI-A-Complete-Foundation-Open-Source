@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 20261116-pii W1.1: branch switcher ‹1/2› on real Pi sessions (SessionManager tree + navigateTree).
 import { afterEach, describe, expect, it } from "vitest";

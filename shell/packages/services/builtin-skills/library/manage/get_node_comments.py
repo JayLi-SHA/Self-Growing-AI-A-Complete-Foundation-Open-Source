@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """
 manage/get_node_comments.py —— 拉取资料库节点的普通用户评论（kind=comment）。
 

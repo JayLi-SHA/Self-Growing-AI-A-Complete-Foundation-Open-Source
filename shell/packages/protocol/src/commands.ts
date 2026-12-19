@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 export const COMMANDS = [
   'agent_init', 'agent_send', 'agent_cancel', 'agent_shutdown', 'agent_auth_status',
   'agent_new_session', 'agent_load_session', 'agent_list_sessions', 'agent_delete_session',

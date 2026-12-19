@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 export * from "./agent-settings.js";
 export * from "./artifacts.js";
 export * from "./checkpoints.js";

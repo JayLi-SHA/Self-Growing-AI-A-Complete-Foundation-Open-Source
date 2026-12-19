@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 const { contextBridge, ipcRenderer, webUtils } = require('electron');
 // Generated from the shared contract by build-electron.mjs.
 const commands = new Set(/* COMMANDS */ []);

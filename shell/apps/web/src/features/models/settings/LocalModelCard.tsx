@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { Loader2, RefreshCw, Save, Cpu } from "@/shared/icons/lucide";
 import { providersLocalGet, providersLocalProbe, providersLocalSet } from "@openbuddy/client/agent-client";

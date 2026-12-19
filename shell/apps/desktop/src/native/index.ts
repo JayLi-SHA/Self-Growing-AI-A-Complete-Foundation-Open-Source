@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * What apps/desktop serves itself rather than the host (20261115-md §5.3 `native`), reported to
  * clients through `host_capabilities`. apps/desktop/test/native-commands.test.ts keeps this list

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Auth · Manage Providers and Inspect End Users
 
 Use this reference when the user is operating the **WorkBuddy cloud-service management page** for

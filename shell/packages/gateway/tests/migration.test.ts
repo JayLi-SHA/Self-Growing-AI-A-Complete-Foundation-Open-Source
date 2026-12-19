@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Database } from 'bun:sqlite'
 import { afterEach, describe, expect, test } from 'bun:test'
 import { mkdtempSync, rmSync } from 'node:fs'

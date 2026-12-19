@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 

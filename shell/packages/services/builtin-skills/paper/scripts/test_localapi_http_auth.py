@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """localapi_http 凭据投递的负向测试（authnz.bypass.trusted_header 回归防护）。
 

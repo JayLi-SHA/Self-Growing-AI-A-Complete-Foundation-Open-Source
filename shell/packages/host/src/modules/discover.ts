@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { dirname } from "node:path";
 import { RECOMMEND_KINDS, recommendKey, type RecommendKind } from "@openbuddy/protocol/discover";
 import { PluginCreator } from "@openbuddy/services/plugins/creator";

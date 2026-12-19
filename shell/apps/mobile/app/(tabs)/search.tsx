@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Search (20261115-mobile.md §4.2 P2, §4.3).
  *

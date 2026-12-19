@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * #8: content-aware rewrite of a deck before pagination, so analysis decks read like the sample reports
  * instead of a run of tables. Pure and browser-safe; pages.ts applies it, so the workbench preview and the

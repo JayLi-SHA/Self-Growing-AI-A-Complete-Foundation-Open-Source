@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { createSettings } from "@openbuddy/services/settings/settings";
 import type { PiEngine } from "@openbuddy/engine/pi-engine";
 import type { PluginService } from "@openbuddy/services/plugins/service";

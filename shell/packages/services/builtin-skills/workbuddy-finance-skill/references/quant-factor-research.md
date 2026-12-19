@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 因子研究（quant-factor-research）
 
 > **何时参考**：用户问"动量因子 / 价值因子 / 多因子选股 / IC / IR / 因子有效性 / 怎么验证因子"。

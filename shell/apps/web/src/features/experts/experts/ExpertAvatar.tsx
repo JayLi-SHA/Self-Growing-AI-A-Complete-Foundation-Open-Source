@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { ThumbImg } from "../../../shared/ui/ThumbImg";
 
 /** Soft tile palette, picked from the expert id so a card keeps its color. */

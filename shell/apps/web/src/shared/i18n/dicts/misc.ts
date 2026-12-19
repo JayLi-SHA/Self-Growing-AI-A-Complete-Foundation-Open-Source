@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** misc 域文案（zh-CN 默认，en-US 覆盖）：记忆 / 个性化 / 快捷键 / 帮助与反馈。 */
 export const miscZh: Record<string, string> = {
   // ---------- 记忆 ----------

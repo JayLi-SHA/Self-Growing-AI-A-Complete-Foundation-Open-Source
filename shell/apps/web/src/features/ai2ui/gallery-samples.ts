@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * §8 M2-8 AI2UI 画廊示例数据（fixture）。
  *

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Data modeling — entity boundaries before schema creation
 
 Use this gate before creating tables, generating CSV files, or designing CSV-backed Pages. A table owns one schema and one kind of record.

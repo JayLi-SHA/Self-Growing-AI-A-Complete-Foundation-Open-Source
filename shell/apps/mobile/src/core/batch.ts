@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Multi-select session operations (20261117-mobile.md C4).
  *

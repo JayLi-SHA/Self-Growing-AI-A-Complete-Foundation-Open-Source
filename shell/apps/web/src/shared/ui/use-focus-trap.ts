@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 焦点陷阱 (B4): while a modal is open, Tab / Shift+Tab cycle inside it and closing restores
  * focus to the element that opened it. Used by 设备码授权、分享、技能详情、链接导入.

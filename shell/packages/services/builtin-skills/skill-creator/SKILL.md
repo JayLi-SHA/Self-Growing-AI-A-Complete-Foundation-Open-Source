@@ -5,6 +5,7 @@ license: Complete terms in LICENSE.txt
 allowed-tools:
 disable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Skill Creator
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';

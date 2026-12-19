@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/web
 
 React 渲染层应用：app 壳 + features 切片 + shared。桌面加载其构建产物，SaaS 可直接托管。

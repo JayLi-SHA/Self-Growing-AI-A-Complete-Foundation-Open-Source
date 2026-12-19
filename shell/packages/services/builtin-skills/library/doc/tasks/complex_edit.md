@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Complex components and structural editing
 
 Scope: non-basic components in an existing doc, or changing block type, children, block-level attributes, Code content/language, or Mermaid source. Tables go to `table_edit.md`.

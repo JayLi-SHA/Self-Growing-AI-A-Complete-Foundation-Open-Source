@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # create-branch — Create Branch · No HTML (database-first, Agent writes the HTML)
 
 Entry conditions and the pre-dispatch gate are in `data-page-flow.md`. In this file, §1.x refers to sections of `canonical-schema.md`; SDK templates live in `sdk-templates.md`; uploads always go through `import-flow.md`. You do NOT need `modify-branch.md` on this branch — it governs retrofitting an existing HTML only.

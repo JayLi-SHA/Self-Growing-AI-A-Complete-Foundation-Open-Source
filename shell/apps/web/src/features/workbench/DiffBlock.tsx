@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo } from "react";
 import { computeUnifiedDiff, summarizeDiff } from "@openbuddy/chat-core/unified-diff";
 

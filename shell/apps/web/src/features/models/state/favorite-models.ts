@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { create } from "zustand";
 import { settingsAgentGet, settingsAgentSet } from "@openbuddy/client/agent-client";
 

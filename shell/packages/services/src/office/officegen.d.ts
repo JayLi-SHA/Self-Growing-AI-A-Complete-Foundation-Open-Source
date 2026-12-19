@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 declare module "officegen" {
   import type { Writable } from "node:stream";
 

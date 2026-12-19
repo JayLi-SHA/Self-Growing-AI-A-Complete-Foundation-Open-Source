@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The bridge server (20261115-mobile.md §3.1): the OpenBuddy IPC contract over
  * HTTP + SSE, shaped so the gateway's existing HTTP tunnel forwards it

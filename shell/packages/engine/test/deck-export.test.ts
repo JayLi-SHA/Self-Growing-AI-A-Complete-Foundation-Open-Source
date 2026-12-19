@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // D-6: the chat deck card exports a `.deck.json` through ob_pptx / ob_docx / ob_xlsx (checkpointed artifacts).
 import { existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs";

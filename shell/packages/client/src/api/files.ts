@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `files` module: open_url, open_path, list_dir, plus the ob-preview:// URL helper. (read_text_file, write_text_file,
 // read_file_base64, path_stat, reveal_in_folder and browse_directory have no wrapper yet; callers still use ipc.invoke directly.)
 import type { FileSearchResult } from "@openbuddy/protocol/files-search";

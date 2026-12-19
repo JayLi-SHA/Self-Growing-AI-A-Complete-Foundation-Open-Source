@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** 选中回答文字 → 浮动工具条的位置与文本 (plan 20261124 G1-22). */
 export interface AnswerSelection {
   text: string;

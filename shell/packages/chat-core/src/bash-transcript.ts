@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * `!command` rows in the transcript (20261116-pii W1.2). The engine streams a run as
  * `bash_execution_start` → `bash_execution_update`* → `bash_execution_end`; replayed history has

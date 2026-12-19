@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `skills` module: skills_list / add / remove / toggle, commands_list.
 import type { ClaudeSkillImportResult, SkillExportResult, SkillInfo, SkillInstallResult, SlashCommand } from "@openbuddy/protocol/dto";
 import { invoke } from "../ipc";

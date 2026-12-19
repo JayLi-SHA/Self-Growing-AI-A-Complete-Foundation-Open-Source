@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 # Copyright (c) 2026, Tencent Inc.
 """文档快照库（无 CLI）：拉全文、查询快照、把快照整理成 profile。
 

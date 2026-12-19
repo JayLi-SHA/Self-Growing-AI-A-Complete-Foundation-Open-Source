@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';

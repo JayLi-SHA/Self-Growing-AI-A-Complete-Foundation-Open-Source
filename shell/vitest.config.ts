@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { defineConfig, configDefaults } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import path from "node:path";

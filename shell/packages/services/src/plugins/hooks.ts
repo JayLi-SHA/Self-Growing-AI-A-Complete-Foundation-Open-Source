@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { spawn } from "node:child_process";
 import { appendFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { GatewayConfig } from './config.js'
 import { LEGACY_ROUTE, type AgentHub } from './relay/hub.js'
 import type { DeviceRow } from './store.js'

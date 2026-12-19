@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { forwardRef } from "react";
 import { createIcon } from "../Icon";
 

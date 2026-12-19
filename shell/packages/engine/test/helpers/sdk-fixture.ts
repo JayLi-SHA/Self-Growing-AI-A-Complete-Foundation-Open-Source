@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Shared harness for engine tests that drive real Pi sessions (real SessionManager / AgentSession)
 // against a local OpenAI-compatible SSE fixture model. No network, no real keys.
 import { mkdtemp, rm } from "node:fs/promises";

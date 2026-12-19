@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """模型阅读面生成（库，无 CLI）。
 
 新 skill 对外的三份产物都在这里生成，一处定义、一处实现：

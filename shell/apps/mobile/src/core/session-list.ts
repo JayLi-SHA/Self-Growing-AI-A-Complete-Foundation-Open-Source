@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Normalising `agent_list_sessions` (20261115-mobile.md §4.2, v3 C5).
  *

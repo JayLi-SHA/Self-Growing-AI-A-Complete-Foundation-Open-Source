@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 把 UpUp 打进 `vendor/upup`，随安装包分发（计划 20261130-cy §7 P0-1）。
  *

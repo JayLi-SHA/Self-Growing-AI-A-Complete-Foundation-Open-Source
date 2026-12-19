@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # OpenBuddy 中文文档
 
 **让每个人都能拥有自己的 Buddy。** 本地优先的桌面 AI 工作台——你的 Buddy、你的数据、你的钥匙。

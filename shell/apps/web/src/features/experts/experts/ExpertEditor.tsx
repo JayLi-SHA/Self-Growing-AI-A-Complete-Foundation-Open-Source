@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 专家编辑器 (20261116-pii W2.3): create / edit / duplicate one of 我的专家. This is the old
  * AssistantsPanel `CreateColleagueDialog` folded into the experts flow — same dialog shell and

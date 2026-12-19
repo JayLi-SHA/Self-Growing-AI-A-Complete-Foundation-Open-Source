@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 const MAX_REPEAT = 200;
 
 /**

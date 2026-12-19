@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 用量配额面板 —— weixinpay 计费替代的 UI。
  *

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Exact fixed-point arithmetic for sankey sums (no float rounding). Split out of diagram.ts to keep
  * that module within the line budget; pure and browser-safe.

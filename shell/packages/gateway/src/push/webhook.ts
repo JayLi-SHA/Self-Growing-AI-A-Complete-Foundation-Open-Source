@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Webhook push: POST the notification as JSON to a URL the operator controls.
  *

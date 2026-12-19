@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useState } from "react";
 import { pluginsRetireLegacy, pluginsRetryMigration, type PluginMigrationStatus } from "@openbuddy/client/agent-client";
 import { t } from "@/shared/i18n";

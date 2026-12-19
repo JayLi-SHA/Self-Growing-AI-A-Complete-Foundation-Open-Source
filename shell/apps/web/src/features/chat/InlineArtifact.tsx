@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useState } from "react";
 import type { ArtifactInfo, CheckpointRecord } from "@openbuddy/client/agent-client";
 import { checkpointList, checkpointRead, previewUrl } from "@openbuddy/client/agent-client";

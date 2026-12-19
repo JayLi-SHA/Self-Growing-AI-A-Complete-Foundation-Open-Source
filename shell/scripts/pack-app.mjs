@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * 打 OpenBuddy 标准应用包 `.obapp`（20261130-upup-dynamic）。发版机运行，产物供用户「从文件安装应用」。
  *

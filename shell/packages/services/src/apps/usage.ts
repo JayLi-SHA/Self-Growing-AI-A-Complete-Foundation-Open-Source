@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { JsonStore } from "../settings/settings.js";
 import { join } from "node:path";
 import { installKey } from "./install-state.js";

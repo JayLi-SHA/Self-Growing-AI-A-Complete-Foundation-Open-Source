@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { join } from 'node:path'
 
 import { randomToken } from './credentials.js'

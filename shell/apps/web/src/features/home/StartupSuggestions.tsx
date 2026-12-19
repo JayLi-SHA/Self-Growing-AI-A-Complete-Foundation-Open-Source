@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { LucideIcon } from "@/shared/icons/lucide";
 import "./startup-suggestions.css";
 

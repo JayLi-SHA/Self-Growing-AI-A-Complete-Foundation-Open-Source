@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // Static and local-dir market catalogs (connector / skill / unified / expert). Split out of dto.ts
 // (B0-5) to keep it within the size budget. Re-exported by dto.ts, so the public surface is unchanged.
 // ---------- connector marketplace (read live from a local data dir) ----------

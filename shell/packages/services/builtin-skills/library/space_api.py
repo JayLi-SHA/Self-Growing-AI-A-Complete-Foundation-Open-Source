@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Stamp: JayLi·SHA1988
 """Call one SpaceEngine agent API using the packaged apispec manifest."""
 
 from __future__ import annotations

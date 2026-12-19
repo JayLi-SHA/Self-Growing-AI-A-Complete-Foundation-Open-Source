@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * AutomationTemplateGrid — 自动化任务模版网格（compact 变体）。
  *

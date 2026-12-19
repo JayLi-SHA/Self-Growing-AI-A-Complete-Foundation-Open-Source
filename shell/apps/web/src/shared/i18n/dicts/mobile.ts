@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** mobile 域文案（zh-CN 默认，en-US 覆盖）。键在 i18n/index.tsx 合并后全局唯一。 */
 export const mobileZh: Record<string, string> = {
   "mobile.title": "手机接入",

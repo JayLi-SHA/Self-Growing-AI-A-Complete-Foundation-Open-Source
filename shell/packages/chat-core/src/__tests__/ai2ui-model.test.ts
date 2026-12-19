@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { describe, expect, it } from "vitest";
 import type { Ai2uiSurface } from "@openbuddy/protocol/ai2ui";
 import { ai2uiToMarkdown } from "../ai2ui/markdown";

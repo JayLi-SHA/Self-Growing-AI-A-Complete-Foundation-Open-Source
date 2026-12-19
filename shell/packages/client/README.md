@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # @openbuddy/client
 
 渲染层客户端：Electron 桥封装（ipc）与按命令封装的 API（agent-client）。

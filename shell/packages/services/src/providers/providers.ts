@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { computeAuthStatus, isKeylessProvider } from "./auth-status.js";
 import { ModelRuntime } from "@earendil-works/pi-coding-agent";
 import { join } from "node:path";

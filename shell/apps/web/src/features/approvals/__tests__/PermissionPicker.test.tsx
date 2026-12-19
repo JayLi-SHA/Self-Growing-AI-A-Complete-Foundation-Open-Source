@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { beforeEach, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { permissionModeSet } from "@openbuddy/client/agent-client";

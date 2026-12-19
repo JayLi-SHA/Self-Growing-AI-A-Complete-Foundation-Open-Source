@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState } from "react";
 import { History } from "@/shared/icons/lucide";
 import type { ChatMessage } from "@/features/chat/state/session-store";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useMemo, useState } from "react";
 import { deckExport } from "@openbuddy/client/agent-client";
 import { deckSidecarFor, parseDeckSpec, useDeckSidecar, type DeckSpec } from "../workbench";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The automations path, end to end: phone → gateway → PiBridge → host handler.
  * Proves the mobile surface can read the schedule and trigger a task.

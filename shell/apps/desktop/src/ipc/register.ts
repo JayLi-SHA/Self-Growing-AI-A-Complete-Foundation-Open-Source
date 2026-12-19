@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { ipcMain, nativeImage, type BrowserWindow } from 'electron';
 import { isCommand, validateCommandPayload, type CommandHandlers, type AttachmentReference } from '@openbuddy/protocol/contract';
 import { FileAccess } from '@openbuddy/host/security/file-access';

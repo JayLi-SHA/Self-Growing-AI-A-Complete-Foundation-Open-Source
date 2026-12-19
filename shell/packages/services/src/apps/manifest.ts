@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { readAppPackageMarker } from "./app-package.js";

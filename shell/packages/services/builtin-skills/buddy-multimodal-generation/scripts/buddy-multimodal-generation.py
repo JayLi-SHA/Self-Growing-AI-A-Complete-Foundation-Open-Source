@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """Generate 3D models and apply template-based image-to-video effects."""
 
 import argparse

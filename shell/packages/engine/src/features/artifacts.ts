@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { collectArtifacts } from "../artifacts/collect.js";
 import type { EngineContext } from "../engine-context.js";
 

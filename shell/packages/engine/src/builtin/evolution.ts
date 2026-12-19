@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { basename, dirname, sep } from "node:path";
 import type { ExtensionContext, ExtensionFactory } from "@earendil-works/pi-coding-agent";
 import type { EvolutionSignalRefs } from "@openbuddy/protocol/evolution";

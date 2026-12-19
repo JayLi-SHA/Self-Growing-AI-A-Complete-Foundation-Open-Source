@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Pairing (20261115-mobile.md §4.4, §4.3).
  *

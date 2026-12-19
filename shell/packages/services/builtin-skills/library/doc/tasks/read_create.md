@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Read and create docs
 
 Scope: view, summarize, extract original text; create a brand-new online doc; or explicitly full-overwrite an existing doc with complete Markdown. Regular body edits do NOT route here.

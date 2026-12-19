@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * §12.7 #9 thin-page compaction: turns a small 「表」 slide immediately followed by its same-topic 「图」
  * slide into one page (table on top, chart below). Deterministic and pure, browser-safe (no Node APIs), so

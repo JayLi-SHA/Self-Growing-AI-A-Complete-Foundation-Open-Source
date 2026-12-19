@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Terminal turn errors (20261117-mobile.md §2.2, §9.34).
  *

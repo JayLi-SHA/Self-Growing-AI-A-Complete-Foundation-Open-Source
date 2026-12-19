@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Page Database SDK Contract
 
 > This document defines the `window.__SMART_PAGE__.database` runtime protocol available to the Agent when writing HTML.

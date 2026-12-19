@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 文件变更聚合纯函数 —— 对齐 WorkBuddy `cb-chat-ui/file-changes-panel`
  * (按文件聚合 tool_call 的 diff,统计增删行,带 vscode 风格文件类型图标映射)。

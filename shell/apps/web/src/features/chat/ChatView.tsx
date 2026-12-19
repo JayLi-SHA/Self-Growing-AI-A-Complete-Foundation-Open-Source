@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useExtensionUiStore } from "../approvals";
 import { useEffect, useMemo, useRef, useState, useCallback, useLayoutEffect } from "react";
 import { useSessionStore } from "@/features/chat/state/session-store";

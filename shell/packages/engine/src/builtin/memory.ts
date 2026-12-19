@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { ExtensionContext, ExtensionFactory, ToolDefinition } from "@earendil-works/pi-coding-agent";
 import { basename, isAbsolute, relative, resolve, sep } from "node:path";
 import type { EngineContext } from "../engine-context.js";

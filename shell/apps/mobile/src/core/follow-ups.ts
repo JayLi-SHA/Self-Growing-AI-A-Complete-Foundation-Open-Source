@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Follow-up suggestions (20261115-mobile.md gap analysis vs Kimi / Grok bot).
  *

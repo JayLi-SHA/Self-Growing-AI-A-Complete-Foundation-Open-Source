@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Embeds the built console into the gateway as generated TypeScript.
  *

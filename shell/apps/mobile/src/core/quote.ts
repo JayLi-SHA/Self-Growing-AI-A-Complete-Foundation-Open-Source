@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Quote-reply and edit-resend (20261117-mobile.md §4.2 「引用回复 / 编辑重发」).
  *

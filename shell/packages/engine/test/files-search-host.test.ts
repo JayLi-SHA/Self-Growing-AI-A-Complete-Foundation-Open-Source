@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 20261116-pii W1.3: `files_search` through the assembled host (workspace guard + payload validation).
 import { afterEach, describe, expect, it } from "vitest";

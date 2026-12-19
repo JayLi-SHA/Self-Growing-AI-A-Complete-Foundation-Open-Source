@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // pii W5.5: knowledge sources persist in library.json (id = canonical folder path).
 import { afterEach, describe, expect, it } from "vitest";

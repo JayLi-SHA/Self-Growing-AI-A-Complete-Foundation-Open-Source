@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 /**
  * 宿主侧的 compute use 命令：余额读数的失败分类、预算的读写。

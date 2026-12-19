@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Pending-expert store — tracks an expert that has been "summoned" from the
  * marketplace but whose conversation hasn't started yet (user hasn't hit send).

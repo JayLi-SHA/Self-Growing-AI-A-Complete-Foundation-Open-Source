@@ -1,6 +1,7 @@
 ---
 description: "paper_spec format 契约：定义格式来源、显式 properties、overlay、编号、脚注和表格样式。"
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # 格式来源与 properties
 

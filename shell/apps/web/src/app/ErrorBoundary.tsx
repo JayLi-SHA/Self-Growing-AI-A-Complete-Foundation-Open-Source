@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 应用级错误边界 (O1): a render error no longer leaves a white window. The fallback keeps the
  * rest of the renderer's state (drafts live in stores), and offers 重试 / 返回首页 / 复制诊断.

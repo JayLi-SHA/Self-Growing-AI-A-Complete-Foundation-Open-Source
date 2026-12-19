@@ -10,6 +10,7 @@ license: Internal
 disable: false
 user-invocable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Marketplace Skill Installer
 

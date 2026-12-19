@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * Generate the update manifest (`latest.json`) for a GitHub Release.
  *

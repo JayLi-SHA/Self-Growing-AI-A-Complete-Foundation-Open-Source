@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 用量 (pii W5.6) wire types: per-session token / cost totals aggregated in the host, so the
  * renderer no longer keeps its own localStorage ledger.

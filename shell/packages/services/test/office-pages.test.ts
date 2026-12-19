@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // D-3: planDeckPages (the workbench preview's page plan) must paginate exactly like buildPptx.
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";

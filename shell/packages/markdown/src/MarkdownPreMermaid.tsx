@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { memo, useEffect, useId, useMemo, useState, type ReactNode } from "react";
 import { CodeBlockActions } from "./CodeBlockActions";
 import type { MarkdownConfig } from "./types";

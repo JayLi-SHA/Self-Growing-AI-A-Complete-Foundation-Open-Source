@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Advanced Visual Techniques
 
 Pick techniques on demand — enable at most 2~3 per page, otherwise the design becomes overdone.

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Root layout: theme, safe area, and the one-time boot that reads the pairing.
  *

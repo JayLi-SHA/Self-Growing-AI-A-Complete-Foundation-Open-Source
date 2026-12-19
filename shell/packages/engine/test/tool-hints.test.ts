@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // 工具注解进权限 (20261130-buddy B1-9 §7.1.5): readOnlyHint 只读免询问（auto 模式，与内置只读工具同等），
 // destructiveHint 必询问（允许规则 / 本会话允许 / 完全访问模式都不放行；拒绝规则与自动化完全访问照常）。

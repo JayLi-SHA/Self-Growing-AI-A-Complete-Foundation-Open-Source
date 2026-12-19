@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The notifications the desktop already recorded (20261115-mobile.md §5.8).
  *

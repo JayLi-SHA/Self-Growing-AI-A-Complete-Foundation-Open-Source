@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 <view class="login">
     <text class="login-title">登录</text>
     <text class="login-desc">使用邮箱验证码登录或注册。</text>

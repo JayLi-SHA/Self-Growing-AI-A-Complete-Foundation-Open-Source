@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 小程序数据访问资产：只处理数据读写；owner 由服务端 DEFAULT auth.uid() 与 RLS 决定；0 行命中视为失败；认证与本地迁移不在此文件。
 
 const TABLE_NAME_RE = /^[a-z_][a-z0-9_]*$/;

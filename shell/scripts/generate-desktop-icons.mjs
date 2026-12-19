@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 /**
  * Generate desktop app icons from the canonical OpenBuddy logo.
  *

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Stamp: JayLi·SHA1988
 // Demo GIF recorder — drives the real OpenBuddy desktop app and encodes a short
 // marketing clip: 选模板 → 提问 → 工具审批 → 产物落在工作台.
 //

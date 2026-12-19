@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # One-Click Beautify · Material/Intent → Polished HTML Page Generation Flow
 
 > Detailed spec for the **"beautify a document/material → generate a polished HTML page"** capability referenced from `page/entry.md`. It covers entries broader than md→html: **the user holds local documents / PPT / PDF / Excel / images as material, or only expresses the intent "make a visual HTML / report page / briefing page"**, and wants a magazine-grade, shareable, online-editable page.

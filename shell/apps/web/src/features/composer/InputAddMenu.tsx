@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { pressableProps } from "@/shared/ui/a11y";
 import { AtSign, Paperclip, ChevronRight, Wand2, Blocks } from "@/shared/icons/lucide";

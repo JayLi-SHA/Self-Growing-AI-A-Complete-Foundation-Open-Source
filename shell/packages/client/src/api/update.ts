@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 更新检查 (A3): fetch the release manifest; never installs silently.
 import { invoke } from "../ipc";
 

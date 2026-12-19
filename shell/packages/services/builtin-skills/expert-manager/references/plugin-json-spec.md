@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # plugin.json 字段规范
 
 ## 基础字段（必填）

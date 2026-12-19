@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useState } from "react";
 import { MonitorCog } from "@/shared/icons/lucide";
 import { useLocale } from "@/shared/i18n";

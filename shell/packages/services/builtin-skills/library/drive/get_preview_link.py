@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """Get a browser preview link for a drive node or one of its history versions."""
 
 from __future__ import annotations

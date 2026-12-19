@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { ExtensionPackagePreview } from "@openbuddy/protocol/extensions";
 import type { PermissionRequest } from "@openbuddy/protocol/dto";

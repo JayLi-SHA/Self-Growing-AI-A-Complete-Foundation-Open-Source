@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { EventEmitter } from 'node:events';
 import { mkdtempSync, readFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';

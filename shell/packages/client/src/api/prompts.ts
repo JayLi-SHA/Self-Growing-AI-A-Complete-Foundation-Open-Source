@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 我的指令 (20261116-pii W2.7 / S8): Pi prompt templates (`prompts_*`), served by the skills module.
 import { invoke } from "../ipc";
 

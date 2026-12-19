@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * What this phone may do (20261115-mobile.md §4.4).
  *

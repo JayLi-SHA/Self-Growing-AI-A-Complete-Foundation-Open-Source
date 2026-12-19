@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Stamp: JayLi·SHA1988
 """Aggregate a database with count/sum/avg/max/min and optional filter/groupBy."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 // R2: the engine moves files to the trash through the host's injected HostShell.trash instead of loading electron itself.
 import { afterEach, expect, it, vi } from "vitest";

@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Storage · Write Runtime File Code
 
 Use this reference for **application runtime files**: user uploads, avatars, attachments, generated

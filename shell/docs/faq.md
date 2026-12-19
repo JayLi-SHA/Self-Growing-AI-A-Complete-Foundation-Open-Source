@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # 常见问题（FAQ）
 
 ## OpenBuddy 里的「Buddy」是什么？

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 授权尝试 (B3a): the host owns an attempt id, an expiry and a cancellation controller, so the
  * modal can show a countdown, copy the id for support, and closing it aborts the real Pi OAuth

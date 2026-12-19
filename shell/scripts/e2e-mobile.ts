@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * End-to-end verification (20261115-mobile.md §6 Phase 2 acceptance):
  *

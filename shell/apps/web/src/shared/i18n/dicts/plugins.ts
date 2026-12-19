@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /** plugins 域文案（zh-CN 默认，en-US 覆盖）：连接器导入、项目 MCP、技能层级、插件详情（使用 / 组成部分开关 / 迁移 / 分享）。 */
 export const pluginsZh: Record<string, string> = {
   // ---------- 连接器：从其他应用导入 (B1-9) ----------

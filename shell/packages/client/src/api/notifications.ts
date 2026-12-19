@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // §5.3 `notifications` module: notification_list / append / mark_read / mark_all_read / clear, notification_prefs_get / set,
 // and 通知渠道 (W4.6): notify_channels_list / save / delete / test.
 import { invoke } from "../ipc";

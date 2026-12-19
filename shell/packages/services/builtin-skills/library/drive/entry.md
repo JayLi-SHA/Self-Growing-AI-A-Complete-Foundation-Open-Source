@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # drive — library drive files
 
 `kind=drive` nodes occupy independent slots in the directory tree, can be opened and shared individually. This module handles content replacement, download, and parsed content (speech transcripts).

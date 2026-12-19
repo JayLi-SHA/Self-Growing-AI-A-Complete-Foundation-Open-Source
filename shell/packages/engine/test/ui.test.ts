@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // @vitest-environment node
 import { expect, it } from "vitest";
 import { ExtensionUiBridge } from "../src/extension-ui/bridge.js";

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * One store for the whole app (20261115-mobile.md §4.1, §5.1).
  *

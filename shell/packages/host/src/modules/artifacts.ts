@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { stat } from "node:fs/promises";
 import { text } from "@openbuddy/services/settings/settings";
 import type { Handler, HostContext, HostModule } from "../module.js";

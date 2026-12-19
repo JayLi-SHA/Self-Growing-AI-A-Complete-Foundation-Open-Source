@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { useRef, type KeyboardEvent, type RefObject } from "react";
 import { loadInputHistory, navigateHistory, pushHistory, saveInputHistory, type InputHistory } from "@/features/composer/input-history";
 

@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * 决策卡 feature 对外出口（§5.2 feature boundary）。跨 feature 引用请走这里，
  * 不要深链到 DecisionCard.tsx / DecisionDock.tsx。

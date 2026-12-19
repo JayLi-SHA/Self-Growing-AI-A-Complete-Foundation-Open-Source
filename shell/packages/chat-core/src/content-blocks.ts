@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * Composer 多块提示组装 —— 对齐 WorkBuddy `cb-chat-ui/chat-input/use-content-blocks`
  * + `mentions`(多块提示:文本 / @skill / @expert / @文件 引用)。

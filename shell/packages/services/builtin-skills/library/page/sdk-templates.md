@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # SDK templates — minimal working set for data pages
 
 The platform auto-injects the SDK; `window.__SMART_PAGE__.database` is immediately available. This file is the minimal template set for both the create branch (`create-branch.md`) and the retrofit branch (`modify-branch.md`). Read `database-sdk-contract.md` only when a need goes beyond these templates (aggregate stats, advanced filters, uploadImage caching details, full fetch-strategy table).

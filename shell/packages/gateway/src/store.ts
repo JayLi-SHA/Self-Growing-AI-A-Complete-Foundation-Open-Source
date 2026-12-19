@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import { Database } from 'bun:sqlite'
 import { mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'

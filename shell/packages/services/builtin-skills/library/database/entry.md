@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # database — Structured Data Table Category Entry
 
 Capability carrier for the library's "structured data table (database)" category (Notion-like multidimensional tables). This entry holds routing + capability contracts + interface fields + stdout protocol; scripts sit flat in `database/`. Field value / filter / sort structures (create `config`, write `properties`, query `filter`/`sorts`) and table size limits live in `params-reference.md`; capabilities below show only the invocation shape — consult it when designing schemas or payloads. Per-database QPS is in §Rate limit.

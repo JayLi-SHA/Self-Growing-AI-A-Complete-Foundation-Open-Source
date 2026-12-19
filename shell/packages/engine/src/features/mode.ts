@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 import type { EngineContext } from "../engine-context.js";
 import { READ_ONLY_TOOLS, type AgentMode, type Slot } from "../types.js";
 import { readBranchState, writeBranchState, type BranchReader } from "../builtin/session-state.js";

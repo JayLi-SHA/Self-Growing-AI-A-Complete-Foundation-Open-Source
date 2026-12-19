@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 /**
  * The session panel's data model (20261115-mobile.md §4.2 P1, §1.4 gap list).
  *

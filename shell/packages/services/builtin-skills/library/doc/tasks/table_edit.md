@@ -1,3 +1,4 @@
+<!-- Stamp: JayLi·SHA1988 -->
 # Table editing
 
 Scope: add a table to an existing doc, edit cell content, or change table structure. Tables inside a brand-new doc: created in one shot per `read_create.md` §2.

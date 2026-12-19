@@ -1,3 +1,4 @@
+// Stamp: JayLi·SHA1988
 // 运行日志 (O1): read the host's own JSONL log files for the in-app viewer.
 import { invoke } from "../ipc";
 import type { LogList, LogRead, LogLevel } from "@openbuddy/protocol/logs";

@@ -5,6 +5,7 @@ allowed-tools:
 disable-model-invocation: true
 user-invocable: false
 ---
+<!-- Stamp: JayLi·SHA1988 -->
 
 # Miora 视频生成
 
