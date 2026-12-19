@@ -9,10 +9,13 @@ statements of each are preserved verbatim in the corresponding directory; this f
 - **Copyright**: Copyright (c) 2026 OpenBuddy contributors
 - **License**: MIT License (no version number; note that MIT has no "2.0" version)
 - **Full license text**: see `shell/LICENSE`
-- **Modifications in this repository**: integration modifications only (application id, display
-  name, menu/tray text, package description, pointer to our own bridge endpoint); see
-  `shell/HIM-SHELL-NOTICE.md`. Upstream package names, environment variable names and global
-  objects were not changed.
+- **Modifications in this repository**: product identity (application id, display name, menu/tray
+  text, package description, installer and shortcut names); body integration (bridge auto-start
+  and cleanup, endpoint pointing to `core/him_bridge.py`, persona/system layer cleared before
+  forwarding); observatory and passive metadata panels; capability mapping; packaging resources;
+  and boundary documentation. See `shell/HIM-SHELL-NOTICE.md`. Upstream package names, environment
+  variable names, global objects and import paths were preserved where changes would break
+  compatibility or misattribute origin.
 - **Boundary**: the shell communicates with the body through the public interfaces exposed by
   `core/him_bridge.py`; neither constitutes a derivative of the other.
 - **WorkBuddy** is a Tencent product; this project is an independent community open-source
