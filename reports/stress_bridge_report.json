@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "id": "C1",
+      "desc": "180并发chat全部200",
+      "verdict": "PASS",
+      "detail": "耗时1.2s 200数=180 其他=[]"
+    },
+    {
+      "id": "C2",
+      "desc": "畸形JSON返回400不崩",
+      "verdict": "PASS",
+      "detail": "status=400 body={\"error\": \"bad json\"}"
+    },
+    {
+      "id": "C3-空messages",
+      "desc": "畸形请求[空messages]不崩",
+      "verdict": "PASS",
+      "detail": "status=200 body={\"id\": \"chatcmpl-80b2e957c048\", \"object\": \"chat.completion\","
+    },
+    {
+      "id": "C3-无messages",
+      "desc": "畸形请求[无messages]不崩",
+      "verdict": "PASS",
+      "detail": "status=200 body={\"id\": \"chatcmpl-8b93f4e07363\", \"object\": \"chat.completion\","
+    },
+    {
+      "id": "C3-messages非list",
+      "desc": "畸形请求[messages非list]不崩",
+      "verdict": "PASS",
+      "detail": "status=200 body={\"id\": \"chatcmpl-278768631186\", \"object\": \"chat.completion\","
+    },
+    {
+      "id": "C3-content非str",
+      "desc": "畸形请求[content非str]不崩",
+      "verdict": "PASS",
+      "detail": "status=200 body={\"id\": \"chatcmpl-569edf4897fd\", \"object\": \"chat.completion\","
+    },
+    {
+      "id": "C4",
+      "desc": "8MB超大body不崩",
+      "verdict": "PASS",
+      "detail": "status=200 耗时2.0s body={\"id\": \"chatcmpl-760d6881585a\", \"object\": \"chat.co"
+    },
+    {
+      "id": "C5-tools非list",
+      "desc": "tools畸形[tools非list]不崩",
+      "verdict": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "id": "C5-tool非dict",
+      "desc": "tools畸形[tool非dict]不崩",
+      "verdict": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "id": "C5-function畸形",
+      "desc": "tools畸形[function畸形]不崩",
+      "verdict": "PASS",
+      "detail": "status=200"
+    },
+    {
+      "id": "C6",
+      "desc": "320并发GET全200",
+      "verdict": "PASS",
+      "detail": "200数=320 其他=[]"
+    },
+    {
+      "id": "C7",
+      "desc": "CORS预检返回204+允许跨域",
+      "verdict": "PASS",
+      "detail": "status=204 ACAO=*"
+    },
+    {
+      "id": "C8",
+      "desc": "150混合并发不崩",
+      "verdict": "PASS",
+      "detail": "200数=150/150 其他=[]"
+    },
+    {
+      "id": "C9",
+      "desc": "并发后账本无撕裂",
+      "verdict": "PASS",
+      "detail": "总行数=812 损坏=0"
+    },
+    {
+      "id": "C10",
+      "desc": "压测后桥接仍健康",
+      "verdict": "PASS",
+      "detail": "status=200"
+    }
+  ],
+  "pass": 15,
+  "fail": 0
+}

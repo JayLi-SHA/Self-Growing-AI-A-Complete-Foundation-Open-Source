@@ -1,0 +1,147 @@
+{
+  "items": [
+    {
+      "id": "A1",
+      "desc": "5000条账本写入+读回完整",
+      "verdict": "PASS",
+      "detail": "写8.18s 读回5002条",
+      "note": ""
+    },
+    {
+      "id": "A2",
+      "desc": "10线程并发写1000条无撕裂",
+      "verdict": "PASS",
+      "detail": "耗时1.68s 并发记录=1000 撕裂=0 异常=[]",
+      "note": ""
+    },
+    {
+      "id": "A3",
+      "desc": "撕裂半行不崩且不回写",
+      "verdict": "PASS",
+      "detail": "读回 6002→6002 条",
+      "note": ""
+    },
+    {
+      "id": "A4a",
+      "desc": "1000次报警不崩",
+      "verdict": "PASS",
+      "detail": "耗时1.64s pending=1000",
+      "note": ""
+    },
+    {
+      "id": "A4b",
+      "desc": "trigger_log 有环形上限(防膨胀)",
+      "verdict": "PASS",
+      "detail": "1000次越阈后 trigger_log=32 history=32(上限32)",
+      "note": ""
+    },
+    {
+      "id": "A5",
+      "desc": "2000篇L2检索延迟可接受",
+      "verdict": "PASS",
+      "detail": "检索7.5ms hits=3 docs=2000",
+      "note": ""
+    },
+    {
+      "id": "A6",
+      "desc": "结晶不崩且入账",
+      "verdict": "PASS",
+      "detail": "crystals=0 docs=2200",
+      "note": ""
+    },
+    {
+      "id": "A7",
+      "desc": "20夜连续重放梦账与下拉同步",
+      "verdict": "PASS",
+      "detail": "梦段=100 生成=100 seed日志=20",
+      "note": ""
+    },
+    {
+      "id": "A8",
+      "desc": "行为流有环形上限(防长跑膨胀)",
+      "verdict": "PASS",
+      "detail": "emit 3000 次后 events=500 (CAP=500)",
+      "note": ""
+    },
+    {
+      "id": "A9",
+      "desc": "睡眠期报警进梦下拉",
+      "verdict": "PASS",
+      "detail": "报警下拉=1",
+      "note": ""
+    },
+    {
+      "id": "A10",
+      "desc": "TEACHING 唯一注入位",
+      "verdict": "PASS",
+      "detail": "system含教导正文=1 msgs=13",
+      "note": ""
+    },
+    {
+      "id": "B-ok",
+      "desc": "云故障[正常]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='假元格肌肉回答' cell=CellCloud degraded=False calls=1",
+      "note": ""
+    },
+    {
+      "id": "B-rate",
+      "desc": "云故障[429限流]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='（元格离线·检索拼装）在线吗……我先记下了。' cell=CellCloud degraded=True calls=1",
+      "note": ""
+    },
+    {
+      "id": "B-err500",
+      "desc": "云故障[500]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='（元格离线·检索拼装）在线吗……我先记下了。' cell=CellCloud degraded=True calls=1",
+      "note": ""
+    },
+    {
+      "id": "B-malformed",
+      "desc": "云故障[畸形JSON]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='（元格离线·检索拼装）在线吗……我先记下了。' cell=CellCloud degraded=True calls=1",
+      "note": ""
+    },
+    {
+      "id": "B-empty",
+      "desc": "云故障[空choices]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='（元格离线·检索拼装）在线吗……我先记下了。' cell=CellCloud degraded=True calls=1",
+      "note": ""
+    },
+    {
+      "id": "B-nocontent",
+      "desc": "云故障[缺content]降级不崩且标志如实",
+      "verdict": "PASS",
+      "detail": "ans='（元格离线·检索拼装）在线吗……我先记下了。' cell=CellCloud degraded=True calls=1",
+      "note": ""
+    },
+    {
+      "id": "B7",
+      "desc": "降级可观测(桥接stub字段不谎报)",
+      "verdict": "PASS",
+      "detail": "降级后 cell对象仍=CellCloud 但 degraded=True → 桥接stub=True",
+      "note": "已修复"
+    },
+    {
+      "id": "B7b",
+      "desc": "元格恢复后降级标志清零",
+      "verdict": "PASS",
+      "detail": "恢复应答 degraded=False",
+      "note": ""
+    },
+    {
+      "id": "B8",
+      "desc": "断网降级不崩",
+      "verdict": "PASS",
+      "detail": "耗时2.04s ans='（元格离线·检索拼装）在线吗……我先记下了。'",
+      "note": ""
+    }
+  ],
+  "pass": 20,
+  "fail": 0,
+  "dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\him_stress_core_m6l2ivo9"
+}

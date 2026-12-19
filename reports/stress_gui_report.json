@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "G1",
+      "desc": "观察窗加载无JS错误",
+      "verdict": "PASS",
+      "detail": "errors=[]"
+    },
+    {
+      "id": "G2",
+      "desc": "500条大数据渲染耗时可接受",
+      "verdict": "PASS",
+      "detail": "行为渲染0ms/50节点 梦渲染0ms/30节点"
+    },
+    {
+      "id": "G2b",
+      "desc": "渲染DOM节点有上限(不一次渲500)",
+      "verdict": "PASS",
+      "detail": "行为节点=50 梦节点=30 (期望≤60)"
+    },
+    {
+      "id": "G3",
+      "desc": "对话thread有上限(长跑不膨胀)",
+      "verdict": "PASS",
+      "detail": "append200后=200 裁剪后=120 CAP=120"
+    },
+    {
+      "id": "G4",
+      "desc": "30轮连续刷新稳定",
+      "verdict": "PASS",
+      "detail": "errors=[]"
+    },
+    {
+      "id": "G5",
+      "desc": "离线演示模式有连接读数",
+      "verdict": "PASS",
+      "detail": "connText='本体在线' (演示数据健康=在线)"
+    }
+  ],
+  "pass": 6,
+  "fail": 0
+}
