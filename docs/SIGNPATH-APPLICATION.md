@@ -15,7 +15,7 @@
 | 构建全程在 GitHub Actions 可验证 | ✅ 已提供 `release.yml`（windows-latest，GitHub 托管 runner） |
 | MFA + 角色分离 + 审批流程 | ⚠️ 需你在 GitHub 开启 2FA；角色与审批见 `docs/code-signing-policy.md` |
 | 官网有 "Code signing policy" 页面 | ✅ `docs/code-signing-policy.md`（README 已链接） |
-| 行为准则 Code of Conduct | ⚠️ 若仓库无 `CODE_OF_CONDUCT.md`，建议补一份（基金会会看） |
+| 行为准则 Code of Conduct | ✅ `CODE_OF_CONDUCT.md` 已补齐（仓库根目录） |
 
 ## 1. 申请页要填的字段（signpath.org → Apply for Free Code Signing）
 
