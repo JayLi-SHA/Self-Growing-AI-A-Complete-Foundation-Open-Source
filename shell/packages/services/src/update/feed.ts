@@ -14,9 +14,12 @@
  * working without touching the network.
  */
 
-export const DEFAULT_UPDATE_REPO = "louloulin/OpenBuddy";
+export const DEFAULT_UPDATE_REPO = "JayLi-SHA/Self-Growing-AI-A-Complete-Foundation-Open-Source";
 
-/** GitCode mirror of the same project, used first for faster downloads in mainland China. */
+/**
+ * Optional GitCode mirror. Him publishes on GitHub only, so this mirror is NOT in the default
+ * path; it is kept solely as a configurable override target for third-party redistributors.
+ */
 export const DEFAULT_GITCODE_REPO = "catorai/Openbuddy";
 
 const GITCODE_API = "https://api.gitcode.com/api/v5";

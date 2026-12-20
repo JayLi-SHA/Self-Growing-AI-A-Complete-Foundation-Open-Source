@@ -2,16 +2,17 @@
 import { join } from "node:path";
 import type { HostModuleFactory } from "../module.js";
 import { UpdateService, type UpdateChannel } from "@openbuddy/services/update/update";
-import { DEFAULT_GITCODE_REPO, DEFAULT_UPDATE_REPO, resolveBetaFeed, resolveGitCodeFeed, stableFeedUrl } from "@openbuddy/services/update/feed";
+import { DEFAULT_UPDATE_REPO, resolveBetaFeed, stableFeedUrl } from "@openbuddy/services/update/feed";
 
 /**
  * 更新检查 (A3): a real manifest fetch, never a silent install.
  *
- * With no explicit feed the host defaults to this project's GitHub Releases: stable reads the
+ * With no explicit feed the host defaults to this project's own GitHub Releases: stable reads the
  * newest Release's `latest.json`, beta resolves the newest published prerelease through the
- * Releases API. `OPENBUDDY_UPDATE_FEED` (desktop env) and a per-call `feedUrl` still override
- * that, so E2E runs keep pointing at a local mirror. `update_download` fetches the installer into
- * `<userData>/updates` and verifies size + sha256 before revealing it.
+ * Releases API. Him publishes on GitHub only (no bundled GitCode mirror). `OPENBUDDY_UPDATE_FEED`
+ * (desktop env) and a per-call `feedUrl` still override that, so E2E runs and third-party mirrors
+ * keep working. `update_download` fetches the installer into `<userData>/updates` and verifies
+ * size + sha256 before revealing it.
  */
 export const updateModule: HostModuleFactory = (ctx) => {
   const fetchImpl = ctx.options.fetchImpl ?? fetch;
@@ -40,13 +41,10 @@ export const updateModule: HostModuleFactory = (ctx) => {
             if ((error as Error)?.message !== "update_beta_feed_unavailable") throw error;
           }
         }
-        // 国内优先 GitCode（下载更快），不可用时回退 GitHub。beta 无预发布时也走这条。
-        try {
-          const gitcodeUrl = await resolveGitCodeFeed(DEFAULT_GITCODE_REPO, fetchImpl);
-          return await service.check({ feedUrl: gitcodeUrl, channel: "stable" });
-        } catch {
-          return service.check({ feedUrl: stableFeedUrl(DEFAULT_UPDATE_REPO), channel: "stable" });
-        }
+        // Him publishes on GitHub only. No GitCode mirror is bundled, so the stable channel
+        // reads this project's own Release manifest directly. (A custom feed can still be
+        // supplied via OPENBUDDY_UPDATE_FEED / feedUrl for mirrors or E2E runs.)
+        return service.check({ feedUrl: stableFeedUrl(DEFAULT_UPDATE_REPO), channel: "stable" });
       },
       update_download: (payload) =>
         service.download({

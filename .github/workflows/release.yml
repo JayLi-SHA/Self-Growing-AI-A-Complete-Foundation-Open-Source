@@ -128,6 +128,20 @@ jobs:
           $sums | Set-Content -Path dist-final/SHA256SUMS.txt -Encoding utf8
           Get-Content dist-final/SHA256SUMS.txt
 
+      - name: Generate update manifest (latest.json)
+        shell: pwsh
+        run: |
+          $tag = '${{ github.ref_name }}'
+          $version = $tag.TrimStart('v')
+          $repo = '${{ github.repository }}'
+          node shell/scripts/generate-update-manifest.mjs `
+            --dir dist-final `
+            --repo $repo `
+            --tag $tag `
+            --version $version `
+            --channel stable `
+            --out dist-final/latest.json
+
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:

@@ -41,7 +41,7 @@ export function dialogCommands(ctx: NativeContext): CommandHandlers {
     dialog_save: async payload => { const result = await dialog.showSaveDialog(win(), dialogOptions(payload)); if (result.canceled || !result.filePath) return null; exportGrants.add(result.filePath); return result.filePath; },
     dialog_ask: async payload => {
       if (typeof payload.message !== 'string' || payload.message.length > 16384) throw new Error('invalid_payload: message');
-      const result = await dialog.showMessageBox(win(), { type: 'question', message: payload.message, title: typeof payload.title === 'string' ? payload.title.slice(0, 512) : 'OpenBuddy', buttons: ['取消', '确认'], defaultId: 0, cancelId: 0 });
+      const result = await dialog.showMessageBox(win(), { type: 'question', message: payload.message, title: typeof payload.title === 'string' ? payload.title.slice(0, 512) : 'Him', buttons: ['取消', '确认'], defaultId: 0, cancelId: 0 });
       return result.response === 1;
     },
   };

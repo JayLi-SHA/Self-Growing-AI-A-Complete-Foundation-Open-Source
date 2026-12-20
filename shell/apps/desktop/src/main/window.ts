@@ -14,7 +14,7 @@ export async function confirmQuit(win: BrowserWindow | null, runningTasks: (() =
   if (process.env.OPENBUDDY_SMOKE_TEST === '1' || !runningTasks) return true;
   const tasks = await runningTasks();
   if (!tasks.length) return true;
-  const options = { type: 'warning' as const, title: 'OpenBuddy', message: `还有 ${tasks.length} 个任务正在运行`, detail: '退出将停止这些任务，已生成的内容会保留。', buttons: ['取消', '停止并退出'], defaultId: 0, cancelId: 0 };
+  const options = { type: 'warning' as const, title: 'Him', message: `还有 ${tasks.length} 个任务正在运行`, detail: '退出将停止这些任务，已生成的内容会保留。', buttons: ['取消', '停止并退出'], defaultId: 0, cancelId: 0 };
   const result = win && !win.isDestroyed() ? await dialog.showMessageBox(win, options) : await dialog.showMessageBox(options);
   return result.response === 1;
 }

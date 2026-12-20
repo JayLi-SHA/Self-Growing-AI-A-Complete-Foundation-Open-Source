@@ -470,7 +470,7 @@ app.whenReady().then(async () => {
     if (!mainWindow) void createWindow();
     else { if (mainWindow.isMinimized()) mainWindow.restore(); mainWindow.show(); mainWindow.focus(); }
   });
-}).catch(error => { log().error('main', 'startup-failed', { message: error instanceof Error ? error.message : String(error), stack: error instanceof Error ? error.stack : undefined }); console.error('OpenBuddy startup failed', error); app.exit(1); });
+}).catch(error => { log().error('main', 'startup-failed', { message: error instanceof Error ? error.message : String(error), stack: error instanceof Error ? error.stack : undefined }); console.error('Him startup failed', error); app.exit(1); });
 app.on('window-all-closed', () => { if (process.platform !== 'darwin' || process.env.OPENBUDDY_SMOKE_TEST === '1') app.quit(); });
 app.on('will-quit', () => { log().info('main', 'will-quit'); stopBodyBridge(); globalShortcut.unregisterAll(); unregisterIpc?.(); });
 app.on('before-quit', event => {

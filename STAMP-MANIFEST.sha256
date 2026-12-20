@@ -3,7 +3,7 @@
 # Signature: JayLi（李嘉·SHA1988）
 # Generated: 2026-12-19
 # Format: SHA256  relative/path
-67c554ff7e4abd9850eb97329e24fe7164106c75367ed0b1b6a213521dfb3602  .github/workflows/release.yml
+9ca872baa40c687c41c26e7a99c448872de8a013b0061972f6e79b3c1910ca5c  .github/workflows/release.yml
 82a42a4d1a745444018e395a77a53e2c91bc1d993bf37de6f0cb5b063f07c0d8  .gitignore
 c70ebcc83e31aa2d11b5f9441d4b9baa8d7ee4bb571ff488178a115a7d201d62  ATTRIBUTION.md
 9e5d881d891e9b67a96674df0553434de65a9bc73e18787128594aab51d6793a  CODE_OF_CONDUCT.md
@@ -117,7 +117,7 @@ e7821594e906f6c1660295a3ecaae3de7ba30f30d3695d45b07d4b34e22ec173  shell/apps/des
 37f7200565efd4ddf4b7fd365aa2284471811e9a0b7f200bf74ab2daf9d89a82  shell/apps/desktop/src/main/crash-dumps.test.ts
 df60b1b78517787c1778e74389e122d88a9fc68a95c792556e039c0234e437f5  shell/apps/desktop/src/main/crash-dumps.ts
 e69d6412bc9cd45c97884dfd07e13988a729ae60014ab23ed2e9d3ca072b7241  shell/apps/desktop/src/main/embedded-session.ts
-344a21727eb1ca40a73ce39053ff6c30f722ae37f2f6062f9dbe76edd1335704  shell/apps/desktop/src/main/index.ts
+59a7baf5484256a2e5c907c440bb2c37e85ed9ca474ec58b9cb17c50ea90f12a  shell/apps/desktop/src/main/index.ts
 cc1b7fe3e1ac7f668f87aa1f3574113dc6ee27e7b73f04263a418288b05981f0  shell/apps/desktop/src/main/menu.ts
 97390797c476a2f021d3a09c83b81f8323633436b44acac6a86303631c845b20  shell/apps/desktop/src/main/mobile-bridge.test.ts
 f9d36eb69559cf5a6ea77b291ca26907b778c6a014696427c9463dd7336395c4  shell/apps/desktop/src/main/mobile-bridge.ts
@@ -128,10 +128,10 @@ fdd3c176a1e6c9f92115bce8a948be6e08857a7521f3324ad25e4484171fbb94  shell/apps/des
 3901b08fe471677999721ea3b0cf0b0145faf8f742b3e7c803bc5419068953b6  shell/apps/desktop/src/main/stability.test.ts
 0eed3fece53a11d3d2cbb82f1b2865cc9b4a2d1d54608134561581a0c0476c21  shell/apps/desktop/src/main/stability.ts
 ff9d7e51ef68ad298ae488bb78809d10fa667acbb2bfda06b840ca5cc122373b  shell/apps/desktop/src/main/tray.ts
-acff3aea13efe96ad9f9b0873c15d3026e2dd472a91f8b186e38aaba0919b1ee  shell/apps/desktop/src/main/window.ts
+cf3a78d3b6d8d09ceaf98501322236308abf6d89a415cf47fa806cbeddee23a1  shell/apps/desktop/src/main/window.ts
 50b2a65822163a6559bff558c53fd34c9f1a0ee6ef4effe7b35d64e2e3097693  shell/apps/desktop/src/native/clipboard.ts
 b677460c5be2e4b164527d1ed92656457bdff113a7460a9d4d2a5f7a8c1219a1  shell/apps/desktop/src/native/context.ts
-41415b226b824ba51a9a2753277c97ee11e62bca9f3ab57ca8aea5d9dd6ecdbd  shell/apps/desktop/src/native/dialog.ts
+f2c56211d45d926b4bbc28530015d40ee99cd17e486ac42f486c5951aeb9698e  shell/apps/desktop/src/native/dialog.ts
 723cb9c44079955e674ca225168dda14d01357ec0ed799a944ae84a554aaa0da  shell/apps/desktop/src/native/export.ts
 ea16f6b798b7732990c58f922b9650a75a817ef415b1b544524c91a5638dd70b  shell/apps/desktop/src/native/index.ts
 960c40b173ad4467a5b21db2eb2db2adf2b9447e0f6fd18b5c93ca11968de47e  shell/apps/desktop/src/native/mobile-access.ts
@@ -1373,8 +1373,8 @@ d61c41296547a2f47abd5116e75abe00a46b7d1cdc53837a08a8a74fe43ed5ba  shell/packages
 8fc3f5f16fd5e02986c856cf5550e945784d61ac781da9f51058580aa961940a  shell/packages/host/src/modules/session.ts
 85ece63b5514b2327c059c5061bd2e8089635911f0c7b769a1fbfeb96a164aac  shell/packages/host/src/modules/skills.ts
 385a9d21f80f2846b4a849d88371e35f0afe073db91eb208fe6dbe9e9237b1d1  shell/packages/host/src/modules/turn.ts
-241a9f58e88d0500f4448d09f3800c405fcf57e7363690c72d56807742aa551f  shell/packages/host/src/modules/update.test.ts
-978f129cf3845a02efa87fd51dca9452785489adb4a98c95da17317d09378c69  shell/packages/host/src/modules/update.ts
+115369baa764c265be9570ea6c7d3674be978baffb899647be9407c74bea347d  shell/packages/host/src/modules/update.test.ts
+6baf78a3ae5d6725c62e79fb920f6890a604a3579f6a091f012aa22088825341  shell/packages/host/src/modules/update.ts
 0922f5f5101bf01ad3e6672d50d961d23ce8777190730aef01461312f2dcbe0a  shell/packages/host/src/modules/worktrees.test.ts
 1151130909c6f5b323e6a08a2d2f3c7007cf84c2a5b3fa27121fecddd71c57d7  shell/packages/host/src/modules/worktrees.ts
 ea8c9e5e4c3b1f5bf1fa00c65f7abc7bdb11884e88c92aa257b8c463b1ccc5fe  shell/packages/host/src/security/file-access.test.ts
@@ -1996,7 +1996,7 @@ db9a68e8352aa60c34dca2aead2c15ee090102ae851bf9783ccf8e9729ff1276  shell/packages
 06a1dd0b6850193d2960687be7b05d254e75bf2f774281a22bcd226e7afbb3bb  shell/packages/services/src/support/log-reader.ts
 4589ffa87c1fed78297a281815b09e7d0c374c982d0c7917c510dbbd21a807c7  shell/packages/services/src/support/logger.ts
 c7fd8b6f8a74d6b3764a91f424184c74909201b7d9e8f450cb8f8f958e918ac8  shell/packages/services/src/support/self-check.ts
-98bab36fd255837fd8347710f4e0bf7855a46bd9edf524f7987edb9574297994  shell/packages/services/src/update/feed.ts
+48e8f0a6ef7c0246de8ef0c6e0c49c5234a62a4e6276db13e26edff0ee292a61  shell/packages/services/src/update/feed.ts
 ca3df0bca9941a6c9fa3501484e795352107b29e049eb9c28597fffa154e6235  shell/packages/services/src/update/update.ts
 955eae813a53355a8c53bf77e9b433b9191d8310c600470f1b747dd1e3951f2b  shell/packages/services/src/usage/budgets.ts
 575dfe8a0ab8f5470b10f13de38afb859350f31ac1f20be75aa8140b1c99f74f  shell/packages/services/src/usage/quota.ts
