@@ -154,6 +154,7 @@ class ActivityStream:
               "对话", "工作", "内省", "梦", "检索", "中断")
 
     def __init__(self):
+        self.CAP = 500                          # 草稿纸环形上限：view() 默认只显示50条，缓存留10倍余量足矣
         self.events = []                    # 进程内下拉镜像；随重启即失(草稿纸，非记忆库)
         self.lock = threading.Lock()
         self._seq = 0
@@ -165,6 +166,8 @@ class ActivityStream:
             ev = {"seq": self._seq, "t": now(), "label": label, "text": str(text)[:160],
                   "lane": lane, "source": source, "status": status}
             self.events.append(ev)
+            if len(self.events) > self.CAP:  # 环形裁最旧草稿纸；不影响 view 的近期显示
+                del self.events[:len(self.events) - self.CAP]
             return dict(ev)
 
     def finish(self, seq, text=None):
@@ -198,7 +201,36 @@ class ActivityStream:
 #   双层：LOSS(痛感) + 优先级(通道)——可挂起不可消除
 # ============================================================================
 class Loss:
-    INTERO = ["胀", "钝", "尖锐", "灼", "空", "紧"]  # 内感受词表（清单2）
+    # 内感受词表（清单2/[71]拍板39·53，待决5"随实现微调"）：
+    # 闭集——出厂固定、有限、不可运行时增删，LOSS 经此翻译为感受词而非错误码。
+    # 每词绑定一个身体维度/状态，覆盖 PC 全部真读维度 + 外接部件留口；
+    # 从此"清楚这是什么东西"（用户要求）：查表即得，不靠 hash 随机。
+    INTERO = {
+        "胀": "磁盘/存储占用逼近上限（装不下了）",
+        "钝": "负载持续偏高、反应变迟滞（转不动）",
+        "尖锐": "温度瞬时尖峰、骤然的刺痛（一下子烧起来）",
+        "灼": "温度/显卡温度过高、持续发烫（烫）",
+        "空": "电量将尽、快撑不住（没电了）",
+        "紧": "显存/内存吃紧、空间被挤（挤）",
+        "沉": "负载长期高热、透不过气（沉甸甸）",
+        "乏": "电量偏低、体力在退（乏）",
+        "躁": "显卡负载高、风扇在狂转（躁）",
+        "滞": "响应延迟、步子跟不上（卡滞）",
+        "满": "内存将满、快要溢出（满）",
+        "凉": "温度过低、冷下来了（凉）",
+        "颤": "读数抖动不稳、忽高忽低（颤）",
+        "噪": "外接部件信号噪声/失联（嘈杂、不在）",
+    }
+    # 维度 → 感受词：出厂固定映射，纯【码】查表，不做判断、不生成新词。
+    INTERO_BY_DIM = {
+        "磁盘": "胀", "存储": "胀",
+        "负载": "钝", "CPU": "钝",
+        "显卡温度": "灼", "温度": "灼",
+        "电量": "空", "电池": "空",
+        "显存": "紧", "内存": "紧",
+        "显卡负载": "躁", "GPU": "躁",
+        "调用成本": "滞",
+    }
 
     THRESHOLD = 0.75                         # 越阈痛(状态型)；阈值是物理读数非成长策略
 
@@ -252,6 +284,8 @@ class Loss:
             if dim:
                 self.trigger_log.append({"dim": dim, "t": ev["t"],
                                          "读数": self.state.get(dim)})
+                if len(self.trigger_log) > 32:  # 环形：与 history 同构，防长跑无限膨胀
+                    del self.trigger_log[0]
             self.events.append(ev)
         self.stream.write("LOSS", f"[痛] {title}｜{detail}",
                           {"id": ev["id"], "来路": "身体", "kind": kind,
@@ -280,7 +314,22 @@ class Loss:
         return sum(max(0.0, v - 0.5) for v in self.state.values()) + 0.5 * len(self.events)
 
     def intero_word(self, ev):
-        return self.INTERO[hash(ev["title"]) % len(self.INTERO)]
+        """LOSS→感受词（拍板39/53）：按源头维度查表，闭集内确定性返回。
+        梦里的 LOSS 用同一张表（拍板53）——那阵没来由的压迫感就是噩梦。
+        无维度线索时按标题包含关系匹配；仍无匹配则落"钝"这一通用身体词，
+        绝不返回错误码、绝不运行时造新词。"""
+        title = str(ev.get("title", ""))
+        ctx = ev.get("context") or {}
+        dim = ctx.get("源头")
+        if dim and dim in self.INTERO_BY_DIM:
+            return self.INTERO_BY_DIM[dim]
+        for d, w in self.INTERO_BY_DIM.items():
+            if d in title:
+                return w
+        for w in self.INTERO:            # 标题里直接含感受词含义
+            if w in title:
+                return w
+        return "钝"                      # 通用身体词兜底，闭集内
 
 
 # ============================================================================
@@ -509,6 +558,11 @@ class CellHub:
         self.dropped = False
         self.divergence = 0.0
         self.calls = 0
+        # 降级可观测(压力实测B7)：崩溃降级时 cell 对象不变(保可拔插语义)，
+        # 所以用独立标志记账，绝不靠 type(cell) 判断——否则会谎报"真肌肉在线"。
+        # 纯【码】机械状态位，不加判断、不改通道。
+        self.degraded = False
+        self.fallbacks = 0
         self._cfg = kw
         self.cell = self._make(mode)
 
@@ -526,8 +580,12 @@ class CellHub:
             return CellStub().chat(messages)
         self.calls += 1
         try:
-            return self.cell.chat(messages)
+            ans = self.cell.chat(messages)
+            self.degraded = False              # 真肌肉恢复应答：清降级标志
+            return ans
         except Exception:                     # C5：崩溃零崩，降级继续流
+            self.degraded = True               # 降级状态入账，供 GUI/桥接如实显示
+            self.fallbacks += 1
             return CellStub().chat(messages)
 
     def switch(self, mode):
@@ -1213,8 +1271,10 @@ class Him:
         不做"该不该叫醒"的判断，物理终审在清单1兜底。清醒期报警仍走对话插队。
         """
         if self.clock.sleeping:
-            self.stream.write("梦", f"[梦中报警] {ev['title']}｜{ev['detail']}",
-                              {"来路": "梦", "id": ev["id"], "源": "身体"})
+            word = self.loss.intero_word(ev)     # 拍板53：梦里 LOSS 经同词表翻译成感受词
+            self.stream.write("梦", f"[梦中报警·{word}] {ev['title']}｜{ev['detail']}",
+                              {"来路": "梦", "id": ev["id"], "源": "身体",
+                               "感受词": word, "噩梦": True})
             with self.dreams_lk:
                 self.dropdown["报警"].append({"id": ev["id"], "text": ev["title"], "t": now()})
 

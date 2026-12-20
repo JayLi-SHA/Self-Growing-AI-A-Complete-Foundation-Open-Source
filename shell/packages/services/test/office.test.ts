@@ -190,7 +190,7 @@ describe("PPTX 版式块 (P2-1)", () => {
       }
     }
     expect(pushed).toBe(true);
-  });
+  }, 15000);  // 逐个词宽估算最多 ~160 次完整 buildPptx，慢机器上会超 5s 默认超时
 
   it("keeps closing punctuation off the start of a line when estimating cell height", async () => {
     const tableHeight = async (cell: string) => {
@@ -204,7 +204,7 @@ describe("PPTX 版式块 (P2-1)", () => {
       pushed = (await tableHeight(`${"产".repeat(count)}，${"产".repeat(count - 1)}`)) > (await tableHeight("产".repeat(2 * count)));
     }
     expect(pushed).toBe(true);
-  });
+  }, 15000);  // 同上：逐行估算在慢机器上接近 5s 默认超时
 
   it("skips charts without data and images outside the workspace instead of inventing content", async () => {
     const bytes = await buildPptx({

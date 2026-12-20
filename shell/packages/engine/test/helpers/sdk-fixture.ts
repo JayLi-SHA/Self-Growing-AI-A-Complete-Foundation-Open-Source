@@ -2,6 +2,7 @@
 // Shared harness for engine tests that drive real Pi sessions (real SessionManager / AgentSession)
 // against a local OpenAI-compatible SSE fixture model. No network, no real keys.
 import { mkdtemp, rm } from "node:fs/promises";
+import { realpathSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createServer } from "node:http";
@@ -25,7 +26,10 @@ export async function sdkFixture(
   /** `trash`: the host's HostShell.trash (files a checkpoint restore removes go there). */
   options: { trash?: (path: string) => Promise<void>; extensionFactories?: ExtensionFactory[] } = {},
 ) {
-  const root = await mkdtemp(join(tmpdir(), "openbuddy-w1-"));
+  // Windows 上 tmpdir() 可能是 8.3 短名(C:\Users\ADMINI~1)，而产品代码的
+  // resolve/normalize 返回长名；用 realpathSync.native 展开成规范长路径，
+  // 让 fixture 侧与产品侧路径一致，避免纯字符串比较误报(测试可移植性)。
+  const root = realpathSync.native(await mkdtemp(join(tmpdir(), "openbuddy-w1-")));
   // Some stores (checkpoints) finish writes after the turn resolves; a recursive rm can race a
   // directory that is re-created mid-walk (ENOTEMPTY), so retry briefly before giving up.
   cleanups.push(async () => {

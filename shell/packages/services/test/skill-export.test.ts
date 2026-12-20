@@ -12,7 +12,9 @@ import { readWorkBuddyZip } from "../src/agents/workbuddy";
 
 const dirs: string[] = [];
 const tempDir = () => {
-  const dir = mkdtempSync(join(tmpdir(), "openbuddy-skill-"));
+  // Windows 上 mkdtempSync 可能返回 8.3 短名；用 native realpath 展开成规范长路径，
+  // 与产品内部 resolve/normalize 的结果一致。
+  const dir = realpathSync.native(mkdtempSync(join(tmpdir(), "openbuddy-skill-")));
   dirs.push(dir);
   return dir;
 };

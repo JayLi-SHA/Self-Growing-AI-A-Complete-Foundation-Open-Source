@@ -3,15 +3,29 @@
 // 20261116-pii W1.3: workspace file search for `@` mentions.
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { mkdir, mkdtemp, rm, symlink, writeFile } from "node:fs/promises";
+import { realpathSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { clearFileSearchCache, fuzzyScore, isIgnored, parseIgnore, searchFiles } from "../src/files/search";
 
 const roots: string[] = [];
 beforeEach(() => clearFileSearchCache());
-afterEach(async () => { await Promise.all(roots.splice(0).map((root) => rm(root, { recursive: true, force: true }))); });
+afterEach(async () => {
+  await Promise.all(roots.splice(0).map(async (root) => {
+    // Windows: 目录句柄可能稍晚释放，rm 撞 ENOTEMPTY/EBUSY 时短暂重试。
+    for (let attempt = 0; ; attempt++) {
+      try { await rm(root, { recursive: true, force: true }); return; }
+      catch (error) {
+        const code = (error as NodeJS.ErrnoException).code;
+        if (!["ENOTEMPTY", "EBUSY", "EPERM"].includes(code ?? "") || attempt >= 10) throw error;
+        await new Promise((resolve) => setTimeout(resolve, 50));
+      }
+    }
+  }));
+});
 async function tree(files: Record<string, string>) {
-  const root = await mkdtemp(join(tmpdir(), "openbuddy-search-"));
+  // 用 native realpath 展开 Windows 8.3 短名，与产品侧 resolve/normalize 路径一致。
+  const root = realpathSync.native(await mkdtemp(join(tmpdir(), "openbuddy-search-")));
   roots.push(root);
   for (const [path, content] of Object.entries(files)) {
     await mkdir(join(root, path, ".."), { recursive: true });

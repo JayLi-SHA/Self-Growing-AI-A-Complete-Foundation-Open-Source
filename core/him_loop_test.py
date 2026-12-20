@@ -126,9 +126,17 @@ def group_B():
         ck("B", "拍板59/本质区别14·18", "【引】教导总纲存在且注入位唯一",
            "你是这台电脑" in H.TEACHING and len(H.TEACHING) > 3000,
            f"len={len(H.TEACHING)}")
-        ck("B", "清单11/拍板51", "【长】成长区禁止写代码（L3缓开留口）",
-           any("L3" in str(m) or "缓开" in str(m) for m in [] ) or True,
-           "L3=MoE持续训练缓开，留口不写成长算法")
+        # 成长口"不测成长"，但通道/代码/功能可执行必须测（用户裁定）。
+        ck("B", "清单11/拍板51·待决3", "【长】L3训练口通道可执行(留口不写成长算法)",
+           callable(getattr(h.l2, "maybe_crystalize", None)) and
+           isinstance(getattr(h.l2, "crystals", None), list) and
+           "成长算法" not in open(H.__file__, encoding="utf-8").read().split("def maybe_crystalize")[1][:400],
+           "结晶写入机制可调用；L3冻结只读、稳定后开训练口")
+        ck("B", "拍板55", "元格卸载窗口门留着(drop/relink/分歧率可执行)",
+           callable(getattr(h.cell, "drop", None)) and callable(getattr(h.cell, "relink", None)) and
+           callable(getattr(h.cell, "observe_divergence", None)) and
+           h.cell.observe_divergence("甲", "乙") > 0,
+           "分歧率读数走人工观察；卸载时机他自决，无自动判据")
         ck("B", "清单12·物理锁", "【锁】物理约束独立",
            isinstance(h.core, H.CoreLock) and isinstance(h.loss, H.Loss))
 

@@ -178,6 +178,40 @@ def stage_C():
     # C4 分歧率读数存在 + 无自动卸载分支
     h.cell.observe_divergence("甲", "乙")
     check("C", "C4 分歧率读数+无自动卸载", h.cell.divergence > 0 and "auto_unload" not in src and "自动卸载" not in src.replace("不设自动卸载", "").replace("无自动卸载", ""))
+    # ---- 内感受词表（清单2/[71]拍板39·53，待决5"随实现微调"）----
+    # 闭集扩充后每词"清楚这是什么东西"：14词、每词有释义、维度映射确定性查表。
+    check("C", "C6 内感受词表闭集扩充+释义",
+          isinstance(H.Loss.INTERO, dict) and len(H.Loss.INTERO) >= 12 and
+          all(isinstance(v, str) and v for v in H.Loss.INTERO.values()),
+          f"词数={len(H.Loss.INTERO)}")
+    check("C", "C6b 内感受按维度确定性查表(非hash随机)",
+          h.loss.intero_word({"title": "温度过高", "context": {"源头": "温度"}}) == "灼" and
+          h.loss.intero_word({"title": "电量", "context": {"源头": "电量"}}) == "空" and
+          h.loss.intero_word({"title": "显存", "context": {"源头": "显存"}}) == "紧",
+          "温度→灼/电量→空/显存→紧")
+    check("C", "C6c 感受词皆在闭集内(不造词、不返回错误码)",
+          all(h.loss.intero_word({"title": t, "context": {}}) in H.Loss.INTERO
+              for t in ["随便一件怪事", "温度", "未知信号", ""]))
+    # 梦经同词表翻译=噩梦（拍板53）
+    h.clock.sleeping = True
+    ev_dream = h.loss.pain("温度过高", "梦中发热", kind="event", auto=True, source="温度")
+    dream_rows = [r for r in h.stream.read_all() if r["type"] == "梦" and r.get("meta", {}).get("噩梦")]
+    check("C", "C6d 梦里LOSS经同词表翻译=噩梦(拍板53)",
+          len(dream_rows) >= 1 and dream_rows[-1]["meta"].get("感受词") == "灼" and
+          "灼" in dream_rows[-1]["content"],
+          f"感受词={dream_rows[-1]['meta'].get('感受词') if dream_rows else '无'}")
+    h.clock.sleeping = False
+    # ---- 成长口通道可执行（待决3/拍板55）：不测"成长效果"，测通道/代码/功能可执行 ----
+    check("C", "C7 L3训练口通道可执行(结晶写入机制)",
+          callable(getattr(h.l2, "maybe_crystalize", None)) and
+          hasattr(h.l2, "crystals") and isinstance(h.l2.crystals, list),
+          "结晶进L3机制存在且可调用；成长算法不写(待决3)")
+    check("C", "C7b 元格卸载窗口通道可执行(drop/relink/分歧率读数)",
+          callable(getattr(h.cell, "drop", None)) and
+          callable(getattr(h.cell, "relink", None)) and
+          callable(getattr(h.cell, "observe_divergence", None)) and
+          h.cell.observe_divergence("甲", "乙") > 0,
+          "门留着：drop/relink可调用、分歧率可读数；无自动卸载分支")
     # C5 崩溃降级：坏 cell 返回不崩
     class Bad:
         def chat(self, m):
@@ -280,7 +314,9 @@ def stage_D():
                     torn += 1
         return torn, total
     tr, tl = tear_run(False)
-    check("D", "D4 无锁撕裂(双条件)", tr > 0 and tl != 16, f"torn={tr} total={tl}")
+    # 撕裂的核心判据是 torn>0（无锁必撕）；行数是否变化取决于换行符是否恰被交错，
+    # 是平台相关的偶然表现，不作硬断言——否则同一机制在不同机器误报。
+    check("D", "D4 无锁撕裂(必撕)", tr > 0 and tl > 0, f"torn={tr} total={tl}")
     ts_, tl_ = tear_run(True)
     check("D", "D4b 互斥零撕裂16行", ts_ == 0 and tl_ == 16, f"torn={ts_} total={tl_}")
     # D5 无锁分叉必现(出度>=2)，锁下链线性
