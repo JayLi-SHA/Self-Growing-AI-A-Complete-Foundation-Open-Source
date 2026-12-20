@@ -894,7 +894,7 @@ e217d056d4460f84ba38ffc1f044e147d5098d2af0c95b71e4db261ebef9ddd0  shell/apps/web
 f45af643fc5db1a5262ea465aeb87955f604c1acf20726abc5d7b04953afb7f4  shell/apps/web/src/shared/ui/index.ts
 b1bfcd1a68225066caabd62cb39cb4516fced783138d6cbbacd5c5a39a4408ba  shell/apps/web/src/shared/ui/primitives.css
 f30e32d23661abdb6fc55c8cf048719cf804a0fe7050858de44fce28573f304e  shell/apps/web/src/shared/ui/use-focus-trap.ts
-97793f8d51175bcf1d0b37faa81f14d1c77af08abc66ac723b17b3cc484695b5  shell/apps/web/src/styles/app.css
+02350c00effa5c84df97d91589e1a34e63c3094311a76dc8f454edd0c0593f43  shell/apps/web/src/styles/app.css
 28e42d5a9ac611fb98d3630fc43fb2e09443040343c315688487d582b54ce8ad  shell/apps/web/src/styles/automation-wb.css
 ca8f121cd168090f169cd57ae448da74b86bd5b96e05fe3e59565d26e317e891  shell/apps/web/src/styles/chat.css
 ee2bbc69b976786c18d422032dec58b21875c98204e0d2135aeafbbbdbf07c82  shell/apps/web/src/styles/composer-wb-align.css
