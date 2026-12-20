@@ -1,0 +1,136 @@
+# Stamp: JayLi·SHA1988
+# Release pipeline: build the Windows installer on GitHub-hosted runners, then
+# optionally sign it via SignPath Foundation's free OSS code signing.
+#
+# Design contract (do not break):
+#   - Building on GitHub-hosted runners is REQUIRED for SignPath origin verification;
+#     the binary must be provably built from this repository's workflow.
+#   - If SignPath secrets/vars are NOT configured, the job still builds and releases
+#     an UNSIGNED installer. Signing never blocks a release.
+#   - does NOT use `pnpm dist:win`: that script runs check-vendor-upup.mjs, which needs
+#     an external `upup` source tree not present in this repository. Icons are
+#     generated at build time via `pnpm icons:generate` (not tracked in git).
+name: Release (Windows, SignPath Foundation signing)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write   # create the GitHub Release and upload assets
+  actions: read     # SignPath action reads job details / downloads the artifact
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    env:
+      # Secrets cannot be referenced directly in `if:`. Mirror into env first.
+      HAS_SIGNPATH: ${{ secrets.SIGNPATH_API_TOKEN != '' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.19.0'
+          cache: pnpm
+          cache-dependency-path: shell/pnpm-lock.yaml
+
+      - name: Install dependencies
+        working-directory: shell
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate desktop icons
+        working-directory: shell
+        run: pnpm icons:generate
+
+      - name: Build Electron app
+        working-directory: shell
+        run: pnpm build:electron
+
+      - name: Package Windows installer (NSIS)
+        working-directory: shell
+        # Deliberately bypass `pnpm dist:win` -> check-vendor-upup.mjs (external source).
+        run: pnpm exec electron-builder --win nsis --publish never
+
+      - name: Locate installer
+        id: locate
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem -Path shell/release -Filter '*.exe' -File |
+                 Where-Object { $_.Name -notlike '*unpacked*' } |
+                 Select-Object -First 1
+          if (-not $exe) { throw 'No installer exe found under shell/release' }
+          "path=$($exe.FullName)" >> $env:GITHUB_OUTPUT
+          "name=$($exe.Name)" >> $env:GITHUB_OUTPUT
+          Write-Host "Installer: $($exe.Name)"
+
+      - name: Stage installer for signing
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path sign-stage | Out-Null
+          Copy-Item -Path '${{ steps.locate.outputs.path }}' -Destination "sign-stage/${{ steps.locate.outputs.name }}"
+
+      - name: Upload unsigned installer artifact
+        id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer-unsigned
+          path: sign-stage/*
+          retention-days: 7
+
+      # ---- Signing: only when SignPath is configured; otherwise skipped silently ----
+      - name: Submit signing request to SignPath Foundation
+        id: sign
+        if: env.HAS_SIGNPATH == 'true'
+        uses: SignPath/github-action-submit-signing-request@v3.3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG }}
+          artifact-configuration-slug: ${{ vars.SIGNPATH_ARTIFACT_CONFIGURATION_SLUG }}
+          github-artifact-id: ${{ steps.upload.outputs.artifact-id }}
+          wait-for-completion-timeout-in-seconds: '7200'
+          output-artifact-directory: signed-installer
+
+      - name: Select signed or unsigned installer
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist-final | Out-Null
+          $name = '${{ steps.locate.outputs.name }}'
+          $signed = Join-Path 'signed-installer' $name
+          if (Test-Path $signed) {
+            Copy-Item -Path $signed -Destination (Join-Path 'dist-final' $name) -Force
+            Write-Host 'Selected: SIGNED installer (SignPath Foundation)'
+          } else {
+            Copy-Item -Path (Join-Path 'sign-stage' $name) -Destination (Join-Path 'dist-final' $name) -Force
+            Write-Host 'Selected: UNSIGNED installer (SignPath not configured)'
+          }
+          if (-not (Test-Path (Join-Path 'dist-final' $name))) { throw 'Final installer missing' }
+
+      - name: Generate SHA256SUMS.txt
+        shell: pwsh
+        run: |
+          $sums = Get-ChildItem -Path dist-final -File | ForEach-Object {
+            $hash = (Get-FileHash -Path $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($_.Name)"
+          }
+          $sums | Set-Content -Path dist-final/SHA256SUMS.txt -Encoding utf8
+          Get-Content dist-final/SHA256SUMS.txt
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist-final/*
+          generate_release_notes: true
+          fail_on_unmatched_files: true
