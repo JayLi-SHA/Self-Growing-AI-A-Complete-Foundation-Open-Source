@@ -24,7 +24,7 @@ Shell speech-layer handling:
 
 零第三方依赖：只用 Python 标准库 http.server。
 """
-import os, sys, json, time, uuid, argparse, tempfile, threading
+import os, sys, json, time, uuid, argparse, tempfile, threading, subprocess
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import him_v10 as H
@@ -37,6 +37,60 @@ import him_v10 as H
 _WORKDIR = os.environ.get("HIM_BRIDGE_DATA", tempfile.mkdtemp(prefix="him_bridge_"))
 _BRIDGE_LOCK = threading.Lock()
 
+# ---- 自动接入本机肌肉（元格=可拔插肌肉，非本体；探测失败仍诚实 stub）----
+def _ensure_ollama():
+    """11434 没响应时静默拉起本机 ollama serve（若已安装）。不改本体、不联网。"""
+    import urllib.request
+    try:
+        urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
+        return True
+    except Exception:
+        pass
+    exe = ""
+    for c in (os.environ.get("OLLAMA_EXE", ""),
+              os.path.join(os.environ.get("LOCALAPPDATA", ""), "Programs", "Ollama", "ollama.exe")):
+        if c and os.path.exists(c):
+            exe = c
+            break
+    if not exe:
+        return False
+    try:
+        env = dict(os.environ)
+        env["OLLAMA_HOST"] = "127.0.0.1:11434"
+        subprocess.Popen([exe, "serve"], env=env,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         stdin=subprocess.DEVNULL, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    except Exception:
+        return False
+    for _ in range(20):  # 等 daemon 起来（最多 ~10s）
+        time.sleep(0.5)
+        try:
+            urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=1)
+            return True
+        except Exception:
+            continue
+    return False
+
+
+def _auto_ollama_model():
+    """探测本机 Ollama 可用模型名；优先纯文本、排除 vl 视觉模型。取不到返回 ''。"""
+    import urllib.request
+    try:
+        raw = urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=3).read().decode("utf-8")
+        names = [m.get("name", "") for m in json.loads(raw).get("models", []) if m.get("name")]
+    except Exception:
+        return ""
+    plain = [n for n in names if "vl" not in n.lower()]
+    pool = plain or names
+    forced = os.environ.get("HIM_MODEL", "")
+    if forced and forced in names:
+        return forced
+    for n in pool:
+        if "gemma" in n.lower():
+            return n
+    return pool[0] if pool else ""
+
+
 def _make_him(ollama="", cloud_endpoint="", cloud_key="", cloud_model=""):
     if cloud_endpoint and cloud_model:
         # 云肌肉：endpoint 需为完整 /v1/chat/completions；key 只从参数(环境变量)来，不落盘。
@@ -45,6 +99,13 @@ def _make_him(ollama="", cloud_endpoint="", cloud_key="", cloud_model=""):
     if ollama:
         return H.Him(directory=_WORKDIR, seed=7, cell_mode="local",
                      cfg={"model": ollama, "base": "http://127.0.0.1:11434"})
+    # 壳默认只传 --port，不带模型参数：自动探测本机 Ollama 真模型。
+    # 这是"可拔插肌肉"的自动选择，不碰本体；接不到才回离线替身(诚实)。
+    if _ensure_ollama():
+        auto = _auto_ollama_model()
+        if auto:
+            return H.Him(directory=_WORKDIR, seed=7, cell_mode="local",
+                         cfg={"model": auto, "base": "http://127.0.0.1:11434"})
     return H.Him(directory=_WORKDIR, seed=7)
 
 HIM = None   # 在 main() 里按参数实例化
@@ -128,6 +189,40 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
         self.end_headers()
         self.wfile.write(body)
+
+    def _send_stream(self, rid, model, answer, extra):
+        # OpenAI-compatible SSE stream. answer 仍全部来自 HIM.speak()；
+        # 这里只做传输适配：把一次性结果按 chunk 送出去，末帧带 finish_reason。
+        # pi SDK 流式解析要求末帧有 finish_reason，否则抛
+        # "Stream ended without finish_reason"（此前桥接只回非流式 JSON 才会触发）。
+        self.send_response(200)
+        self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+        self.send_header("Cache-Control", "no-cache")
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
+        self.end_headers()
+        created = int(time.time())
+        # 帧1：角色+内容；him 扩展位随帧带出，供壳状态区显示（未知字段 SDK 忽略）
+        first = {
+            "id": rid, "object": "chat.completion.chunk", "created": created,
+            "model": model,
+            "choices": [{"index": 0, "delta": {"role": "assistant", "content": answer},
+                         "finish_reason": None}],
+        }
+        if extra:
+            first["him"] = extra
+        # 帧2：末帧必须带 finish_reason，否则 SDK 报 Stream ended without finish_reason
+        last = {
+            "id": rid, "object": "chat.completion.chunk", "created": created,
+            "model": model,
+            "choices": [{"index": 0, "delta": {}, "finish_reason": "stop"}],
+            "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0},
+        }
+        for chunk in (first, last):
+            self.wfile.write(("data: " + json.dumps(chunk, ensure_ascii=False) + "\n\n").encode("utf-8"))
+        self.wfile.write(b"data: [DONE]\n\n")
+        self.wfile.flush()
 
     def do_OPTIONS(self):
         # CORS 预检：直接回 204，允许本地 GUI 观察窗跨源访问桥接。
@@ -247,6 +342,10 @@ class Handler(BaseHTTPRequestHandler):
                     "activity": _activity_events()[-6:],
                 },
             }
+            # 壳按 OpenAI 流式协议请求时回 SSE；answer 仍全部来自 HIM.speak()，
+            # 仅传输格式分流，不改本体、不替他判断。
+            if req.get("stream"):
+                return self._send_stream(rid, req.get("model", "him"), answer, resp.get("him"))
             return self._send(200, resp)
 
         if p == "/him/wake":
@@ -285,12 +384,16 @@ def main():
                     help="云元格模型名(如 gpt-6.1-sol)；也可用环境变量 HIM_CLOUD_MODEL")
     args = ap.parse_args()
     HIM = _make_him(args.ollama, args.cloud_endpoint, args.cloud_key, args.cloud_model)
-    if args.cloud_endpoint and args.cloud_model:
-        mode = f"云元格肌肉/{args.cloud_model}（可拔插·非本体）"
-    elif args.ollama:
-        mode = f"本地Ollama肌肉/{args.ollama}（可拔插·非本体）"
+    # 按实际接入的元格显示（自动探测接上真模型时，不能再显示"离线替身"误导排障）
+    _cell = getattr(HIM, "cell", None)
+    _inner = getattr(_cell, "cell", None)
+    _cmode = getattr(_cell, "mode", "")
+    if _cmode == "cloud":
+        mode = f"云元格肌肉/{getattr(_inner, 'model', '?')}（可拔插·非本体）"
+    elif _cmode == "local":
+        mode = f"本地Ollama肌肉/{getattr(_inner, 'model', '?')}（可拔插·非本体·自动探测）"
     else:
-        mode = "离线替身(安全默认)"
+        mode = "离线替身(本机无可用肌肉·诚实默认)"
     print(f"[him_bridge] 本体目录: {_WORKDIR}")
     print(f"[him_bridge] 元格: {mode}")
     print(f"[him_bridge] 监听 http://{args.host}:{args.port}/v1  (OpenAI 兼容)")

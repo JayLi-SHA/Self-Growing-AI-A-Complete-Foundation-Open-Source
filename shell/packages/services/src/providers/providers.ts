@@ -272,8 +272,11 @@ export class Providers {
           }),
       });
       const key = this.settings.secrets.get(`provider:${p.id}`);
-      // magpie 的本机网关不鉴权；Pi 仍要求一个凭据才会把厂商当成已配置。
-      const effective = key ?? (p.providerKind === "magpie" ? "magpie-local" : undefined);
+      // 本机回环网关（magpie / 他·本体 him-local 等）不鉴权；
+      // Pi 仍要求一个凭据才会把厂商当成已配置，故给占位 key。
+      // 用 isKeylessProvider 统一判定，避免 him-local 因 providerKind 不是 magpie
+      // 而拿不到占位 key、被 hasConfiguredAuth 判成未配置（误报"没有配置 API Key"）。
+      const effective = key ?? (isKeylessProvider(p) ? "magpie-local" : undefined);
       if (effective) await this.runtime.setRuntimeApiKey(p.id, effective);
       else await this.runtime.removeRuntimeApiKey(p.id);
     }

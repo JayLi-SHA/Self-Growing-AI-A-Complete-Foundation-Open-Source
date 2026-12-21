@@ -212,6 +212,26 @@ it("treats keyless loopback providers as ready (magpie / 本地网关)", async (
   expect(withMissing.ready).toBe(true); // 前两个是本机回环，仍然已配置
 });
 
+it("registers a placeholder runtime key for loopback him-local (keyless, non-magpie kind)", async () => {
+  // 回归：他·本体 him-local 是回环免 Key，但 providerKind 不是 magpie。
+  // sync() 过去只给 magpie 设占位 key，导致 runtime.hasConfiguredAuth('him-local')
+  // 为 false，发消息时抛 model_auth_missing，误报「没有配置 API Key」。
+  const p = await setup();
+  await p.saveProvider({
+    id: "him-local",
+    providerKind: "him",
+    baseUrl: "http://127.0.0.1:11436/v1",
+    apiBackend: "chat_completions",
+    authScheme: "bearer",
+  });
+  await p.saveModel({ providerId: "him-local", modelId: "him" });
+
+  expect(isKeylessProvider({ providerKind: "him", baseUrl: "http://127.0.0.1:11436/v1" })).toBe(true);
+  expect((await p.authStatus()).ready).toBe(true);
+  // 关键：engine 发消息用的 runtime 判定也必须认（这是本次 bug 的根因）。
+  expect(p.runtime.hasConfiguredAuth("him-local")).toBe(true);
+});
+
 it("reports a missing API key only when every model's provider needs one", async () => {
   const p = await setup();
   await p.saveProvider({
