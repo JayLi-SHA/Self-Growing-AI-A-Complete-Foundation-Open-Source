@@ -2,7 +2,7 @@
 
 ## English Showcase · All 11 Slides
 
-![01 / 11 — Self-Growing AI](docs/slides/01.png)
+![01 / 11 — Self-Growing AI](docs/slides/01.jpg)
 
 ![02 / 11](docs/slides/02.png)
 
