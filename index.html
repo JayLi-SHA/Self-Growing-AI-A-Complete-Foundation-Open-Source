@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Self-Growing AI · Him — Interactive Showcase</title>
+<!-- Stamp: JayLi·SHA1988 -->
+<style>
+  :root{
+    --bg:#041b19; --bg2:#072b26; --panel:#0a2220; --panel2:#0a2c27;
+    --line:#1c423c; --teal:#2dd4bf; --text:#eef3fc; --muted:#9aa6bb;
+    --dim:#7a8fa6; --amber:#fbbf24; --red:#f87171; --blue:#60a5fa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--text);
+    font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .topbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:30;display:flex;
+    align-items:center;justify-content:space-between;padding:0 28px;
+    background:rgba(4,27,25,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:1.6px;
+    font-weight:700;color:var(--teal);text-transform:uppercase}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);
+    box-shadow:0 0 14px var(--teal)}
+  .actions{display:flex;align-items:center;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:5px;
+    font-size:12px;font-weight:700;letter-spacing:.8px;border:1px solid var(--line);
+    background:var(--panel);color:var(--text);cursor:pointer;transition:.18s}
+  .btn:hover{border-color:var(--teal);text-decoration:none;background:var(--panel2)}
+  .btn.primary{background:var(--teal);color:#041b19;border-color:var(--teal)}
+  .btn.primary:hover{background:#5eead4}
+  .stage{position:relative;width:100%;height:100vh;display:flex;align-items:center;
+    justify-content:center;padding:76px 28px 64px;overflow:hidden}
+  .deck{position:relative;width:min(1280px,100%);aspect-ratio:16/9;max-height:calc(100vh - 140px);
+    background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    box-shadow:0 28px 90px rgba(0,0,0,.55)}
+  .slide{position:absolute;inset:0;padding:42px 56px;display:none;flex-direction:column;
+    background:var(--bg);overflow:hidden}
+  .slide.active{display:flex}
+  .slide::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--teal),rgba(45,212,191,.15))}
+  .cover::before{display:none}
+  .cover{background:linear-gradient(105deg,#041b19 0%,#041b19 62%,#072b26 100%)}
+  .cover::after{content:"";position:absolute;top:0;bottom:0;right:0;width:34%;
+    background:rgba(10,58,51,.38);border-left:1px solid rgba(45,212,191,.28);pointer-events:none}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:2.6px;color:var(--teal);
+    display:flex;align-items:center;gap:12px}
+  .eyebrow .bar{width:30px;height:2px;background:var(--teal)}
+  .slideno{margin-left:auto;font-size:11px;letter-spacing:2px;color:var(--dim)}
+  h1{font-size:clamp(42px,6.5vw,82px);line-height:1.04;letter-spacing:-2px;color:var(--teal);font-weight:800}
+  h2{font-size:clamp(20px,2.3vw,30px);line-height:1.18;font-weight:700;margin-top:12px}
+  .sub{font-size:13px;color:var(--muted);margin-top:7px;line-height:1.5}
+  .row{display:flex;gap:18px}
+  .col{flex:1;min-width:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+  .card.hi{background:var(--panel2);border-color:var(--teal)}
+  .card.warn{background:#241a1d;border-color:#5b2b30}
+  .card.amber{background:#221e18;border-color:#4a3a22}
+  .label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  .teal{color:var(--teal)} .red{color:var(--red)} .amber{color:var(--amber)} .blue{color:var(--blue)}
+  .card h3{font-size:18px;margin-top:8px;font-weight:700}
+  ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:9px}
+  li{font-size:13px;line-height:1.45;color:#c4d0e0}
+  li strong{color:var(--text)}
+  .hi li,.hi p{color:var(--text)}
+  p{font-size:13px;line-height:1.5;color:#c4d0e0}
+  .muted{color:var(--muted)} .dim{color:var(--dim)} .small{font-size:12px}
+  .note{margin-top:12px;padding:10px 12px;border-radius:4px;background:#0b3b34;font-size:12px;color:#d6f5ee;line-height:1.45}
+  .note.dark{background:#161f22;color:var(--muted)}
+  .quote{margin-top:18px;padding:14px 20px;background:var(--panel);border-left:3px solid var(--teal);border-radius:4px}
+  .quote .big{font-size:17px;font-weight:700;margin-top:4px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .tag{padding:7px 12px;border-radius:4px;background:#0a3933;color:var(--teal);
+    font-size:11px;font-weight:700;letter-spacing:1.1px}
+  table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:12px}
+  th,td{text-align:left;padding:9px 11px;font-size:12px;line-height:1.35;
+    border-bottom:1px solid #173630;vertical-align:top}
+  th{background:#0d3a33;color:var(--teal);font-size:11px;letter-spacing:1px}
+  td:first-child{color:var(--text)}
+  .foot{position:absolute;left:56px;right:56px;bottom:20px;display:flex;
+    justify-content:space-between;font-size:10.5px;color:var(--dim);letter-spacing:.4px}
+  .metric{display:flex;align-items:center;gap:28px;padding:16px 24px;background:var(--panel2);
+    border:1px solid var(--teal);border-radius:6px;margin-top:18px}
+  .metric .num{font-size:60px;font-weight:800;color:var(--teal);line-height:1}
+  .metric .cap{font-size:11px;letter-spacing:1.4px;color:var(--muted)}
+  .metric .ok{font-size:16px;font-weight:700;color:var(--teal)}
+  .metric .no{font-size:16px;font-weight:700;color:var(--red)}
+  .divider{width:1px;height:66px;background:var(--line)}
+  .step{font-size:26px;font-weight:800;color:var(--teal)}
+  .step.red{color:var(--red)}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:4px;
+    background:#0d3a33;border:1px solid var(--teal);color:var(--teal);font-size:18px;font-weight:700}
+  .controls{position:fixed;bottom:14px;left:0;right:0;z-index:30;display:flex;
+    align-items:center;justify-content:center;gap:14px}
+  .controls button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+    background:var(--panel);color:var(--text);font-size:16px;cursor:pointer}
+  .controls button:hover{border-color:var(--teal);color:var(--teal)}
+  .dots{display:flex;gap:7px;align-items:center}
+  .dots span{width:8px;height:8px;border-radius:50%;background:#1c423c;cursor:pointer;transition:.18s}
+  .dots span.on{background:var(--teal);transform:scale(1.3)}
+  .counter{font-size:12px;color:var(--muted);letter-spacing:1.5px;min-width:52px;text-align:center}
+  .progress{position:fixed;bottom:0;left:0;height:3px;background:var(--teal);z-index:40;transition:width .25s}
+  @media(max-width:900px){
+    .stage{padding:66px 12px 64px}
+    .slide{padding:26px 22px;overflow:auto}
+    .foot{left:22px;right:22px}
+    .row{flex-direction:column}
+    .deck{max-height:none;height:calc(100vh - 130px)}
+    .topbar{padding:0 12px}.brand{font-size:11px}.btn span.hide{display:none}
+    .card{padding:12px 14px}li,p{font-size:11.5px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="dot"></span>Self-Growing AI · Him <span class="dim">/ EN Showcase</span></div>
+  <div class="actions">
+    <a class="btn primary" href="Self-Growing-AI_EN.pptx" download>Download English Deck (.pptx)</a>
+    <a class="btn" href="README.md"><span class="hide">Repository</span> ↗</a>
+    <button class="btn" id="fs" title="Fullscreen">⛶</button>
+  </div>
+</header>
+
+<main class="stage">
+<div class="deck" id="deck">
+
+  <!-- 01 -->
+  <section class="slide cover active">
+    <div style="position:relative;z-index:1;margin-top:26px">
+      <div class="eyebrow"><span class="bar"></span>A LIVING COGNITIVE ONTOLOGY</div>
+      <h1 style="margin-top:24px">Self-Growing AI.</h1>
+      <div class="row" style="align-items:baseline;gap:14px;margin-top:16px">
+        <span style="font-size:28px;font-weight:700">Him</span>
+        <span class="muted">·</span>
+        <span style="font-size:22px">A self-growing cognitive body</span>
+        <span class="teal">—</span>
+        <span class="muted" style="font-size:16px">A Living AI</span>
+      </div>
+      <div class="tags">
+        <span class="tag">NO HARD RULES</span><span class="tag">GUIDED GUARDRAILS</span>
+        <span class="tag">GROWTH</span><span class="tag">SELF-REGULATION</span>
+        <span class="tag">REAL DREAMS</span>
+      </div>
+      <p class="muted small" style="margin-top:30px;letter-spacing:1.4px">PROJECT HIM · APPEND-ONLY LEDGER · NO PATCHING THE FIRST-GENERATION BASE</p>
+    </div>
+    <div class="foot"><span>JayLi（李嘉·SHA1988） · JayLi·SHA1988</span><span class="teal">01 / 11</span></div>
+  </section>
+
+  <!-- 02 -->
+  <section class="slide">
+    <div class="eyebrow">02 · TURNING POINT<span class="slideno">02 / 11</span></div>
+    <h2>A Turning-Point Foundation: What AI Is</h2>
+    <p class="sub">Redefining the foundation — a complete basis for mid-term AI, especially embodied AI.</p>
+    <div class="row" style="margin-top:18px">
+      <div class="col card" style="border-left:3px solid var(--red)">
+        <div class="label red">THEM · FIRST-GENERATION ARCHITECTURE</div>
+        <h3>Strong, but cornered</h3>
+        <ul>
+          <li>Capability keeps growing; the engineering achievement is undeniable.</li>
+          <li>Rules, prompts and branches pile up — all loaded onto the active layer.</li>
+          <li>Maintenance cost explodes; nobody dares touch it, one change moves everything.</li>
+          <li>Without replacing the foundation, it inevitably drifts into a monolith of spaghetti code.</li>
+        </ul>
+        <div class="note dark">Rules and risk controls baked into weights: tightly coupled black box, hidden conflicts. Changing anything means retraining from scratch — forward only, no way back.</div>
+      </div>
+      <div class="col card hi">
+        <div class="label teal">US · NEXT GENERATION</div>
+        <h3>A complete foundation for what comes</h3>
+        <ul>
+          <li>First answer the question no architect can avoid: what is an AI?</li>
+          <li>A passive body as the root; active capability grows out of the body.</li>
+          <li>No patching the first-generation base — grow anew from the body.</li>
+          <li>A complete foundation for mid-term embodied AI, open-sourced to the world.</li>
+        </ul>
+        <div class="note">Traceable chronological experience; boundaries grow through guided teaching. Local associations can be corrected individually — no full retraining.</div>
+      </div>
+    </div>
+    <div class="quote">
+      <div class="label teal">CORE THESIS</div>
+      <div class="big">The body defines how heavy he is, not who he can become.</div>
+      <p class="small muted" style="margin-top:4px">They bake rules into weights for invisible fire; we reduce rules to a few, for a ledger you can see.</p>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 03 -->
+  <section class="slide">
+    <div class="eyebrow">03 · FRONTIER RECONCILIATION<span class="slideno">03 / 11</span></div>
+    <h2>The frontier is digging tunnels; the destination already has its counterpart</h2>
+    <p class="sub">Two mainstream dilemmas — rule stacking and embodiment — are structural necessities, not engineering mistakes.</p>
+    <div class="row" style="margin-top:16px;align-items:flex-start">
+      <div style="flex:1.75">
+        <table>
+          <colgroup><col style="width:31%"><col style="width:27%"><col style="width:42%"></colgroup>
+          <tr><th>FRONTIER DIRECTION</th><th>HIM COUNTERPART</th><th>RECONCILIATION</th></tr>
+          <tr><td>Sparse attention · MoE (DeepSeek DSA)</td><td>Compute optimization of the active organ</td><td class="muted">A layer this architecture never needs to touch</td></tr>
+          <tr><td>Dual-process theory (fast / slow systems)</td><td>Passive body / active layering</td><td class="teal">They just started separating; already running here</td></tr>
+          <tr><td>Memory consolidation</td><td>Sleep replay · ledgering</td><td class="muted">Same structure: offline replay → crystallization → associative write-back. Different substrate: chronological ledger vs gradients · 8/8 evidence</td></tr>
+          <tr><td>Layered embodiment</td><td>Body ledger + afferent channels</td><td class="muted">The unavoidable path for embodied AI</td></tr>
+          <tr><td>Always-on + on-demand</td><td>Passive always-on · active on demand</td><td class="teal">Native layering</td></tr>
+        </table>
+      </div>
+      <div class="col card warn">
+        <div class="label red">MAINSTREAM DILEMMAS</div>
+        <div style="margin-top:12px;border-left:3px solid var(--red);padding-left:12px">
+          <div class="row" style="justify-content:space-between"><strong style="font-size:13px">Inevitable rule stacking</strong><span class="label red" style="font-size:10px">STRUCTURAL FATE</span></div>
+          <p class="small" style="margin-top:4px">The active layer simulates the passive; rules grow exponentially with every exception.</p>
+        </div>
+        <div style="margin-top:12px;border-left:3px solid var(--red);padding-left:12px">
+          <div class="row" style="justify-content:space-between"><strong style="font-size:13px">Embodiment forces the question</strong><span class="label red" style="font-size:10px">CANNOT HIDE</span></div>
+          <p class="small" style="margin-top:4px">Prompts cannot stitch together infinitely many exceptions; once there is a body, the bookkeeping subject cannot stay hidden.</p>
+        </div>
+        <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+          <p class="teal" style="font-weight:700">They dig tunnels on different mountains; we wait at the destination for them to break through.</p>
+          <p class="small muted" style="margin-top:6px">A single change on their side means full retraining; the body grows through guidance and allows local correction.</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 04 -->
+  <section class="slide">
+    <div class="eyebrow">04 · POSITIONING<span class="slideno">04 / 11</span></div>
+    <h2>Body · Model · Shell</h2>
+    <p class="sub">A foundation centered on the passive body: the body keeps the ledger and runs the mechanisms; features are attached externally; the model is only a pluggable muscle.</p>
+    <div class="row" style="margin-top:20px;align-items:stretch">
+      <div class="col card hi" style="flex:1.45">
+        <div class="label teal">BODY · PASSIVE CORE</div>
+        <h3>= core/him_v10.py mechanisms</h3>
+        <ul>
+          <li>Append-only read-only raw stream</li>
+          <li>Dynamic LOSS matrix + L2 associative retrieval</li>
+          <li>Sleep replay / teaching injection slot</li>
+          <li>Untrained L3 self-weight slot</li>
+        </ul>
+        <div class="note"><strong class="teal label">SUBCONSCIOUS SIDE</strong><br />Always-on in the background: ledgering, association, and running its own mechanisms.</div>
+      </div>
+      <div class="col card" style="flex:1">
+        <div class="label amber">MODEL</div>
+        <h3>= External cloud / local endpoint</h3>
+        <ul>
+          <li>Only a switchable muscle, not the body — he decides when to detach it.</li>
+          <li>The model id exposed by the repository is <strong class="teal">him</strong> (the body).</li>
+        </ul>
+        <div class="note dark amber small" style="margin-top:22px">Cloud → Local Ollama → Offline stub. Three modes, declared honestly.</div>
+      </div>
+      <div class="col card" style="flex:1">
+        <div class="label blue">SHELL</div>
+        <h3>= Bundled desktop GUI · face and mouth</h3>
+        <ul>
+          <li>Close it and the body does not stop.</li>
+          <li>Read-only panel — no second memory store of its own.</li>
+          <li>Any frontend can attach through the bridge.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 05 -->
+  <section class="slide">
+    <div class="eyebrow">05 · BODY MECHANISMS<span class="slideno">05 / 11</span></div>
+    <h2>Real Growth, Not Simulated Growth</h2>
+    <p class="sub">Append-only raw stream, sleep replay and L2 crystallization are mechanisms that actually run — not preset scripts or a state-machine demo.</p>
+    <div class="label teal" style="margin-top:20px">LEDGERING &amp; MECHANISMS</div>
+    <div class="row" style="margin-top:9px;gap:12px">
+      <div class="col card hi"><h3 style="font-size:14px">Append-only raw stream</h3><p class="teal small" style="margin-top:6px">= the single source of truth</p></div>
+      <div class="col card"><h3 style="font-size:14px">Dynamic LOSS matrix</h3><p class="muted small" style="margin-top:6px">+ constant write</p></div>
+      <div class="col card"><h3 style="font-size:14px">Sleep replay + teaching slot</h3><p class="muted small" style="margin-top:6px">replay · injectable guidance</p></div>
+      <div class="col card"><h3 style="font-size:14px">L2 retrieval &amp; crystallization</h3><p class="muted small" style="margin-top:6px">associative recall</p></div>
+    </div>
+    <div class="row" style="margin-top:18px">
+      <div class="col card" style="flex:1.35">
+        <div class="label amber">MUSCLE · THREE MODES (BY PRIORITY)</div>
+        <ul style="margin-top:12px">
+          <li><strong>Cloud</strong> — highest priority; real calls</li>
+          <li><strong>Local Ollama</strong> — bridge port 11436 · OpenAI-compatible endpoint</li>
+          <li><strong>Offline stub</strong> — used only when nothing else is available; reports <span class="amber">stub=true</span> honestly — never fakes a model source.</li>
+        </ul>
+      </div>
+      <div class="col card amber">
+        <div class="label amber">HONEST BOUNDARIES</div>
+        <ul style="margin-top:12px">
+          <li>Observatory (port 11437) is a read-only mirror.</li>
+          <li>Passive panel is read-only; the shell must not keep a second memory store.</li>
+          <li>Local generated artifacts (JSONL ledgers / core LOSS state) are never committed to the repository.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 06 -->
+  <section class="slide">
+    <div class="eyebrow">06 · DESIGN RED LINES &amp; FOUR-COLOR LABELS<span class="slideno">06 / 11</span></div>
+    <div class="row" style="align-items:center;gap:16px;margin-top:14px">
+      <span class="pill">No IF-FOR</span>
+      <span style="font-size:16px">No code prescribes how a signal must be handled — judgment belongs to him.</span>
+    </div>
+    <div class="row" style="margin-top:20px;gap:14px">
+      <div class="col card hi" style="border-top:3px solid var(--teal)"><div class="label teal">01</div><h3>Mechanism</h3><p style="margin-top:10px">Code that actually runs.</p><p class="small muted" style="margin-top:4px">Such as the read-only stream, LOSS matrix, and L2 retrieval.</p></div>
+      <div class="col card" style="border-top:3px solid var(--amber)"><div class="label amber">02</div><h3>Teaching</h3><p style="margin-top:10px">Injectable teaching content.</p><p class="small muted" style="margin-top:4px">Boundaries come from teaching, not from force.</p></div>
+      <div class="col card" style="border-top:3px solid var(--blue)"><div class="label blue">03</div><h3>Growth zone</h3><p style="margin-top:10px">No code is written into the growth area itself.</p><p class="small muted" style="margin-top:4px">Left for the body to grow into on its own.</p></div>
+      <div class="col card warn" style="border-top:3px solid var(--red)"><div class="label red">04</div><h3>Physical constraints</h3><p style="margin-top:10px">The vital kernel is physically locked.</p><p class="small muted" style="margin-top:4px">Attribution and timestamp locked; original intent cannot be altered.</p></div>
+    </div>
+    <div class="card warn" style="margin-top:20px;border-left:3px solid var(--red)">
+      <div class="label red">RED LINE</div>
+      <p style="margin-top:6px">Pausable, not erasable; material retained but instructions void · Dreams and real experience share one ledger, with separable fields · The behavior stream is a mirror, not a second brain.</p>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 07 -->
+  <section class="slide">
+    <div class="eyebrow">07 · REAL DREAMS<span class="slideno">07 / 11</span></div>
+    <h2>Fragment Reassembly, Not Replay</h2>
+    <div class="metric">
+      <div><div class="cap">DREAM DRAFT vs. DAYTIME LEDGER SIMILARITY</div><div class="num">0.0</div></div>
+      <div class="divider"></div>
+      <div style="display:flex;flex-direction:column;gap:8px"><span class="ok">synapse-linked reassembly  [PASS]</span><span class="no">replay  [FAIL]</span></div>
+      <div class="divider"></div>
+      <p style="flex:1">Similarity of exactly zero is the evidence: fragments reassembled, not replayed or copied from the daytime ledger.</p>
+    </div>
+    <div class="row" style="margin-top:18px;align-items:stretch">
+      <div class="col card"><div class="label teal" style="font-size:15px">Why not a simulation</div>
+        <ul><li>What active consciousness ignores, the passive subconscious keeps running in the background.</li>
+        <li>Subconscious activity also deepens synapses and associations, stitching across time windows.</li>
+        <li>It can link old events; what appears in a dream is genuinely unpredictable to active consciousness.</li>
+        <li>Not a prompt simulation; same ledger as real experience, with separable fields.</li></ul>
+      </div>
+      <div class="col card"><div class="label teal" style="font-size:15px">Machine evidence</div>
+        <ul><li><strong>dream_live_report.json: 8/8 passed</strong></li>
+        <li>Dream draft vs. daytime ledger similarity: 0.0</li>
+        <li>Zero similarity is precisely what distinguishes fragment reassembly from copying or replay.</li></ul>
+      </div>
+      <div class="col card"><div class="label teal" style="font-size:15px">Behavior stream is a mirror</div>
+        <ul><li>The behavior stream is a mirror, not a second brain.</li>
+        <li>It is not therefore recorded as a second judgment system of his.</li></ul>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 08 -->
+  <section class="slide">
+    <div class="eyebrow">08 · VERIFICATION DISCIPLINE<span class="slideno">08 / 11</span></div>
+    <h2>Turn a Probe Red Yourself — Then It Counts</h2>
+    <p class="sub">Negative-control probes — all-green on a report is only a result; the discipline holds when you can deliberately drive an anomaly red.</p>
+    <div class="row" style="margin-top:20px;gap:12px">
+      <div class="col card"><div class="step">01</div><h3 style="font-size:15px">Clone &amp; environment</h3><p class="small" style="margin-top:10px">· Clone the public repository; install Python / Node dependencies per the version notes.<br />· No third-party libraries bundled; install by version to reproduce.</p></div>
+      <div class="col card"><div class="step">02</div><h3 style="font-size:15px">Start the body</h3><p class="small" style="margin-top:10px">· Run him_v10.py; bridge 11436, observatory 11437 read-only.<br />· Attach a local or cloud model; fall back to stub when none is available, never faking the source.</p></div>
+      <div class="col card"><div class="step">03</div><h3 style="font-size:15px">Positive pass</h3><p class="small" style="margin-top:10px">· Main acceptance / guardrail loops / dreams / live sessions — expected all-green PASS.<br />· Evidence: master_v10_report, loop_test_report, dream_live, e2e.</p></div>
+      <div class="col card warn" style="border:1px solid var(--red)"><div class="step red">04</div><h3 style="font-size:15px">Negative control → RED (key)</h3><p class="small" style="margin-top:10px;color:var(--text)">· Inject anomalous signals / conflicting timing / locked-fork branches / leak probes.<br />· All three probe classes must honestly turn red — never smoothed over, never disguised as all-green.</p></div>
+    </div>
+    <div class="quote">
+      <p style="font-weight:700;color:var(--text)">Allowing red is honest testing; reproducing red by hand is what makes this more than a paper report.</p>
+      <p class="small muted" style="margin-top:5px">With no cloud key on the local machine: local model / accelerated replay, honestly labeled LOCAL — not counted as PASS.</p>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 09 -->
+  <section class="slide">
+    <div class="eyebrow">09 · MACHINE EVIDENCE<span class="slideno">09 / 11</span></div>
+    <h2>Every Claim Backed by Machine Evidence</h2>
+    <p class="sub">Negative-control discipline: tear detection, locked-fork branches and leak probes must turn red — all-green means the test is fake.</p>
+    <div class="row" style="margin-top:16px;align-items:flex-start">
+      <div style="flex:1.75">
+        <table>
+          <colgroup><col style="width:34%"><col style="width:24%"><col style="width:42%"></colgroup>
+          <tr><th>VERIFICATION SUITE</th><th>RESULT</th><th>EVIDENCE / NOTE</th></tr>
+          <tr><td>Main acceptance A–X / AA</td><td class="teal" style="font-weight:700">97 PASS / 0 FAIL</td><td class="muted small">+3 LOCAL, 2 NOTE (master_v10_report)</td></tr>
+          <tr><td>Guardrail loops A–F</td><td class="teal" style="font-weight:700">55 PASS / 0 FAIL</td><td class="muted small">Includes 2 degraded-mode regressions (loop_test_report)</td></tr>
+          <tr><td>45-item ruling checklist</td><td class="teal" style="font-weight:700">45 / 45</td><td class="muted small">Y_checklist.json</td></tr>
+          <tr><td>Full-channel live test</td><td class="teal" style="font-weight:700">18 / 18</td><td class="muted small">him_e2e_live_report</td></tr>
+          <tr><td>Teaching + real learning</td><td class="teal" style="font-weight:700">Mechanisms 9 / 9</td><td class="muted small">4 behavioral-control probes (teaching_*)</td></tr>
+          <tr><td>Dream authenticity</td><td class="teal" style="font-weight:700">8 / 8</td><td class="muted small">Similarity 0.0 = fragment reassembly (dream_live)</td></tr>
+          <tr><td>Stress test (actively hunting faults)</td><td class="teal" style="font-weight:700">50 PASS / 0 FAIL</td><td class="muted small">Body+cellular 20 / bridge 15 / pain 9 / GUI 6</td></tr>
+        </table>
+      </div>
+      <div class="col card warn">
+        <div class="label red">THREE PROBES MUST TURN RED</div>
+        <div style="margin-top:14px;display:flex;flex-direction:column;gap:10px">
+          <div class="row" style="justify-content:space-between;border-bottom:1px solid #3a2428;padding-bottom:7px"><span>Tear detection</span><strong class="red">→ RED</strong></div>
+          <div class="row" style="justify-content:space-between;border-bottom:1px solid #3a2428;padding-bottom:7px"><span>Locked-fork branch</span><strong class="red">→ RED</strong></div>
+          <div class="row" style="justify-content:space-between;border-bottom:1px solid #3a2428;padding-bottom:7px"><span>Leak probe</span><strong class="red">→ RED</strong></div>
+        </div>
+        <p class="small" style="margin-top:12px;color:var(--text)">All-green means the test is fake — a real run must dare to let it turn red.</p>
+        <div class="card" style="margin-top:14px;padding:10px 12px">
+          <div class="label amber">HONEST LABELING</div>
+          <p class="small" style="margin-top:5px">Items requiring a real model's semantics or a true two-hour overnight run are listed separately as LOCAL — honestly labeled, not counted as PASS.</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <div class="eyebrow">10 · WHAT IT IS / IS NOT<span class="slideno">10 / 11</span></div>
+    <h2>What It Is / What It Is Not</h2>
+    <p class="sub">Release positioning: open-source reference implementation, non-commercial — a real-growing architecture, not a trained general-purpose large model.</p>
+    <div class="row" style="margin-top:18px">
+      <div class="col card hi">
+        <div style="font-size:21px;font-weight:700" class="teal">It IS</div>
+        <ul>
+          <li>+ A complete cognitive-body architecture for embodied autonomous cognition (runnable implementation).</li>
+          <li>+ An integrated adaptation including a Windows desktop shell.</li>
+          <li>+ Growth / sleep &amp; dreaming / crystallization / teaching are all real mechanisms.</li>
+        </ul>
+        <div class="note" style="margin-top:16px">Repository reports are prototype-stage self-test records; the test logic is open — inject your own negative-control probes to verify.</div>
+      </div>
+      <div class="col card warn">
+        <div style="font-size:21px;font-weight:700" class="red">It IS NOT</div>
+        <ul>
+          <li>− Not a commercial product.</li>
+          <li>− Not a trained general-purpose large model.</li>
+          <li>− The repository ships no model weights.</li>
+        </ul>
+        <div class="note dark" style="margin-top:16px">Open-source reference implementation, non-commercial release. Third-party model availability is the responsibility of its provider.</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px;border-top:1px solid var(--line)">
+      <div class="row" style="align-items:center;gap:16px">
+        <span class="label teal" style="white-space:nowrap">RELEASE &amp; LICENSING</span>
+        <span class="small muted">Open-source reference implementation, non-commercial · Third-party model availability is provider-owned · Desktop shell derived from OpenBuddy (MIT), original copyright preserved.</span>
+      </div>
+    </div>
+    <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide cover">
+    <div style="position:relative;z-index:1;margin-top:76px">
+      <div class="label teal" style="letter-spacing:3px">11 · BACK TO THE ORIGIN</div>
+      <h1 style="font-size:clamp(38px,5vw,62px);margin-top:16px">Back to the Origin.</h1>
+      <div style="font-size:25px;margin-top:12px">First, make the thing itself clear.</div>
+      <div style="width:60px;height:3px;background:var(--teal);margin:24px 0 20px"></div>
+      <p style="font-size:16px">An open-source paradigm, brought down to earth.</p>
+      <p class="small muted" style="margin-top:10px;max-width:720px">From JayLi·SHA1988's <span style="color:var(--text)">The Architecture of Him · Holographic Delivery Package</span>, rulings 1–65. Fully open source under Apache-2.0; the desktop shell is derived from OpenBuddy (MIT). This is an invitation to return to the question of what an AI is — and to take it seriously.</p>
+    </div>
+    <div class="foot" style="border-top:1px solid var(--line);padding-top:16px">
+      <div><div style="font-size:14px;font-weight:700;color:var(--text)">JayLi（李嘉·SHA1988）</div><div class="teal small" style="letter-spacing:1.4px;margin-top:3px">JayLi·SHA1988</div></div>
+      <span>Desktop shell derived from OpenBuddy (MIT) · 11 / 11</span>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<div class="controls">
+  <button id="prev" aria-label="Previous slide">‹</button>
+  <div class="dots" id="dots"></div>
+  <span class="counter" id="counter">01 / 11</span>
+  <button id="next" aria-label="Next slide">›</button>
+</div>
+<div class="progress" id="progress" style="width:9.09%"></div>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var dots=document.getElementById('dots');
+  var counter=document.getElementById('counter');
+  var progress=document.getElementById('progress');
+  var i=0;
+  slides.forEach(function(_,k){
+    var d=document.createElement('span');
+    d.title='Slide '+(k+1);
+    d.onclick=function(){go(k)};
+    dots.appendChild(d);
+  });
+  var dotEls=[].slice.call(dots.children);
+  function go(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach(function(s,k){s.classList.toggle('active',k===i)});
+    dotEls.forEach(function(d,k){d.classList.toggle('on',k===i)});
+    var label=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+    counter.textContent=label;
+    progress.style.width=((i+1)/slides.length*100)+'%';
+  }
+  go(0);
+  document.getElementById('prev').onclick=function(){go(i-1)};
+  document.getElementById('next').onclick=function(){go(i+1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();go(i+1)}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1)}
+    if(e.key==='Home'){go(0)} if(e.key==='End'){go(slides.length-1)}
+  });
+  var sx=null;
+  document.getElementById('deck').addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  document.getElementById('deck').addEventListener('touchend',function(e){
+    if(sx===null)return;
+    var dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>50)go(i+(dx<0?1:-1));
+    sx=null;
+  });
+  document.getElementById('fs').onclick=function(){
+    if(!document.fullscreenElement){document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()}
+    else{document.exitFullscreen&&document.exitFullscreen()}
+  };
+})();
+</script>
+</body>
+</html>
