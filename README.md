@@ -1,9 +1,30 @@
 # Self-Growing AI: A Complete Foundation — An Open-Source Project
 
-[![Self-Growing AI · Him — English Interactive Showcase](docs/assets/showcase-hero.svg)](index.html)
+## English Showcase · All 11 Slides
 
-> **English Showcase · Front Page** — [Open the 11-slide interactive presentation](index.html) · [Download the English deck (.pptx)](Self-Growing-AI_EN.pptx)
-> Use ← / → or swipe to navigate; fullscreen and slide index included.
+![01 / 11 — Self-Growing AI](docs/slides/01.png)
+
+![02 / 11](docs/slides/02.png)
+
+![03 / 11](docs/slides/03.png)
+
+![04 / 11](docs/slides/04.png)
+
+![05 / 11](docs/slides/05.png)
+
+![06 / 11](docs/slides/06.png)
+
+![07 / 11](docs/slides/07.png)
+
+![08 / 11](docs/slides/08.png)
+
+![09 / 11](docs/slides/09.png)
+
+![10 / 11](docs/slides/10.png)
+
+![11 / 11 — Back to the Origin](docs/slides/11.jpg)
+
+---
 
 **A Living AI: No Hard Rules, Guided Guardrails, Growth, Self-Regulation, Real Dreams.**
 Principles · Blueprint · Sample Code · Sandbox-Verified · Pitfall Guide
