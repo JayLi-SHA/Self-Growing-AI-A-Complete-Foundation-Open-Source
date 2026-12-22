@@ -44,6 +44,23 @@
   .cover{background:linear-gradient(105deg,#041b19 0%,#041b19 62%,#072b26 100%)}
   .cover::after{content:"";position:absolute;top:0;bottom:0;right:0;width:34%;
     background:rgba(10,58,51,.38);border-left:1px solid rgba(45,212,191,.28);pointer-events:none}
+  .origin{background:#0A0F1F url('docs/assets/showcase-tree.png') center center/cover no-repeat}
+  .origin::before,.origin::after{display:none}
+  .origin .kicker{position:absolute;top:34%;left:0;right:0;display:flex;align-items:center;
+    justify-content:center;gap:16px;font-size:11px;font-weight:700;letter-spacing:6px;
+    color:#2dd4bf;opacity:.85}
+  .origin .kicker::before,.origin .kicker::after{content:"";width:42px;height:1px;
+    background:rgba(45,212,191,.55)}
+  .origin h1{position:absolute;top:41%;left:0;right:0;text-align:center;color:#f2f6ff;
+    font-size:clamp(28px,4.3vw,54px);font-weight:600;letter-spacing:1px;
+    text-shadow:0 2px 26px rgba(0,0,0,.7)}
+  .origin .sub2{position:absolute;top:59%;left:0;right:0;text-align:center;
+    font-size:clamp(13px,1.5vw,19px);color:#d7e2f2;letter-spacing:.5px;
+    text-shadow:0 2px 14px rgba(0,0,0,.7)}
+  .origin .capsule{position:absolute;bottom:9%;left:50%;transform:translateX(-50%);
+    white-space:nowrap;padding:10px 26px;border:1px solid rgba(45,212,191,.45);
+    border-radius:999px;font-size:12px;color:#d7e2f2;background:rgba(5,7,15,.45)}
+  .origin .foot{color:#8b96a8;font-size:11px}
   .eyebrow{font-size:11px;font-weight:700;letter-spacing:2.6px;color:var(--teal);
     display:flex;align-items:center;gap:12px}
   .eyebrow .bar{width:30px;height:2px;background:var(--teal)}
@@ -432,20 +449,13 @@
     <div class="foot"><span>Self-Growing AI · Him | JayLi（李嘉·SHA1988） · JayLi·SHA1988</span></div>
   </section>
 
-  <!-- 11 -->
-  <section class="slide cover">
-    <div style="position:relative;z-index:1;margin-top:76px">
-      <div class="label teal" style="letter-spacing:3px">11 · BACK TO THE ORIGIN</div>
-      <h1 style="font-size:clamp(38px,5vw,62px);margin-top:16px">Back to the Origin.</h1>
-      <div style="font-size:25px;margin-top:12px">First, make the thing itself clear.</div>
-      <div style="width:60px;height:3px;background:var(--teal);margin:24px 0 20px"></div>
-      <p style="font-size:16px">An open-source paradigm, brought down to earth.</p>
-      <p class="small muted" style="margin-top:10px;max-width:720px">From JayLi·SHA1988's <span style="color:var(--text)">The Architecture of Him · Holographic Delivery Package</span>, rulings 1–65. Fully open source under Apache-2.0; the desktop shell is derived from OpenBuddy (MIT). This is an invitation to return to the question of what an AI is — and to take it seriously.</p>
-    </div>
-    <div class="foot" style="border-top:1px solid var(--line);padding-top:16px">
-      <div><div style="font-size:14px;font-weight:700;color:var(--text)">JayLi（李嘉·SHA1988）</div><div class="teal small" style="letter-spacing:1.4px;margin-top:3px">JayLi·SHA1988</div></div>
-      <span>Desktop shell derived from OpenBuddy (MIT) · 11 / 11</span>
-    </div>
+  <!-- 11 · original closing slide, verbatim -->
+  <section class="slide origin">
+    <div class="kicker">SELF-GROWING AI</div>
+    <h1>回到原点：先把 AI 本身讲清楚</h1>
+    <div class="sub2">Self-Growing AI · Him —— 一次开源的范式落地</div>
+    <div class="capsule">© 2026 JayLi（李嘉·SHA1988） · Apache-2.0 · 桌面壳源自 OpenBuddy (MIT)</div>
+    <div class="foot"><span></span><span>11 / 11</span></div>
   </section>
 
 </div>
